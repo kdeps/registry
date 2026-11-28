@@ -1,0 +1,12 @@
+name: kdeps-tools-browser
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/browser/1.0.0.yaml
+sha256: d3c4dd3e36747ecd0ba2fceb53173f662bb85edb62cc0c72d029101ae58e4a71
+description: 'Drive a real browser with Playwright: open a page, run ordered steps (navigate, click, fill, type, upload, select, check, uncheck, hover, scroll, press, clear, evaluate, screenshot, wait), then return the page URL, title, text and each step''s result. Use for pages that need JavaScript, a login or a form. Use web_scraper for a plain page.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 589

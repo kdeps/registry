@@ -1,0 +1,13 @@
+name: kdeps-listeners-browser_cdp
+version: 1.0.0
+type: listener
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/listeners/browser_cdp/1.0.0.yaml
+sha256: 60bf9d777c22878d30d49e4d1dcd933ff202aef197b912d9ddb9998f87ec39f6
+description: 'Tab events from a running Chrome over the DevTools Protocol: runs the workflow once each time a tab opens or its URL or title changes. The event is the tab: input(''url''), input(''title''), input(''targetId''), input(''type''). Start Chrome with --remote-debugging-port=9222, or set KDEPS_BROWSER_CDP_URL. Drive a page with the browser component.'
+tags:
+  - kdeps
+  - listener
+license: Apache-2.0
+dependencies:
+  kdeps-tools-browser_cdp_open: ""

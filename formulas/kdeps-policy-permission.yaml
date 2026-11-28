@@ -1,9 +1,9 @@
 name: kdeps-policy-permission
-version: 1.4.7
+version: 1.4.8
 type: policy
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/policy/permission/1.4.7.yaml
-sha256: cdd9b1680efcd74dd03c0e60a30861d7872c77b0afac5478d3a5c83e763bc576
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/policy/permission/1.4.8.yaml
+sha256: 6d9832295a61430d183a0117a5b7410354006f1764f44f3800fd1124fb22cad6
 description: 'kdeps policy: permission'
 tags:
   - kdeps
