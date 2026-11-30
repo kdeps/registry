@@ -1,9 +1,9 @@
 name: kdeps-schemas-v1
-version: 2.4.0
+version: 2.5.0
 type: schema
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/schemas/v1/2.4.0.yaml
-sha256: 5fc6e2fc48256bb22da2bf84fedc25854eadc76d63e405575428518d8bec75da
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/schemas/v1/2.5.0.yaml
+sha256: fc66e53ad61cd33947b89416f8c28a09145603b6cc1fa5e133b39ee57eb6b460
 description: 'kdeps schema: v1'
 tags:
   - kdeps
