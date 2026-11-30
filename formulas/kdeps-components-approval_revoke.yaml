@@ -1,15 +1,15 @@
 name: kdeps-components-approval_revoke
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_revoke/1.0.2.yaml
-sha256: 27c6b47eddd60f38bfae083fcbb6d64462951a6a8d493c8c8efcb52e2561be42
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_revoke/1.0.3.yaml
+sha256: e925a1cd608189a22d42c9a83e44fc2289974ea52715676edac22b89fd2ded92
 description: 'kdeps kdeps-component: approval_revoke'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-approval_revoke: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-approval_revoke: any
 tokens: 37

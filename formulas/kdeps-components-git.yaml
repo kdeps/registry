@@ -1,15 +1,15 @@
 name: kdeps-components-git
-version: 1.0.4
+version: 1.0.5
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/git/1.0.4.yaml
-sha256: 4366190f2a5d84362d7e0d886056bb90f940317e18d29ee2723465f3e67bf7ff
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/git/1.0.5.yaml
+sha256: d4d6a881a3c0b6b00e01af49c68b7c9e9fff5490c2c299bf520fb4ac4dd190ea
 description: 'kdeps kdeps-component: git'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-git_ops: ""
-tokens: 340
+  kdeps-schemas-v1: any
+  kdeps-tools-git_ops: any
+tokens: 319

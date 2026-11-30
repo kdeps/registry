@@ -1,9 +1,9 @@
 name: kdeps-recipes-llamacpp
-version: 1.0.0
+version: 1.0.1
 type: recipe
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/llamacpp/1.0.0.yaml
-sha256: ea0c1830cb82a4b0fa5fae307cdd74c1e10693d1aeb512ffc43953eabd96d456
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/llamacpp/1.0.1.yaml
+sha256: 33b0403ee650c00295ca750b8d4e0f1c5a3b72f01297f5ee33efd7b91e8f7fa6
 description: Official llama.cpp server image (OpenAI-compatible /v1) for GGUF
 tags:
   - kdeps

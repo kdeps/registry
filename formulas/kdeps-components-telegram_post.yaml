@@ -1,15 +1,15 @@
 name: kdeps-components-telegram_post
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_post/1.0.0.yaml
-sha256: 8916b9b254afd4f073e56cee5f104525e96b66c8fb694be43ba70451695966ef
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_post/1.0.1.yaml
+sha256: a9a6d5867b1516df516c1b97550f01f23c63567d09dae29e3cf048b8e4ee445e
 description: 'kdeps kdeps-component: telegram_post'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-telegram_post: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-telegram_post: any
 tokens: 72

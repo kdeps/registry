@@ -1,15 +1,15 @@
 name: kdeps-components-approval_request
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_request/1.0.2.yaml
-sha256: e5e92c4cb8a19232995c7189c98b9b4fca7b885853b1251ebd9a8eb444770930
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_request/1.0.3.yaml
+sha256: 9c577114b13417dabb7ecfc387404320deb1fb2a1241a624858164dc218f549e
 description: 'kdeps kdeps-component: approval_request'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-approval_request: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-approval_request: any
 tokens: 72

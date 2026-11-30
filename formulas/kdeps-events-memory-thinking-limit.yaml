@@ -1,13 +1,13 @@
 name: kdeps-events-memory-thinking-limit
-version: 1.0.1
+version: 1.0.2
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-thinking-limit/1.0.1.yaml
-sha256: 0b7726d6c123914345be1f2f5cae0e11f3b8f9a5dc27a6d2739e1203a163e9dd
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-thinking-limit/1.0.2.yaml
+sha256: 84774503ba1d0098f500019381e9c7b79a45a06475d5fd4974fb32393cc6a1a1
 description: 'kdeps event: memory-thinking-limit'
 tags:
   - kdeps
   - event
 license: Apache-2.0
 dependencies:
-  kdeps-actions-cap: ""
+  kdeps-actions-cap: any

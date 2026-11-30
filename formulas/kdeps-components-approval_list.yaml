@@ -1,15 +1,15 @@
 name: kdeps-components-approval_list
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_list/1.0.2.yaml
-sha256: 325534539218b73d26bcf05fe0501e21b83e71c8f911bf599667aa13d9a6cb24
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_list/1.0.3.yaml
+sha256: dd0ba32acd8e6a54b59d733ce1ccdaf10f31320c19a664430cfe781c9e6dcd0c
 description: 'kdeps kdeps-component: approval_list'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-approval_list: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-approval_list: any
 tokens: 15

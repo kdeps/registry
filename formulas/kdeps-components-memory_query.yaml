@@ -1,15 +1,15 @@
 name: kdeps-components-memory_query
-version: 1.1.2
+version: 1.1.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_query/1.1.2.yaml
-sha256: 5290233ca19748e09b00c4f97f3b5512db6ba259e1dfd099b266672e5a8a82ea
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_query/1.1.3.yaml
+sha256: ce19a4c650eced95f5cfbc58e47bc53249426617a228baa96bd6aaa69bf0a075
 description: 'kdeps kdeps-component: memory_query'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-memory_query: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-memory_query: any
 tokens: 80

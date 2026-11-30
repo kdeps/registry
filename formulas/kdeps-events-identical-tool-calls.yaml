@@ -1,13 +1,13 @@
 name: kdeps-events-identical-tool-calls
-version: 1.0.5
+version: 1.0.6
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/identical-tool-calls/1.0.5.yaml
-sha256: ec027a6335cd830cfabd9a162c9dfaf27fe336989fdef950eb661e2246a11728
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/identical-tool-calls/1.0.6.yaml
+sha256: 64f98d707b958b4e315814383078796e59baa65447fe848d84c7190dfa8c7948
 description: 'kdeps event: identical-tool-calls'
 tags:
   - kdeps
   - event
 license: Apache-2.0
 dependencies:
-  kdeps-actions-force_answer: ""
+  kdeps-actions-force_answer: any

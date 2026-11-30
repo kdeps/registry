@@ -1,13 +1,13 @@
 name: kdeps-events-memory-query-rows-max
-version: 1.0.1
+version: 1.0.2
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-query-rows-max/1.0.1.yaml
-sha256: 803373badbcc8ab78640d73cccaad6cdbd96a20e492cb8b37b5fd519ee829665
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-query-rows-max/1.0.2.yaml
+sha256: 99bc7436b545392c484795ac118df0a46c90d1d4d5f6f97a9728e744d0db5e36
 description: 'kdeps event: memory-query-rows-max'
 tags:
   - kdeps
   - event
 license: Apache-2.0
 dependencies:
-  kdeps-actions-cap: ""
+  kdeps-actions-cap: any

@@ -1,15 +1,15 @@
 name: kdeps-components-sql_query
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_query/1.0.2.yaml
-sha256: 911ceb985e7b8860355ef2af126772301ae2f666a917ec43562ae97878d52fa0
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_query/1.0.3.yaml
+sha256: 58562f7c3ff479e8209de7f92ee0c514e173916b70ac27af470e04d7d55dee5d
 description: 'kdeps kdeps-component: sql_query'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-sql_query: ""
-tokens: 66
+  kdeps-schemas-v1: any
+  kdeps-tools-sql_query: any
+tokens: 63

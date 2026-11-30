@@ -1,15 +1,15 @@
 name: kdeps-components-file
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file/1.0.3.yaml
-sha256: 76abba762c7d7ed281e9c0c0b56e3926450ca2a091fc947c67689e04dc12f116
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file/1.0.4.yaml
+sha256: 2a13832f45c5d5df778f14948c43438eae7b3999ca06af9156cdcf609ab82dd7
 description: 'kdeps kdeps-component: file'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-file_ops: ""
-tokens: 414
+  kdeps-schemas-v1: any
+  kdeps-tools-file_ops: any
+tokens: 393

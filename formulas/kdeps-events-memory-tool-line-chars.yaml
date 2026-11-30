@@ -1,13 +1,13 @@
 name: kdeps-events-memory-tool-line-chars
-version: 1.0.1
+version: 1.0.2
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-tool-line-chars/1.0.1.yaml
-sha256: e82d91ddffde29c549e3d29907797593981ab70f6b873392884ce10dd29b3ab8
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-tool-line-chars/1.0.2.yaml
+sha256: bd76543e5e1fcc0240964cfb4cc2d3e7f3563dcb5612e624670df1b525fa6c5b
 description: 'kdeps event: memory-tool-line-chars'
 tags:
   - kdeps
   - event
 license: Apache-2.0
 dependencies:
-  kdeps-actions-truncate: ""
+  kdeps-actions-truncate: any

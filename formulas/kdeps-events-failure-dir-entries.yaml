@@ -1,13 +1,13 @@
 name: kdeps-events-failure-dir-entries
-version: 1.0.2
+version: 1.0.3
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/failure-dir-entries/1.0.2.yaml
-sha256: 41ea3679987cced69edf9a533d2dcba4f1101da5e4283d167297d90d060a4518
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/failure-dir-entries/1.0.3.yaml
+sha256: 9fae9858066dc9cf600397dbb7724d68036835d59ab398e7123cd2a8689e80ef
 description: 'kdeps event: failure-dir-entries'
 tags:
   - kdeps
   - event
 license: Apache-2.0
 dependencies:
-  kdeps-actions-cap: ""
+  kdeps-actions-cap: any

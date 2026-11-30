@@ -1,15 +1,15 @@
 name: kdeps-components-embedding
-version: 1.0.1
+version: 1.0.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding/1.0.1.yaml
-sha256: ad0191661c96b1ad4b16cf1ab46e0f653bbb652867f667675c436e27340363d5
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding/1.0.2.yaml
+sha256: 0e55912d8afca9585bc0f42aff86f658fbf1e1e11cbde6e1105cc6382676ab8d
 description: 'kdeps kdeps-component: embedding'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-embedding: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-embedding: any
 tokens: 368

@@ -1,15 +1,15 @@
 name: kdeps-components-browser
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/browser/1.0.0.yaml
-sha256: 45cfbf93ed03fe5ade76a59e999c9e90ac45ed85de354eec805779b61c5b53f8
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/browser/1.0.1.yaml
+sha256: c9919e0e01bf87f14979cd7e98293cdc67e3db3f511cac51f55a206f1f1e8550
 description: 'kdeps kdeps-component: browser'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-browser: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-browser: any
 tokens: 431

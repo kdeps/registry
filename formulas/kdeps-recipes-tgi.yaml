@@ -1,9 +1,9 @@
 name: kdeps-recipes-tgi
-version: 1.0.0
+version: 1.0.1
 type: recipe
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/tgi/1.0.0.yaml
-sha256: fb5ef9d40f2d147337faec444d1b644694da48ad56586e86bf5ff1bbfc0f3ca6
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/tgi/1.0.1.yaml
+sha256: 5ee9796cb69860ba367374196524a964861b46815f935120b3c573ca4bed53db
 description: Hugging Face TGI with OpenAI-compatible /v1 (GPU-oriented)
 tags:
   - kdeps

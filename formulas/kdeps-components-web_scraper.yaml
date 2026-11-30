@@ -1,15 +1,15 @@
 name: kdeps-components-web_scraper
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/web_scraper/1.0.2.yaml
-sha256: 8ed884bc8620d1a9ddf255b333969111ee6a5809f452547e07f145f3c42abefa
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/web_scraper/1.0.3.yaml
+sha256: 3629fa0ac4b974902042852f1046e844a92d6fc126d41448975074f609f76abd
 description: 'kdeps kdeps-component: web_scraper'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-web_scraper: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-web_scraper: any
 tokens: 29

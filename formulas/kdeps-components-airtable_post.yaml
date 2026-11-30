@@ -1,15 +1,15 @@
 name: kdeps-components-airtable_post
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_post/1.0.0.yaml
-sha256: 7879f7f9a4212d5044337f032846004b8b32f3f8c40ab3515a3b5afaa24f1548
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_post/1.0.1.yaml
+sha256: 6fc40064257b523f40c0978f933511c0fcd631700092b8906b0695a63e439b70
 description: 'kdeps kdeps-component: airtable_post'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-airtable_post: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-airtable_post: any
 tokens: 84

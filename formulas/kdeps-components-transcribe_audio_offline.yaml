@@ -1,15 +1,15 @@
 name: kdeps-components-transcribe_audio_offline
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/transcribe_audio_offline/1.0.2.yaml
-sha256: 3cc417367d992e4d80e1b729e0d44048618a8ff78f14e7d1d29a087472c0677f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/transcribe_audio_offline/1.0.3.yaml
+sha256: f800cfc34355d5e4edb1292128b71ad6ee42eb6df1c72453743be8c72dda9790
 description: 'kdeps kdeps-component: transcribe_audio_offline'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-transcribe_audio_offline: ""
-tokens: 114
+  kdeps-schemas-v1: any
+  kdeps-tools-transcribe_audio_offline: any
+tokens: 110

@@ -1,15 +1,15 @@
 name: kdeps-components-http_request
-version: 1.2.1
+version: 1.2.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/http_request/1.2.1.yaml
-sha256: df454792ec4a51c5fcaf0cc59efaa6f4cf46d04ddaf854350410d086c3bac87f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/http_request/1.2.2.yaml
+sha256: 6e605bd13e330093e409bc56553052682a4bf06389a13360b04f7125abd7bc73
 description: 'kdeps kdeps-component: http_request'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-http_request: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-http_request: any
 tokens: 438

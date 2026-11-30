@@ -1,15 +1,15 @@
 name: kdeps-components-wikipedia
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/wikipedia/1.0.2.yaml
-sha256: a60406ae91c5892e156d1742c3061f1ea4efe7727a3710310a9ea7be312b6113
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/wikipedia/1.0.3.yaml
+sha256: 6dfb1cd46a5e29a8589bbcbfd994a44521dea2e278aca0a80ee24e073430f829
 description: 'kdeps kdeps-component: wikipedia'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-wikipedia: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-wikipedia: any
 tokens: 34

@@ -1,9 +1,9 @@
 name: kdeps-recipes-localai
-version: 1.0.0
+version: 1.0.1
 type: recipe
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/localai/1.0.0.yaml
-sha256: 5eec8d44252a412689e163053b3208ceffb6db5caf7fa764acc480a7295098d2
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/localai/1.0.1.yaml
+sha256: 22f601badaa91f94e72f840518b1462ff8726ca8efcc4fee05eeb745c3f158e1
 description: LocalAI drop-in OpenAI-compatible API (CPU/GPU images)
 tags:
   - kdeps

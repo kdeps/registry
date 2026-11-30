@@ -1,15 +1,15 @@
 name: kdeps-components-whatsapp_post
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/whatsapp_post/1.0.0.yaml
-sha256: 09d3f9f16707c4ce0a501631f44893cdbf76326e748cedc82fc88b337d9e6a97
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/whatsapp_post/1.0.1.yaml
+sha256: 2731de651d0fbaa8009b5a979b067cbd270c705ea188c86e90c9f60fc26f8bac
 description: 'kdeps kdeps-component: whatsapp_post'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-whatsapp_post: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-whatsapp_post: any
 tokens: 96

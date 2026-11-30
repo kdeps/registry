@@ -1,13 +1,13 @@
 name: kdeps-events-memory-key-chars
-version: 1.0.1
+version: 1.0.2
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-key-chars/1.0.1.yaml
-sha256: e59d58a3739e74dc9f0d75da00d9a4bda186797cd081e6b5bc1e9038182a6326
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-key-chars/1.0.2.yaml
+sha256: ca4871f08eb63abfa80e6a59531c13a4bfe0084d4e181674f2b27d7d4e01d96e
 description: 'kdeps event: memory-key-chars'
 tags:
   - kdeps
   - event
 license: Apache-2.0
 dependencies:
-  kdeps-actions-truncate: ""
+  kdeps-actions-truncate: any

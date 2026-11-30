@@ -1,15 +1,15 @@
 name: kdeps-components-tail_file
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/tail_file/1.0.2.yaml
-sha256: 917fb11a62225310b5ab5882d59d31c3a188e479eccc6743cea6fab13a90a00e
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/tail_file/1.0.3.yaml
+sha256: e871afc1ff3dfc9e32c3c50368dc287ab1cd6833af42fae0ba6c37276ca1c5a3
 description: 'kdeps kdeps-component: tail_file'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-tail_file: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-tail_file: any
 tokens: 67

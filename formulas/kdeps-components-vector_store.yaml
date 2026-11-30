@@ -1,15 +1,15 @@
 name: kdeps-components-vector_store
-version: 1.1.1
+version: 1.1.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/vector_store/1.1.1.yaml
-sha256: 1d64b47dbb09fc5bbe66de48d71a402b852779c6a4659bf17b8f5f24a4140e63
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/vector_store/1.1.2.yaml
+sha256: 60c6896ba55c26415ad6d58eb65666a15bb7dce23a5f472290c3fc832e8cd450
 description: 'kdeps kdeps-component: vector_store'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-vector_store: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-vector_store: any
 tokens: 409

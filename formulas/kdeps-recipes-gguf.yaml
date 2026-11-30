@@ -1,9 +1,9 @@
 name: kdeps-recipes-gguf
-version: 1.0.0
+version: 1.0.1
 type: recipe
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/gguf/1.0.0.yaml
-sha256: 3cf4ac8795251099a653a1375b1c4e27f97e3e714bffb35f873462452d98d2a6
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/gguf/1.0.1.yaml
+sha256: d3571b7d56afbf06db349a177209535503d4b3b9126af25b877d8847de681e1e
 description: Alias for llama-server — GGUF weights via llama.cpp OpenAI-compatible /v1
 tags:
   - kdeps

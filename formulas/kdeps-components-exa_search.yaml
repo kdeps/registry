@@ -1,15 +1,15 @@
 name: kdeps-components-exa_search
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exa_search/1.0.2.yaml
-sha256: 1988beb9761dfa42b6f7c1144dfb96aa1c3e0c096411cb66fc25a463caddefee
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exa_search/1.0.3.yaml
+sha256: 6b805ab1eaddd11346b27e898dccd126467f01116f6db661de4d09a53317abbc
 description: 'kdeps kdeps-component: exa_search'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-exa_search: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-exa_search: any
 tokens: 47

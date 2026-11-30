@@ -1,15 +1,15 @@
 name: kdeps-components-memory_save
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_save/1.0.2.yaml
-sha256: a86cbc87f76a7f5bd678986b40443ba166284eb48a02bf7ab76bc37896b5aad7
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_save/1.0.3.yaml
+sha256: 0cd4a88ce9f20ed53b737b1c7d3cbd000c0a668723fd07c7fa088ac3b646ceef
 description: 'kdeps kdeps-component: memory_save'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-memory_save: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-memory_save: any
 tokens: 51

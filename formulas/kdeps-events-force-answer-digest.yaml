@@ -1,13 +1,13 @@
 name: kdeps-events-force-answer-digest
-version: 1.0.5
+version: 1.0.6
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/force-answer-digest/1.0.5.yaml
-sha256: c3f1931c4612fbe21800eca1c03c2ee957662b09d100d31ccab92fb61d539104
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/force-answer-digest/1.0.6.yaml
+sha256: f4161fbd0521fe412f8d12647bfc9232bc53715c6d0a7ba1518ad26390f6e476
 description: 'kdeps event: force-answer-digest'
 tags:
   - kdeps
   - event
 license: Apache-2.0
 dependencies:
-  kdeps-actions-truncate: ""
+  kdeps-actions-truncate: any

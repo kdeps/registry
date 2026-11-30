@@ -1,13 +1,13 @@
 name: kdeps-events-memory-focus-max
-version: 1.0.5
+version: 1.0.6
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-focus-max/1.0.5.yaml
-sha256: ccc372985bb1b804f75112312020c7e44132d3b45c12a565fa76042119512552
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-focus-max/1.0.6.yaml
+sha256: 47bb2742206d250c70851d0509f927741c14f41395bed2a6a584c504d0a9e9cd
 description: 'kdeps event: memory-focus-max'
 tags:
   - kdeps
   - event
 license: Apache-2.0
 dependencies:
-  kdeps-actions-cap: ""
+  kdeps-actions-cap: any

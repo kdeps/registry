@@ -1,13 +1,13 @@
 name: kdeps-events-judge-max-rounds
-version: 1.0.6
+version: 1.0.7
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/judge-max-rounds/1.0.6.yaml
-sha256: 6deeefe34618c940af5ce59f6bce9910975e040d3ba988bfa2710b7e1ba78872
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/judge-max-rounds/1.0.7.yaml
+sha256: ea8ad7f457f83a44900eac6a3a9022599331fbbb6d6d4cb15a761c90baa42e33
 description: 'kdeps event: judge-max-rounds'
 tags:
   - kdeps
   - event
 license: Apache-2.0
 dependencies:
-  kdeps-actions-force_answer: ""
+  kdeps-actions-force_answer: any

@@ -1,15 +1,15 @@
 name: kdeps-components-browser_cdp_open
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/browser_cdp_open/1.0.0.yaml
-sha256: c06ae95e1c46781c394f9e3b0881f58a297c584a3001c8ec3fd057f0eade2bf5
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/browser_cdp_open/1.0.1.yaml
+sha256: 2c4ba1fa9a8cf68269f267335b714804c92854e2874e9b59a7b2db5f63feb495
 description: 'kdeps kdeps-component: browser_cdp_open'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-browser_cdp_open: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-browser_cdp_open: any
 tokens: 23

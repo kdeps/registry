@@ -1,15 +1,15 @@
 name: kdeps-components-embedding_search
-version: 1.1.2
+version: 1.1.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding_search/1.1.2.yaml
-sha256: c9aa7841a19b3a11e8020dd69ae5c1aab2ca420ac50356cb438eb64ed3d924ab
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding_search/1.1.3.yaml
+sha256: d2fcb278bad32bedd5ed49b367c10af63b8bd31abb8d76a03753ccb7f577492b
 description: 'kdeps kdeps-component: embedding_search'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-embedding_search: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-embedding_search: any
 tokens: 91

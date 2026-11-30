@@ -1,9 +1,9 @@
 name: kdeps-components-sql
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql/1.0.3.yaml
-sha256: 9856eb23d1d2baa32d571f58a86f389b3f3c6234451a209fb214bda67d392bf3
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql/1.0.4.yaml
+sha256: 5ad20bfeda216a90424f05a7f56994a26fd68e1095bb237ab2f4155c4a0f6b89
 description: 'kdeps kdeps-component: sql'
 tags:
   - kdeps
@@ -11,5 +11,5 @@ tags:
 license: Apache-2.0
 dependencies:
   kdeps-schemas-v1: '>=1.0.4'
-  kdeps-tools-sql_ops: ""
-tokens: 331
+  kdeps-tools-sql_ops: any
+tokens: 320

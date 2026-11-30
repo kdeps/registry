@@ -1,15 +1,15 @@
 name: kdeps-components-google_cache_list
-version: 1.0.1
+version: 1.0.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/google_cache_list/1.0.1.yaml
-sha256: 8451d55aae21dccbc646bd984f59695085d6d932870792cf36b75d7731c9153a
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/google_cache_list/1.0.2.yaml
+sha256: 1e02a5292f61bfa901845c5f931065d091fe2067fca853edd0e4ad7e2d709f6e
 description: 'kdeps kdeps-component: google_cache_list'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  kdeps-schemas-v1: ""
-  kdeps-tools-google_cache_list: ""
+  kdeps-schemas-v1: any
+  kdeps-tools-google_cache_list: any
 tokens: 21
