@@ -1,0 +1,12 @@
+name: kdeps-tools-mcp_call
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/mcp_call/1.0.0.yaml
+sha256: a2952d6e196f5ddd45d68d0b0fb7c40c3b44bd1c259470f7e4f19d4218380c54
+description: 'Call one tool of an MCP (Model Context Protocol) server, or list its tools. Give server (a command kdeps starts, stdio) or url (a remote server, Streamable HTTP). Returns the tool result as JSON: text, and structured when the server sends structuredContent.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 316
