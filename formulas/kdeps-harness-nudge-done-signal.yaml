@@ -1,0 +1,12 @@
+name: kdeps-harness-nudge-done-signal
+version: 1.0.0
+type: harness
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/nudge-done-signal/1.0.0.yaml
+sha256: 70ab13a8999d91cfc9d268a58492cf1c474240b2f9fd3f81a53b5acf0c6ee5f1
+description: 'kdeps harness: nudge-done-signal'
+tags:
+  - kdeps
+  - harness
+license: Apache-2.0
+tokens: 81

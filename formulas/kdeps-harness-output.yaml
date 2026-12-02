@@ -1,12 +1,12 @@
 name: kdeps-harness-output
-version: 1.1.0
+version: 1.4.0
 type: harness
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/output/1.1.0.yaml
-sha256: 555c382d7a4820ca58a9014e792a837a4cd5ba047a7782fcccb60df059352f09
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/output/1.4.0.yaml
+sha256: 0ad24aee4942d9623548646f66e4cb2cc10b57ed709ba8bc0eb9e2472726a1aa
 description: 'kdeps harness: output'
 tags:
   - kdeps
   - harness
 license: Apache-2.0
-tokens: 454
+tokens: 561
