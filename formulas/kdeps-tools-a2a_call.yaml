@@ -1,0 +1,12 @@
+name: kdeps-tools-a2a_call
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/a2a_call/1.0.0.yaml
+sha256: e412ffef7e34980e9c3fa725f42a7c8f240393aa2eea480d578d479db75da6c9
+description: 'Call one skill of an A2A agent (protocol 0.3.0), or list its skills. Give server (a command kdeps starts, one JSON-RPC message per line) or url (a remote agent). The arguments are one data part of message/send, so the remote run sees them as its body. Returns the agent message as JSON: text, and structured when the agent sends a data part.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 374

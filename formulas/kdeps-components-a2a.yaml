@@ -1,0 +1,15 @@
+name: kdeps-components-a2a
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/a2a/1.0.0.yaml
+sha256: 7f4f04aad4c48aa5bcbab8a85f84e0890272ab0552865ab24661f2be050a4614
+description: 'kdeps kdeps-component: a2a'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  kdeps-schemas-v1: any
+  kdeps-tools-a2a_call: any
+tokens: 317
