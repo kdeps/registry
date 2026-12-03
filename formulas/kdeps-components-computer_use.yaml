@@ -1,0 +1,15 @@
+name: kdeps-components-computer_use
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/computer_use/1.0.0.yaml
+sha256: cc553d60a5e7e7968ec61d7fd511efddaf0c0ba89e56355354f7dfde057bdc56
+description: 'kdeps kdeps-component: computer_use'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  kdeps-schemas-v1: any
+  kdeps-tools-computer_use: any
+tokens: 496
