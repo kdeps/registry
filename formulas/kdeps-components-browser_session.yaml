@@ -1,0 +1,15 @@
+name: kdeps-components-browser_session
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/browser_session/1.0.0.yaml
+sha256: 4687e51dce3993b5bf7eabc549fc3412a9e655f5df4a3efe1445571735126946
+description: 'kdeps kdeps-component: browser_session'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  kdeps-schemas-v1: any
+  kdeps-tools-browser_session: any
+tokens: 194
