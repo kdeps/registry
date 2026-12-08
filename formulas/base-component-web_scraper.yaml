@@ -1,0 +1,15 @@
+name: base-component-web_scraper
+version: 1.0.3
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/web_scraper/1.0.3.yaml
+sha256: 3629fa0ac4b974902042852f1046e844a92d6fc126d41448975074f609f76abd
+description: 'kdeps kdeps-component: web_scraper'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-web_scraper: any
+tokens: 29

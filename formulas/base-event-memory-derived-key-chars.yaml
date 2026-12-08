@@ -1,0 +1,13 @@
+name: base-event-memory-derived-key-chars
+version: 1.0.2
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-derived-key-chars/1.0.2.yaml
+sha256: 9fc1470923b59c05dec8dc15e79691f81dcd449f85a0a7b81db261e376276a14
+description: 'kdeps event: memory-derived-key-chars'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-truncate: any

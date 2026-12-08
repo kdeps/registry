@@ -1,0 +1,13 @@
+name: base-event-memory-focus-min-word
+version: 1.0.2
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-focus-min-word/1.0.2.yaml
+sha256: f2f3bf9eaefa10788367fb1a33f42542926bae03a0b3a507ed6e69ddc0537a2d
+description: 'kdeps event: memory-focus-min-word'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-cap: any

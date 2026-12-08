@@ -1,0 +1,15 @@
+name: base-component-jina_rerank
+version: 1.0.3
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jina_rerank/1.0.3.yaml
+sha256: 976e6de0bbcf9d3bf4726624d44f0d3d32ce9e0e890294b290194cc58a2d3215
+description: 'kdeps kdeps-component: jina_rerank'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-jina_rerank: any
+tokens: 129

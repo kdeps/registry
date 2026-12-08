@@ -1,0 +1,11 @@
+name: base-recipe-tgi
+version: 1.0.1
+type: recipe
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/tgi/1.0.1.yaml
+sha256: 5ee9796cb69860ba367374196524a964861b46815f935120b3c573ca4bed53db
+description: Hugging Face TGI with OpenAI-compatible /v1 (GPU-oriented)
+tags:
+  - kdeps
+  - recipe
+license: Apache-2.0

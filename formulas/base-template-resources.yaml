@@ -1,0 +1,11 @@
+name: base-template-resources
+version: 1.0.4
+type: template
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/resources/1.0.4.yaml
+sha256: fbd8824580617e9a8d53bc382143bbd20e082cd7ba665c36e881229b824de1cc
+description: 'kdeps template: resources'
+tags:
+  - kdeps
+  - template
+license: Apache-2.0

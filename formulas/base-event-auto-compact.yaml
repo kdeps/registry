@@ -1,0 +1,13 @@
+name: base-event-auto-compact
+version: 1.0.6
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/auto-compact/1.0.6.yaml
+sha256: 8e555d5920187a8bd31ff896c7177c88043555198a2ef602e79cdd1cdf6a5012
+description: 'kdeps event: auto-compact'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-compact: any

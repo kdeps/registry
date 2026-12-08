@@ -1,0 +1,12 @@
+name: base-tool-zapier_list_actions
+version: 1.1.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/zapier_list_actions/1.1.0.yaml
+sha256: 84c279a21cd8431da53be7ca8a1e3324d181c71c29d6764a9aecec140fea7628
+description: List all available Zapier NLA actions configured in your Zapier account. Returns action IDs, names, and descriptions. Use this to discover what actions you can run with zapier_run_action. Requires ZAPIER_NLA_API_KEY.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 61

@@ -1,0 +1,15 @@
+name: base-component-telegram_get
+version: 1.0.1
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_get/1.0.1.yaml
+sha256: 1c332eaf91627beace8921337d328b73bb889b3b240a09be8e442672c3c436d8
+description: 'kdeps kdeps-component: telegram_get'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-telegram_get: any
+tokens: 48

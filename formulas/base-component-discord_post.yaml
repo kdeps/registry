@@ -1,0 +1,15 @@
+name: base-component-discord_post
+version: 1.0.1
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/discord_post/1.0.1.yaml
+sha256: 24b2ef5c199b46a7d07f1022979e084c424ea6df11d66e030d652c8e9c7843e4
+description: 'kdeps kdeps-component: discord_post'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-discord_post: any
+tokens: 79

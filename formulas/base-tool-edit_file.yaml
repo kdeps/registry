@@ -1,0 +1,12 @@
+name: base-tool-edit_file
+version: 2.1.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/edit_file/2.1.0.yaml
+sha256: 41f50f4f13d0fb6af4d164d99b8213539903caf861a6ff1b2d683a555d879c06
+description: 'Edit one line of an existing file. Give file_path, the line to change (line, 1-based) or words that are on it (match), and either:'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 331

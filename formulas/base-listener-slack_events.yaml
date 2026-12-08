@@ -1,0 +1,13 @@
+name: base-listener-slack_events
+version: 1.0.2
+type: listener
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/listeners/slack_events/1.0.2.yaml
+sha256: fe62eeedbf08efc44fd4ee693e7c77fdd89fe12f90a6ab2ef282c42fbceec401
+description: 'Slack events over Socket Mode (no public URL): runs the workflow once for each message event. The event is the Slack event: input(''text''), input(''channel''), input(''user''). Messages from bots are left out. Reply with the slack_post component (chat.postMessage). Needs SLACK_APP_TOKEN (xapp-) for the connection.'
+tags:
+  - kdeps
+  - listener
+license: Apache-2.0
+dependencies:
+  base-tool-slack_socket_open: any

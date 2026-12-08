@@ -1,0 +1,15 @@
+name: base-component-notion_post
+version: 1.0.1
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/notion_post/1.0.1.yaml
+sha256: 540519c33b0e4bbb832fada30912472b4bb1b0cb7b39d4014dc0b7527574e241
+description: 'kdeps kdeps-component: notion_post'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-notion_post: any
+tokens: 88

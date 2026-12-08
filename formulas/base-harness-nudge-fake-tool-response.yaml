@@ -1,0 +1,12 @@
+name: base-harness-nudge-fake-tool-response
+version: 1.0.1
+type: harness
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/nudge-fake-tool-response/1.0.1.yaml
+sha256: 3bc54985c9b49908c025f4a118cd05c49883b584bef7beed9dfe5b614dde82c0
+description: 'kdeps harness: nudge-fake-tool-response'
+tags:
+  - kdeps
+  - harness
+license: Apache-2.0
+tokens: 85

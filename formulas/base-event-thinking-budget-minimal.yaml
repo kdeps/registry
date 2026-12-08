@@ -1,0 +1,13 @@
+name: base-event-thinking-budget-minimal
+version: 1.0.3
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/thinking-budget-minimal/1.0.3.yaml
+sha256: 0e8e5c9b25c5654e38b45edb30fa698d33336dba32e218e39ae98694da0b28a0
+description: 'kdeps event: thinking-budget-minimal'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-cap: any

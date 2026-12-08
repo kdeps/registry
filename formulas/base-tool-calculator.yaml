@@ -1,0 +1,12 @@
+name: base-tool-calculator
+version: 2.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/calculator/2.0.0.yaml
+sha256: c66a82f4baeefb742af101aa7beb967f6d3e1439f82a12b5eaaf5c08c4ba156c
+description: Evaluate a mathematical expression and return the result. Accepts numbers, + - * / // % **, parentheses and the math module's functions and constants (e.g. '2 + 2', '3.14 * 10**2', 'sqrt(16)', 'log(8, 2)', 'pi').
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 111

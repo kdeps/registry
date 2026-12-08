@@ -1,0 +1,13 @@
+name: base-event-fold
+version: 1.0.6
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/fold/1.0.6.yaml
+sha256: 6b06c4025cb51b3a942ffa41473d21c7058d415a680f5deafbcd72d5c19329d2
+description: 'kdeps event: fold'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-compact: any

@@ -1,0 +1,11 @@
+name: base-knowledge-rules-check
+version: 2.0.1
+type: knowledge-rules
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/knowledge/check/2.0.1.yaml
+sha256: b8ce9de74d9a9cb1e391026857811f51d4fa3bc2382f9e0f0f2ea4168aec9216
+description: 'kdeps knowledge-rules: check'
+tags:
+  - kdeps
+  - knowledge-rules
+license: Apache-2.0

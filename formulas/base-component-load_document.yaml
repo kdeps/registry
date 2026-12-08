@@ -1,0 +1,15 @@
+name: base-component-load_document
+version: 1.2.2
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/load_document/1.2.2.yaml
+sha256: 12c58fec70b0d4ae007835b16b7623d595ac414e6330adb0440aa0a5c3c50652
+description: 'kdeps kdeps-component: load_document'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-load_document: any
+tokens: 233

@@ -1,0 +1,13 @@
+name: base-event-failure-context-bytes
+version: 1.0.3
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/failure-context-bytes/1.0.3.yaml
+sha256: 671fd3843679c1d54fb625e41479d024940df1716d1cde5449a00b3b62c833f7
+description: 'kdeps event: failure-context-bytes'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-truncate: any

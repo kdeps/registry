@@ -1,0 +1,11 @@
+name: base-schema-v1
+version: 2.8.0
+type: schema
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/schemas/v1/2.8.0.yaml
+sha256: 2ad2da192e9e28cec9a802c2659d8f02e3b711b20ac5c4cd54e9a8684a590724
+description: 'kdeps schema: v1'
+tags:
+  - kdeps
+  - schema
+license: Apache-2.0

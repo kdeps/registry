@@ -1,0 +1,13 @@
+name: base-event-bash-call-budget
+version: 1.1.3
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/bash-call-budget/1.1.3.yaml
+sha256: c4b7cc4a1cc36d58b3a96c0aca561cf607ebdea02e4963d0f2ff9135f6f5562a
+description: 'kdeps event: bash-call-budget'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-block: any

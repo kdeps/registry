@@ -1,0 +1,15 @@
+name: base-component-git
+version: 1.0.5
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/git/1.0.5.yaml
+sha256: d4d6a881a3c0b6b00e01af49c68b7c9e9fff5490c2c299bf520fb4ac4dd190ea
+description: 'kdeps kdeps-component: git'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-git_ops: any
+tokens: 319

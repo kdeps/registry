@@ -1,0 +1,13 @@
+name: base-event-agent-max-rounds
+version: 1.0.3
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/agent-max-rounds/1.0.3.yaml
+sha256: c3e265c5394fe6c1a02e49ac4138b0405d333c213a3f4472d1784f4f99a4d8b5
+description: 'kdeps event: agent-max-rounds'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-force_answer: any

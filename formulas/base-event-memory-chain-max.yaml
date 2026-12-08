@@ -1,0 +1,13 @@
+name: base-event-memory-chain-max
+version: 1.0.6
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-chain-max/1.0.6.yaml
+sha256: bda38c8d24947bbffa661a7008969f81fed7b45a1870c8653362b8a1609f733b
+description: 'kdeps event: memory-chain-max'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-cap: any

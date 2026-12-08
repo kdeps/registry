@@ -1,0 +1,13 @@
+name: base-event-tool-allocation-increment
+version: 1.0.2
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/tool-allocation-increment/1.0.2.yaml
+sha256: f1d2140c6a1b63f37d42e5481a7856098fda1e376751662e4d40d5eab72171d4
+description: 'kdeps event: tool-allocation-increment'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-cap: any

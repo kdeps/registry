@@ -1,0 +1,13 @@
+name: base-listener-telegram_updates
+version: 1.0.2
+type: listener
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/listeners/telegram_updates/1.0.2.yaml
+sha256: dd304669aed31c09c4181f0de130dac51e37160be4af500247878b93d9cd6841
+description: 'Telegram bot messages: polls getUpdates and runs the workflow once for each update. The event is the update: input(''message'').text, input(''message'').chat.id. Reply with the telegram_post component (sendMessage).'
+tags:
+  - kdeps
+  - listener
+license: Apache-2.0
+dependencies:
+  base-tool-telegram_get: any

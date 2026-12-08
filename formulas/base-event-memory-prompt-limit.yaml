@@ -1,0 +1,13 @@
+name: base-event-memory-prompt-limit
+version: 1.0.6
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-prompt-limit/1.0.6.yaml
+sha256: 4683449fcac6dd08402e90292919feb36da6cecd1620c0990a68dfc1f083f458
+description: 'kdeps event: memory-prompt-limit'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-truncate: any

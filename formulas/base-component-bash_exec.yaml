@@ -1,0 +1,15 @@
+name: base-component-bash_exec
+version: 1.0.3
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_exec/1.0.3.yaml
+sha256: 0250c342c7109e3886e11dedad13318d74fe6be365282a85c874de8f66c34d7e
+description: 'kdeps kdeps-component: bash_exec'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-bash_exec: any
+tokens: 34

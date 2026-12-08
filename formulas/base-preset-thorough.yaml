@@ -1,0 +1,47 @@
+name: base-preset-thorough
+version: 1.4.2
+type: preset
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/presets/thorough/1.4.2.yaml
+sha256: 94a863db6b177a2e8f34eaa0bc092e321064a5acf1234b50465574c7ec7e4c89
+description: 'Maximizes context retention: compacts and folds much less often, injects far more memory context, keeps more of every tool result, and allows larger tool-call budgets. Best for long research/investigation sessions where losing history hurts quality more than the extra tokens cost.'
+tags:
+  - kdeps
+  - preset
+license: Apache-2.0
+dependencies:
+  base-action-block: any
+  base-action-cap: any
+  base-action-compact: any
+  base-action-drop_oldest: any
+  base-action-truncate: any
+  base-component-bash_exec: any
+  base-component-edit_file: any
+  base-component-exec: any
+  base-component-list_files: any
+  base-component-memory_query: any
+  base-component-memory_search: any
+  base-component-read_file: any
+  base-component-search_local: any
+  base-component-web_scraper: any
+  base-component-web_search: any
+  base-component-write_file: any
+  base-event-auto-compact: any
+  base-event-bash-call-budget: any
+  base-event-code-call-budget: any
+  base-event-file-call-budget: any
+  base-event-fold: any
+  base-event-force-answer-digest: any
+  base-event-history-window-old-result: any
+  base-event-history-window-trim: any
+  base-event-memory-capture-limit: any
+  base-event-memory-chain-max: any
+  base-event-memory-focus-max: any
+  base-event-memory-keys-limit: any
+  base-event-memory-prompt-limit: any
+  base-event-memory-search-limit: any
+  base-event-memory-value-limit: any
+  base-event-rel-memory-limit: any
+  base-event-tool-error-truncate: any
+  base-event-tool-result-truncate: any
+  base-event-web-call-budget: any

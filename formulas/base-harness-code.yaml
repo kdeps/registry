@@ -1,0 +1,12 @@
+name: base-harness-code
+version: 1.1.0
+type: harness
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/code/1.1.0.yaml
+sha256: c91c6a6c2567058cbb91e65cf0f5e2af56e6888720ff003e2af2ee8e4caa54b4
+description: 'kdeps harness: code'
+tags:
+  - kdeps
+  - harness
+license: Apache-2.0
+tokens: 77

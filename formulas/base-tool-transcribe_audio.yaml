@@ -1,0 +1,12 @@
+name: base-tool-transcribe_audio
+version: 1.2.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/transcribe_audio/1.2.0.yaml
+sha256: 2a34b1e1e3a411a64ecaab5aebda3b1022d1a31c262517353263f4aa3273788f
+description: 'Transcribe an audio or video file to text through a Whisper API: openai (default), groq, or local (a self-hosted OpenAI-compatible Whisper server). Supports mp3, mp4, mpeg, mpga, m4a, wav, webm. Returns the transcribed text. For offline transcription with no API key use transcribe_audio_offline.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 296

@@ -1,0 +1,11 @@
+name: base-policy-tool-schemas
+version: 1.1.1
+type: policy
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/policy/tool-schemas/1.1.1.yaml
+sha256: 7d06d0ea66abf56c48232262d8850396d526c2fd587856a109e2771355600bce
+description: 'kdeps policy: tool-schemas'
+tags:
+  - kdeps
+  - policy
+license: Apache-2.0

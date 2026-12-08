@@ -1,0 +1,15 @@
+name: base-component-approval_list
+version: 1.0.3
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_list/1.0.3.yaml
+sha256: dd0ba32acd8e6a54b59d733ce1ccdaf10f31320c19a664430cfe781c9e6dcd0c
+description: 'kdeps kdeps-component: approval_list'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-approval_list: any
+tokens: 15

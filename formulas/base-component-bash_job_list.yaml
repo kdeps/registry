@@ -1,0 +1,15 @@
+name: base-component-bash_job_list
+version: 1.0.3
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_job_list/1.0.3.yaml
+sha256: 1ba1f739cd3a1e89aa307194ae98e8cbf5ee462b516e7dd65aad18a39e86c792
+description: 'kdeps kdeps-component: bash_job_list'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-bash_job_list: any
+tokens: 17

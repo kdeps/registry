@@ -1,0 +1,12 @@
+name: base-tool-computer_use
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/computer_use/1.0.0.yaml
+sha256: b79c43cedd56a092cf4f80c31749e2581f0740214ce3c9da0277e6aa2afaf15f
+description: 'Do a task on this computer''s screen with Agent S (gui-agents): it looks at a screenshot, picks the next click, type, scroll or hotkey with a vision model, grounds it to screen coordinates with a grounding model (UI-TARS-1.5), runs it, and repeats until the task is done. Works in any desktop or web app. Use browser for a page whose selectors you know.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 700

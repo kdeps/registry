@@ -1,0 +1,15 @@
+name: base-component-embedding
+version: 1.0.2
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding/1.0.2.yaml
+sha256: 0e55912d8afca9585bc0f42aff86f658fbf1e1e11cbde6e1105cc6382676ab8d
+description: 'kdeps kdeps-component: embedding'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-embedding: any
+tokens: 368

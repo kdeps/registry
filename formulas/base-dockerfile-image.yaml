@@ -1,0 +1,11 @@
+name: base-dockerfile-image
+version: 1.2.0
+type: dockerfile
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/docker/image/1.2.0.yaml
+sha256: 270b97197610593e24b14a42d5ef9b6e9366bcd96b66ffd6612d2b4eeca84d72
+description: 'kdeps dockerfile: image'
+tags:
+  - kdeps
+  - dockerfile
+license: Apache-2.0

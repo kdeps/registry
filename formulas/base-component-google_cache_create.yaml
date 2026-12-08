@@ -1,0 +1,15 @@
+name: base-component-google_cache_create
+version: 1.1.1
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/google_cache_create/1.1.1.yaml
+sha256: 0e48da85110532e4baa7803b723c91a9fc8247c1971ed7ef7610316551684a64
+description: 'kdeps kdeps-component: google_cache_create'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-google_cache_create: any
+tokens: 97

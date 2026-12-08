@@ -1,0 +1,13 @@
+name: base-event-history-window-trim
+version: 1.0.7
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/history-window-trim/1.0.7.yaml
+sha256: c03cc63a4d21007647f3554905365507c4a08af08b0237505c1e3bf5e362e7f9
+description: 'kdeps event: history-window-trim'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-drop_oldest: any

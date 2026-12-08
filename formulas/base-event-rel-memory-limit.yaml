@@ -1,0 +1,13 @@
+name: base-event-rel-memory-limit
+version: 1.0.6
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/rel-memory-limit/1.0.6.yaml
+sha256: 98b15be42dc30eb08ac59e4699eac2235b15ee47cd9c91a9cf1cf04457a2f179
+description: 'kdeps event: rel-memory-limit'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-cap: any

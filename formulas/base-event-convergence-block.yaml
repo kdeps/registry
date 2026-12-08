@@ -1,0 +1,13 @@
+name: base-event-convergence-block
+version: 1.0.6
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/convergence-block/1.0.6.yaml
+sha256: c4ea8af6f17acfcd5b5651fed28df1c9f3ab814c60f45e96bd4e144fdd932b0d
+description: 'kdeps event: convergence-block'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-force_answer: any

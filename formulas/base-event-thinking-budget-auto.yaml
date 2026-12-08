@@ -1,0 +1,13 @@
+name: base-event-thinking-budget-auto
+version: 1.0.3
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/thinking-budget-auto/1.0.3.yaml
+sha256: 3c2090c2a1fdc7a487b727e243569cd85a8226d4bc38405e358bbb7cb79954be
+description: 'kdeps event: thinking-budget-auto'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-cap: any

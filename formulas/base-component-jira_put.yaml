@@ -1,0 +1,15 @@
+name: base-component-jira_put
+version: 1.0.1
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jira_put/1.0.1.yaml
+sha256: 10c6e1b7c7f27dc10f0e8292799ecc0bc417b663247dc3cb741b6af7be647013
+description: 'kdeps kdeps-component: jira_put'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-jira_put: any
+tokens: 79

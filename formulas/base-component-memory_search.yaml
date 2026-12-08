@@ -1,0 +1,15 @@
+name: base-component-memory_search
+version: 1.0.3
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_search/1.0.3.yaml
+sha256: 2cce6c15a4da750ade97f38ef107767a99ce805a244e22ec0ba4e207b13541c3
+description: 'kdeps kdeps-component: memory_search'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-memory_search: any
+tokens: 40

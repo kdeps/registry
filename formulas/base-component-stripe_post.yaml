@@ -1,0 +1,15 @@
+name: base-component-stripe_post
+version: 1.0.1
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/stripe_post/1.0.1.yaml
+sha256: d5bf90f1e54b3ea8d102d9e317b1be6cdb6f6794ef3540185875b3d2add904f8
+description: 'kdeps kdeps-component: stripe_post'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-stripe_post: any
+tokens: 104

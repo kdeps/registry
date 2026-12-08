@@ -1,0 +1,11 @@
+name: base-recipe-vllm
+version: 1.0.1
+type: recipe
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/vllm/1.0.1.yaml
+sha256: 20ed96670539e20b32a746f3085ffb9131d6f8c15dabc1ebd0cd713f55c46700
+description: High-throughput OpenAI-compatible server (vLLM) for GPU inference
+tags:
+  - kdeps
+  - recipe
+license: Apache-2.0

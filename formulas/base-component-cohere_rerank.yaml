@@ -1,0 +1,15 @@
+name: base-component-cohere_rerank
+version: 1.0.3
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/cohere_rerank/1.0.3.yaml
+sha256: 4ec95f602d6cfa976716c415ef704415cdf340483758ee4f38942ce403a206d0
+description: 'kdeps kdeps-component: cohere_rerank'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-cohere_rerank: any
+tokens: 130

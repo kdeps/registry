@@ -1,0 +1,15 @@
+name: base-component-slack_socket_open
+version: 1.0.1
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_socket_open/1.0.1.yaml
+sha256: 78a2965a00d1c28f92febb732bed602813fc6d39c9f20f588b34e027545974f4
+description: 'kdeps kdeps-component: slack_socket_open'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-slack_socket_open: any
+tokens: 20

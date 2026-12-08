@@ -1,0 +1,13 @@
+name: base-event-file-call-budget
+version: 1.1.3
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/file-call-budget/1.1.3.yaml
+sha256: 19315edeca56f03f69cc94a9c192367e54a5b27070c78f5488cc0d076cc9bf69
+description: 'kdeps event: file-call-budget'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-block: any

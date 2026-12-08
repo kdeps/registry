@@ -1,0 +1,12 @@
+name: base-tool-subagent
+version: 1.1.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/subagent/1.1.0.yaml
+sha256: ce7c3e83bf51f15d9aad0c98d9bfaee8690a823399586176da924bf9fe1cdbff
+description: 'Hand a task to a subagent, a fresh agent that has not seen this conversation. It reads files and searches with read-only tools, then returns a report. Use it for a second opinion with no shared assumptions, such as reviewing a design or a change. State everything it needs in task, and name every file it must read by absolute path: it does not know this skill''s or project''s folders. Several subagent calls in one reply run in parallel.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 247

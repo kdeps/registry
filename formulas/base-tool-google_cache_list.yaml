@@ -1,0 +1,12 @@
+name: base-tool-google_cache_list
+version: 2.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/google_cache_list/2.0.0.yaml
+sha256: 0d6e6e9327147f275dee64ce6578e396df9aa08d59efcefc01716c1bfc929dc3
+description: List all Google AI cached content entries. Returns a JSON array of cache names. Only available when GOOGLE_API_KEY is set.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 37

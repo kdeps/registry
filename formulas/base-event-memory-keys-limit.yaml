@@ -1,0 +1,13 @@
+name: base-event-memory-keys-limit
+version: 1.0.7
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-keys-limit/1.0.7.yaml
+sha256: 95a8e502545f748397230ea203a26fd3372698d27d2f01fb9b124516a92933ae
+description: 'kdeps event: memory-keys-limit'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-cap: any

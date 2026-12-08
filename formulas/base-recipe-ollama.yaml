@@ -1,0 +1,11 @@
+name: base-recipe-ollama
+version: 1.0.1
+type: recipe
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/ollama/1.0.1.yaml
+sha256: a52d8c3bf2cb8d71acd643c8a81723001528d2ca947801b9709121b7b48d15ef
+description: Ollama inference server with OpenAI-compatible /v1 surface
+tags:
+  - kdeps
+  - recipe
+license: Apache-2.0

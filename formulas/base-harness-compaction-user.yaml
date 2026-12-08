@@ -1,0 +1,12 @@
+name: base-harness-compaction-user
+version: 1.0.1
+type: harness
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/compaction-user/1.0.1.yaml
+sha256: c39ac07096ac4cd19e1f304773c5ef92f802703fe400afd66e6522a6f8a191c2
+description: 'kdeps harness: compaction-user'
+tags:
+  - kdeps
+  - harness
+license: Apache-2.0
+tokens: 294

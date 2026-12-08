@@ -1,0 +1,15 @@
+name: base-component-airtable_patch
+version: 1.0.1
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_patch/1.0.1.yaml
+sha256: 4047a49e43429b3461973c691ce5ab8d286fb3e9503e6b3cb7a4d4ba484f28e7
+description: 'kdeps kdeps-component: airtable_patch'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-airtable_patch: any
+tokens: 87

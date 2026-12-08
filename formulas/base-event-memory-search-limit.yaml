@@ -1,0 +1,13 @@
+name: base-event-memory-search-limit
+version: 1.0.3
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/memory-search-limit/1.0.3.yaml
+sha256: 6f1c3bce7f794c5dba095afff6cc9277c637812bcbfb641fe09cf0e4eb660346
+description: 'kdeps event: memory-search-limit'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
+dependencies:
+  base-action-cap: any

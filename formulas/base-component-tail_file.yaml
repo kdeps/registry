@@ -1,0 +1,15 @@
+name: base-component-tail_file
+version: 1.0.3
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/tail_file/1.0.3.yaml
+sha256: e871afc1ff3dfc9e32c3c50368dc287ab1cd6833af42fae0ba6c37276ca1c5a3
+description: 'kdeps kdeps-component: tail_file'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-tail_file: any
+tokens: 67

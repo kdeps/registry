@@ -1,0 +1,15 @@
+name: base-component-hf_search
+version: 1.0.2
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/hf_search/1.0.2.yaml
+sha256: c79cf8ea33f8effb3f9ed593cfc40cd0de853ca794eff4f381f7b90a2718993b
+description: 'kdeps kdeps-component: hf_search'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-hf_search: any
+tokens: 65

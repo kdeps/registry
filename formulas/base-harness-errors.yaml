@@ -1,0 +1,12 @@
+name: base-harness-errors
+version: 1.1.0
+type: harness
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/errors/1.1.0.yaml
+sha256: 946fcaf3fb950a6d49bde8b6a043706033235ae8d9d60c50058c5628a0f02e96
+description: 'kdeps harness: errors'
+tags:
+  - kdeps
+  - harness
+license: Apache-2.0
+tokens: 182

@@ -1,0 +1,15 @@
+name: base-component-search_local
+version: 1.3.2
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/search_local/1.3.2.yaml
+sha256: eaf0209a60dc570bccdbee83f19406bf2dff8a4a82fc88b48d27b7f0ecc424b7
+description: 'kdeps kdeps-component: search_local'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-search_local: any
+tokens: 277

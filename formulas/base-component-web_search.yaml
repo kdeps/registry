@@ -1,0 +1,15 @@
+name: base-component-web_search
+version: 1.0.3
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/web_search/1.0.3.yaml
+sha256: 0c9fadb126f82a906f54a3a0b7fd19daf3fb15fd0cc65dbcfbcae1adfc724c27
+description: 'kdeps kdeps-component: web_search'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-web_search: any
+tokens: 31

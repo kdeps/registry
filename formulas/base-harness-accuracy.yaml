@@ -1,0 +1,12 @@
+name: base-harness-accuracy
+version: 1.1.0
+type: harness
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/accuracy/1.1.0.yaml
+sha256: c4103a1d89db613444c9491472ea4d33c6c72c40c7121adb762c24f0cd5b4fbe
+description: 'kdeps harness: accuracy'
+tags:
+  - kdeps
+  - harness
+license: Apache-2.0
+tokens: 88
