@@ -1,9 +1,9 @@
 name: base-defaults-executors
-version: 1.8.6
+version: 1.8.7
 type: defaults
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/defaults/executors/1.8.6.yaml
-sha256: c34d1be4fc0fdb83b863f0dfbb616f39153733a8d8f5ab9425d6c4289b134c3e
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/defaults/executors/1.8.7.yaml
+sha256: 422ef9922cd8c8bac448d8b5a45600b309bb6874681f093796db727b584990ed
 description: 'kdeps defaults: executors'
 tags:
   - kdeps
