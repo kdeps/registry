@@ -1,9 +1,9 @@
 name: base-component-sql
-version: 1.0.4
+version: 1.0.5
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql/1.0.4.yaml
-sha256: 5ad20bfeda216a90424f05a7f56994a26fd68e1095bb237ab2f4155c4a0f6b89
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql/1.0.5.yaml
+sha256: 441c843580b87cb9dc7cf4125e6d30b685def24e0ede36fbea0240c6106aca31
 description: 'kdeps kdeps-component: sql'
 tags:
   - kdeps
