@@ -1,9 +1,9 @@
 name: base-model-pybot
-version: 1.0.0
+version: 1.0.1
 type: model
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/pybot/1.0.0.yaml
-sha256: 05c92fb69e03b8321c3ed9c181c3c2686967d2c60a02e1134a822f11a8498e26
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/pybot/1.0.1.yaml
+sha256: ff3d80f952f16a16b6d030491a46989f2461166aa6d36b3eda96e01225bc98a4
 description: 'kdeps model: pybot'
 tags:
   - kdeps
