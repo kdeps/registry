@@ -1,9 +1,9 @@
 name: base-model-gguf
-version: 1.0.62
+version: 1.0.63
 type: model
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/gguf/1.0.62.yaml
-sha256: 3e2d0fa8896694317a6ba7e2b77dd6a002f03650f9bcfab34353845d4cc3e4ee
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/gguf/1.0.63.yaml
+sha256: c7c71fe2b18a405b43ba8ecb9e430368d153ac19e397ae9198ded0d464afb8b5
 description: 'kdeps model: gguf'
 tags:
   - kdeps
