@@ -1,9 +1,9 @@
 name: base-template-api-service
-version: 3.0.8
+version: 3.0.9
 type: template
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/api-service/3.0.8.yaml
-sha256: 20ccd414afd05fd06593bdb33a512e6c496f2373fafee3358e94038188f82de6
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/api-service/3.0.9.yaml
+sha256: 919811ab9fcb2bcaac384b8cac9725e19207fe471647ea9aa5286407acb4392c
 description: 'kdeps template: api-service'
 tags:
   - kdeps
