@@ -1,9 +1,9 @@
 name: base-event-chat-retries
-version: 1.0.2
+version: 1.1.0
 type: event
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/chat-retries/1.0.2.yaml
-sha256: 191aedf2bc38f047e74e624d3fd03a63a52b13963ea67121da6007564dc64a2f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/chat-retries/1.1.0.yaml
+sha256: 31f175b08aa9bc4b08767c5d3db6623c6456dacaa31a3ee9121173e8d5bd8015
 description: 'kdeps event: chat-retries'
 tags:
   - kdeps

@@ -1,0 +1,11 @@
+name: base-event-model-busy-fallback
+version: 1.0.0
+type: event
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/events/model-busy-fallback/1.0.0.yaml
+sha256: b4bb5e824ab48b9d7b1616f1923aad1f9b7e62b258af2ff633ab0dcccc763e0a
+description: 'kdeps event: model-busy-fallback'
+tags:
+  - kdeps
+  - event
+license: Apache-2.0
