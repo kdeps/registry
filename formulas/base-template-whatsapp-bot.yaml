@@ -1,9 +1,9 @@
 name: base-template-whatsapp-bot
-version: 4.0.0
+version: 4.1.0
 type: template
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/whatsapp-bot/4.0.0.yaml
-sha256: 0df9c085bc06b95802b0feef5beae58966fefe990b5a3f762bcf8b1f998473ac
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/whatsapp-bot/4.1.0.yaml
+sha256: e877e0821f5582fb9c38397a4e62459a914f4f6850ac785760e332b862dc70d4
 description: 'kdeps template: whatsapp-bot'
 tags:
   - kdeps
