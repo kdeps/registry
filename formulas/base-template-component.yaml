@@ -1,9 +1,9 @@
 name: base-template-component
-version: 1.0.0
+version: 1.0.1
 type: template
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/component/1.0.0.yaml
-sha256: fb76feaff423eebcf7f3641e203178559f9e5366f9f277617e335018accfc91f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/component/1.0.1.yaml
+sha256: 50f0f646e29ba46b9e9a8e6fbe4ec6564c56abe52e4439e75a301abe25747d53
 description: 'kdeps template: component'
 tags:
   - kdeps
