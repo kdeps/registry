@@ -1,15 +1,15 @@
 name: base-component-python
-version: 1.0.2
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/python/1.0.2.yaml
-sha256: e7b954c6e6f0279664a79894353fd1b3836701ea82c537a1b874a4d0638b78fa
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/python/1.1.0.yaml
+sha256: 19a6298cbe13ae6c3149e1ef65fb36d26149e0d01a0aed960aab464cee8649b9
 description: 'kdeps kdeps-component: python'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.10.0'
   base-tool-python: any
 tokens: 276
