@@ -1,9 +1,9 @@
 name: base-component-jev_decide
-version: 1.0.0
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jev_decide/1.0.0.yaml
-sha256: 5a5364de35a6563d54539db0c86f0dc5e306880ade2a726bfa1dcf4148cc3717
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jev_decide/1.1.0.yaml
+sha256: 369ca6b9b6e5d02916c9f1ddb488c9acf83deffe2e7e2f8438136037e2094423
 description: 'kdeps kdeps-component: jev_decide'
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-jev_decide: any
-tokens: 182
+tokens: 229
