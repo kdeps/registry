@@ -1,0 +1,12 @@
+name: base-tool-jev_decide
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/jev_decide/1.0.0.yaml
+sha256: 66a2415aff51b696bfa5ea9422e51b4a7fe08450ba00125b24dd700af27a4a06
+description: 'Make one typed decision with TypeSafe''s JEV model: give it the whole context (the request, earlier step outputs, the conversation, the action about to run) and a question with fixed choices, and get back the chosen label, the probability of every choice and a confidence from 0 to 1. JEV writes no text, so it cannot invent an answer outside the choices. Use it to route, triage, or decide whether a person must approve a step. Requires TYPESAFE_API_KEY.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 338
