@@ -1,9 +1,9 @@
 name: base-policy-permission
-version: 1.5.0
+version: 1.6.0
 type: policy
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/policy/permission/1.5.0.yaml
-sha256: 89930a192db5c14b2b5180977111ca1442a6431f76963a7983629c0fc01f774c
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/policy/permission/1.6.0.yaml
+sha256: 4d06666d67d1bbfae40cb72a585e4be97cded8b1a26277a4a9987ecd6305a78e
 description: 'kdeps policy: permission'
 tags:
   - kdeps

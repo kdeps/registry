@@ -1,0 +1,15 @@
+name: base-component-sql_read
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_read/1.0.0.yaml
+sha256: d0c199009fc66121924f47dc5e0d81cffa4e2597b8f8e803916032893c4e3017
+description: 'kdeps kdeps-component: sql_read'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-sql_read: any
+tokens: 193
