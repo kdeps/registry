@@ -1,12 +1,12 @@
 name: base-tool-embedding_search
-version: 1.1.0
+version: 1.2.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/embedding_search/1.1.0.yaml
-sha256: f1aefac46c5993ba6e1bcb12311ab3ed13005e94c5b24bd2b593e97f51777fc0
-description: 'Search for documents semantically similar to a query in the local embedding database. Returns ranked results with similarity scores. Requires: query (natural language search query), collection (name of the document collection). Optional: limit (max results, default 5).'
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/embedding_search/1.2.0.yaml
+sha256: 839ce35eff445512d4e8baff7b102b620e33de61e7b546ae6beba815593f3557
+description: 'Search the texts indexed in the local embedding database by keyword. A text matches when it holds any word of the query (by stem); rare words count most. Returns the texts best first, each with a score from 0 to 1. Put the words the answer would contain in the query ("refund days"), not only the question. Requires: query, collection (name of the document collection). Optional: limit (max results, default 5).'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 143
+tokens: 186
