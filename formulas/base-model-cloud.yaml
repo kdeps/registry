@@ -1,9 +1,9 @@
 name: base-model-cloud
-version: 1.1.0
+version: 1.2.0
 type: model
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/cloud/1.1.0.yaml
-sha256: f209585288039ae695a528511f0c92444b826be175c929348a509ca90e0f77d7
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/cloud/1.2.0.yaml
+sha256: 29a45abc5f3956afde22db4b18cfc41f6ba3249b2d03c0661e0446c1e9bb018b
 description: 'kdeps model: cloud'
 tags:
   - kdeps

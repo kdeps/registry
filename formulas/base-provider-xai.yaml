@@ -1,9 +1,9 @@
 name: base-provider-xai
-version: 1.0.0
+version: 1.1.0
 type: provider
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/xai/1.0.0.yaml
-sha256: 1ec2d6c7c6cf6c07207bf70eab5be260c3bc77ecdf1c846bc5e04e7cfa519433
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/xai/1.1.0.yaml
+sha256: 57c07f4006786455f164e048e61258d1680001bcbafc871063aea66361d860de
 description: 'kdeps provider: xai'
 tags:
   - kdeps

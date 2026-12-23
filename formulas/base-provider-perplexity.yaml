@@ -1,9 +1,9 @@
 name: base-provider-perplexity
-version: 1.0.0
+version: 1.1.0
 type: provider
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/perplexity/1.0.0.yaml
-sha256: da84d3e598bad104c1e222413eac0c83c1321a8feaee75d434cbabd84c6b1fe8
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/perplexity/1.1.0.yaml
+sha256: 69ee5f5ca2c1724ef970d7ec4a4636deea8084793d4482f749005acc81ff5c38
 description: 'kdeps provider: perplexity'
 tags:
   - kdeps

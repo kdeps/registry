@@ -1,9 +1,9 @@
 name: base-provider-cohere
-version: 1.0.0
+version: 1.1.0
 type: provider
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/cohere/1.0.0.yaml
-sha256: 85938167e88240bbc33ec6a5ec71d009fff83f77143c03f873280ca854b17e2a
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/cohere/1.1.0.yaml
+sha256: 091c696d69247a83266db18783d1d7570a7b938ade8d50a39941d8efad118f60
 description: 'kdeps provider: cohere'
 tags:
   - kdeps

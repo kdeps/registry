@@ -1,9 +1,9 @@
 name: base-provider-together
-version: 1.0.0
+version: 1.1.0
 type: provider
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/together/1.0.0.yaml
-sha256: fd778b428f82f71d5d63c45747f01da9e03a7e515f9f8b6548b193bb0435a196
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/together/1.1.0.yaml
+sha256: df7ed2b2479a93acb9eadc712eca4d0fbde05baf4e8a3c8ca7c7bcea90750c49
 description: 'kdeps provider: together'
 tags:
   - kdeps

@@ -1,9 +1,9 @@
 name: base-provider-deepseek
-version: 1.0.0
+version: 1.1.0
 type: provider
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/deepseek/1.0.0.yaml
-sha256: 01bd0dc9d82159b4b1a6a7d5ff41ce95f410f745dee7d3193b43f83e4b26b943
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/deepseek/1.1.0.yaml
+sha256: 2d7e11f28f82672abf750da06d3cf57f470762d06b9513e254ebabe3f0bd83bb
 description: 'kdeps provider: deepseek'
 tags:
   - kdeps
