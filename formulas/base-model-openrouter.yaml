@@ -1,9 +1,9 @@
 name: base-model-openrouter
-version: 1.0.26
+version: 1.0.27
 type: model
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/openrouter/1.0.26.yaml
-sha256: e47eae7a2f17b1d9058bdaae773c4c0777d7f24328adcbc0c2c12ae9d16df574
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/openrouter/1.0.27.yaml
+sha256: f8029743060f30c7792422d27f08fe4442cb72702bf42398276a2bcf019ef90b
 description: 'kdeps model: openrouter'
 tags:
   - kdeps
