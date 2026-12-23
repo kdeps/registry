@@ -1,9 +1,9 @@
 name: base-component-exec
-version: 1.0.2
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exec/1.0.2.yaml
-sha256: c2164b6287276f362a1dd7ea5e47d43de2b90fe014009199be07081a5e0bfae3
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exec/1.1.0.yaml
+sha256: 8df72698d8ea142168d05f967a31c5fdfeab530ba06bda257e61e13ada49a19e
 description: 'kdeps kdeps-component: exec'
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-exec: any
-tokens: 181
+tokens: 239
