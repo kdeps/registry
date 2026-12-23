@@ -1,9 +1,9 @@
 name: base-component-sql
-version: 1.0.5
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql/1.0.5.yaml
-sha256: 441c843580b87cb9dc7cf4125e6d30b685def24e0ede36fbea0240c6106aca31
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql/1.1.0.yaml
+sha256: dc4eb6c23de6b9c267b713bf8d9a5882681f81e0386b6b85e177cba5c979ce4e
 description: 'kdeps kdeps-component: sql'
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: '>=1.0.4'
   base-tool-sql_ops: any
-tokens: 320
+tokens: 347
