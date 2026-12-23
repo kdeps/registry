@@ -1,9 +1,9 @@
 name: base-manifest-manifests
-version: 1.2.0
+version: 1.3.0
 type: manifest
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/k8s/manifests/1.2.0.yaml
-sha256: 58dc3d3e692d2af241411fe5f679d15799fc434838465058b5df41732fd564b3
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/k8s/manifests/1.3.0.yaml
+sha256: 9dde697271933f0b55f436bf26040435495740fbc76b24db9914210956e5b258
 description: 'kdeps manifest: manifests'
 tags:
   - kdeps
