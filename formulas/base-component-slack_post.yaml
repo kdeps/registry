@@ -1,9 +1,9 @@
 name: base-component-slack_post
-version: 1.0.1
+version: 1.0.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_post/1.0.1.yaml
-sha256: add1ab102d9fa4b37631bdbb6d85fc02484b0c4f0933136afb70668c5b50e8d6
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_post/1.0.2.yaml
+sha256: cceec7194e08c3c3bb2e24602cec428efb8de2aee8ed84b53a0bbaae945eb17f
 description: 'kdeps kdeps-component: slack_post'
 tags:
   - kdeps

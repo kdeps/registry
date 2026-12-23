@@ -1,9 +1,9 @@
 name: base-component-slack_get
-version: 1.0.1
+version: 1.0.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_get/1.0.1.yaml
-sha256: 17bfbac3053cb59022684deb59556325a4cf27c5e8db8abdffed7b06f9ca8750
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_get/1.0.2.yaml
+sha256: 22672aca34810c070c3aef3e1423f5dcbf9557cc9e16eebde5ad82df8cbb873c
 description: 'kdeps kdeps-component: slack_get'
 tags:
   - kdeps
