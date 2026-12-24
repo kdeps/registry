@@ -1,9 +1,9 @@
 name: base-recipe-llama-server
-version: 1.0.1
+version: 1.1.0
 type: recipe
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/llama-server/1.0.1.yaml
-sha256: 5f4b03f402adb704c9929cd6c72341cf085941be9872f601f561f7ad11bc875c
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/llama-server/1.1.0.yaml
+sha256: cd461d8d5c850cbe7d7f54d3d4b78aed0c902ee7e3934ac3d620a1c45a6b2aeb
 description: llama.cpp llama-server serving GGUF weights over OpenAI-compatible /v1
 tags:
   - kdeps

@@ -1,9 +1,9 @@
 name: base-recipe-sglang
-version: 1.0.1
+version: 1.1.0
 type: recipe
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/sglang/1.0.1.yaml
-sha256: d0759a2d617ded54ceecf22e2053f2cd6517f6ca82a7c660c30e913d0cbc1ea8
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/sglang/1.1.0.yaml
+sha256: e7f4e6e5eec502a532038a53a080d0e9670a5706b12dd4713ac5a9ca558fd18b
 description: SGLang OpenAI-compatible serving runtime (GPU)
 tags:
   - kdeps

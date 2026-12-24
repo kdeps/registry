@@ -1,9 +1,9 @@
 name: base-recipe-llamafile
-version: 1.0.1
+version: 1.1.0
 type: recipe
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/llamafile/1.0.1.yaml
-sha256: 301b34450133e96a00a7fe781d831764554d70c76f862b97509c336c19cffe3e
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/recipes/llamafile/1.1.0.yaml
+sha256: 80f40b670af24937511d0d12f9121ccedf5d61e691888c337ea0448852ffd396
 description: Self-contained .llamafile binary serving OpenAI-compatible /v1
 tags:
   - kdeps
