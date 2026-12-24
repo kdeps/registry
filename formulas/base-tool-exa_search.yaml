@@ -1,12 +1,12 @@
 name: base-tool-exa_search
-version: 1.2.0
+version: 1.3.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/exa_search/1.2.0.yaml
-sha256: fb95313879d669ec284119c2b74780f64bb732b10b230ecfc867ebfb629ccfbd
-description: Search the web using Exa (formerly Metaphor) neural search. Finds highly relevant URLs and content using AI-powered link prediction. Best for research, finding authoritative sources, and content discovery. Requires EXA_API_KEY.
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/exa_search/1.3.0.yaml
+sha256: e1f59edbfc14ff075d149ebfbe91cf1f52cc2260b266ba5389a3de6e6149bd75
+description: Search the web using Exa (formerly Metaphor) neural search. Finds highly relevant pages, each with the passages that match. Best for research, finding authoritative sources, and content discovery. Requires EXA_API_KEY.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 89
+tokens: 146
