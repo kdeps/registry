@@ -1,9 +1,9 @@
 name: base-component-browser
-version: 1.1.0
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/browser/1.1.0.yaml
-sha256: 76011a7e12d0fb5fd3b7df3e672986d74d2a965fd2546238912f388ae2370505
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/browser/1.2.0.yaml
+sha256: c257644c8871556d1803652df6d3d8baac200f766aba73a213bb11c56a8200f2
 description: 'kdeps kdeps-component: browser'
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-browser: any
-tokens: 445
+tokens: 495

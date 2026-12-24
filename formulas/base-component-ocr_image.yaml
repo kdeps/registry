@@ -1,9 +1,9 @@
 name: base-component-ocr_image
-version: 1.0.4
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_image/1.0.4.yaml
-sha256: 5f8bc845dfa8db8c59d8f017c74a889ca0473d7854236f800a5e8ae10793bfb0
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_image/1.1.0.yaml
+sha256: af5a42f21dc3ce6aefb0bdeb9312e5090a082ee3afa90c19c41b0303a9ccbfbb
 description: 'kdeps kdeps-component: ocr_image'
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-ocr_image: any
-tokens: 159
+tokens: 166

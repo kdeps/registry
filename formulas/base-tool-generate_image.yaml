@@ -1,0 +1,12 @@
+name: base-tool-generate_image
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/generate_image/1.0.0.yaml
+sha256: 4dc9bc31e90cb907251a3c1b640deebf4e60220e040a5b7c3f024eccb789824c
+description: 'Make a picture from a text with an image model: openai (default) or local (a server of your own). Returns the path of the picture file. Each call costs money at the provider: make one picture, not several versions, unless asked.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 365

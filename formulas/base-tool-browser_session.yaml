@@ -1,9 +1,9 @@
 name: base-tool-browser_session
-version: 1.1.0
+version: 1.2.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/browser_session/1.1.0.yaml
-sha256: d55e39e8d6d2aa57c4b4e60ff2d682a68a598699d3454b1e3cd95facf60a8fdf
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/browser_session/1.2.0.yaml
+sha256: cb93a195f8b223dd17e5f77941cafa21d346aadebfd80f9a4e9805c8f7a8c229
 description: Open, list or close a long-lived Chromium session, or list its replays. open returns a CDP URL that Playwright, Puppeteer or the browser tool connects to, and a live view URL that shows the screen and takes mouse and keyboard input. The session stops after idleTimeout with no client. Cookies and storage stay in the session profile for the next open.
 tags:
   - kdeps

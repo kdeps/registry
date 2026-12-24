@@ -1,0 +1,15 @@
+name: base-component-ocr_pdf
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_pdf/1.0.0.yaml
+sha256: 73897d42fa8ea6a5e836f7704d8e40a1e45931b3a9f2ba4d2c4b5ba4ffbd2c9f
+description: 'kdeps kdeps-component: ocr_pdf'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-ocr_pdf: any
+tokens: 151
