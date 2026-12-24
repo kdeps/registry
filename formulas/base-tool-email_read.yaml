@@ -1,0 +1,12 @@
+name: base-tool-email_read
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/email_read/1.0.0.yaml
+sha256: 3298c87fc657572ce8fcaff7745f4436f63fd75b6dbb5431826d92ddd16e8cb0
+description: Read emails of the mailbox in EMAIL_ADDRESS over IMAP, the newest first. Filter by sender, subject, date and unread. Returns a JSON list. Requires EMAIL_ADDRESS and EMAIL_PASSWORD, or the vault secrets email_address and email_password.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 367

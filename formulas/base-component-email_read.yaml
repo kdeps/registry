@@ -1,0 +1,15 @@
+name: base-component-email_read
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/email_read/1.0.0.yaml
+sha256: d26647c1a5a3f67e7eca38bfb4c3955333bcad69f5ab5e7c9441e84632add286
+description: 'kdeps kdeps-component: email_read'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-email_read: any
+tokens: 313

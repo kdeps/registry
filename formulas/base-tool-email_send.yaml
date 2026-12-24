@@ -1,0 +1,12 @@
+name: base-tool-email_send
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/email_send/1.0.0.yaml
+sha256: 79055d6e129e6127ff7004f63ae61c961755e4ff978a0284026c8d5617af6389
+description: Send an email from the address in EMAIL_ADDRESS, with text or HTML and attachments. Returns JSON with message_id and the addresses it went to. Requires EMAIL_ADDRESS and EMAIL_PASSWORD, or the vault secrets email_address and email_password.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 347
