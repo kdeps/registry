@@ -1,0 +1,12 @@
+name: base-tool-github_put
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/github_put/1.0.0.yaml
+sha256: fcb56c6cc047bf3624478d973c5ae11afafd82dcaa3dcb72ddd62f305ddf6651
+description: PUT a JSON body to https://api.github.com/PATH and return the JSON. Use it to write a file (contents), to merge a pull request and to replace labels. Requires GITHUB_TOKEN, GH_TOKEN or the vault secret github_token.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 143

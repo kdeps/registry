@@ -1,0 +1,12 @@
+name: base-tool-github_patch
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/github_patch/1.0.0.yaml
+sha256: 8b3ffec3033746758dc1c15f7d2c599545d00cdaae2b7e999051a108a49e0afa
+description: 'Change something on GitHub: PATCH a JSON body to https://api.github.com/PATH and return the JSON. Use it to close, reopen or edit an issue or a pull request, and to edit a comment. Requires GITHUB_TOKEN, GH_TOKEN or the vault secret github_token.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 153

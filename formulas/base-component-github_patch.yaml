@@ -1,0 +1,15 @@
+name: base-component-github_patch
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_patch/1.0.0.yaml
+sha256: 26bb47fa6a2bd0199d51c4df89094d355e7a3d48352dc69d5d36e00550dc2563
+description: 'kdeps kdeps-component: github_patch'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-github_patch: any
+tokens: 89
