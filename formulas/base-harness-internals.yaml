@@ -1,12 +1,12 @@
 name: base-harness-internals
-version: 1.1.1
+version: 1.2.0
 type: harness
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/internals/1.1.1.yaml
-sha256: 425f654d22a3b6d5dff62cbb4e7bdf86df2965daaab43790e526dd02f09f4d5e
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/internals/1.2.0.yaml
+sha256: e96ccc9322eb77446d8d057e1ddaf0c75a9b88153855597d030cc224ddb4eb9c
 description: 'kdeps harness: internals'
 tags:
   - kdeps
   - harness
 license: Apache-2.0
-tokens: 400
+tokens: 406
