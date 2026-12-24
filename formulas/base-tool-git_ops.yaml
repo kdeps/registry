@@ -1,12 +1,12 @@
 name: base-tool-git_ops
-version: 2.1.0
+version: 2.2.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/git_ops/2.1.0.yaml
-sha256: ec38addcd71532c35cd0efbac2db37d514ab6e63880801b892dfc9eac4529e75
-description: 'Run one structured git operation and return its JSON result. Operations: status, diff, log, show, branch, remote, add, commit, checkout, init, clone, push, pull. Requires: operation, and url for clone. Optional: workingDir, paths, message, branch, remote, args, maxCount, dryRun.'
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/git_ops/2.2.0.yaml
+sha256: 44a06a740e4ad92b5af5b1674f23e064da809dc4ee329e67619d8a6be5b2d4f6
+description: 'Run one structured git operation and return its JSON result. Operations: status, diff, log, show, branch, remote, add, commit, checkout, init, clone, push, pull. Requires: operation, and url for clone. Optional: workingDir, paths, message, branch, create, remote, staged, args, maxCount, dryRun.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 322
+tokens: 395
