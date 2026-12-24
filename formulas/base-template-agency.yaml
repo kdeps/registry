@@ -1,9 +1,9 @@
 name: base-template-agency
-version: 2.1.0
+version: 2.2.0
 type: template
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/agency/2.1.0.yaml
-sha256: 59aa5bf8a13c4c54e81583c57c59d36d971541c0b285bdfbf5d28d81a145ee9b
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/agency/2.2.0.yaml
+sha256: 12d8512d8301aea5a713f8acdac0f5a03fa12baeac39e33838caf07e86d8cc98
 description: 'kdeps template: agency'
 tags:
   - kdeps
