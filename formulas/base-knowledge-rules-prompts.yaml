@@ -1,9 +1,9 @@
 name: base-knowledge-rules-prompts
-version: 2.0.1
+version: 2.1.0
 type: knowledge-rules
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/knowledge/prompts/2.0.1.yaml
-sha256: 68f34e5a6e62ff8697e3786033d044d3cd913aaef78e489371c6a1146f82315d
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/knowledge/prompts/2.1.0.yaml
+sha256: 357a99bfd4de407f50afa3d7060714b631881d21beebbc3c64893708ecd6aa11
 description: 'kdeps knowledge-rules: prompts'
 tags:
   - kdeps
