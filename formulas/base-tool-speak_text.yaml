@@ -1,0 +1,12 @@
+name: base-tool-speak_text
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/speak_text/1.0.0.yaml
+sha256: 30b50fe84c28c9a5c4d72ba8c35c0a891b52c9d4a4eb2675ca2416e0baf25a32
+description: 'Turn text into speech and save it as a sound file. Backends: elevenlabs (default), groq, or local (a self-hosted OpenAI-compatible speech server). Returns the path of the file. With no API key and no network, use speak_text_offline.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 315

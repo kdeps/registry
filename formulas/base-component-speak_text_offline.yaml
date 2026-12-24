@@ -1,0 +1,15 @@
+name: base-component-speak_text_offline
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/speak_text_offline/1.0.0.yaml
+sha256: fc4ed145578a85ac067bd795b0439132726acacae3c8869d233cc02d6065c1d3
+description: 'kdeps kdeps-component: speak_text_offline'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-speak_text_offline: any
+tokens: 151

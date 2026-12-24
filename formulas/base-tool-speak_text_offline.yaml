@@ -1,0 +1,12 @@
+name: base-tool-speak_text_offline
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/speak_text_offline/1.0.0.yaml
+sha256: 888c2ecf61904c8b4778002233b04cb963c9ac43850d89b71aeace632b1301f7
+description: 'Turn text into speech with espeak-ng and save it as a WAV file: no API key, no network. The voice sounds like a robot; for a natural voice, use speak_text. Returns the path of the file.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 167
