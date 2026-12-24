@@ -1,9 +1,9 @@
 name: base-knowledge-rules-check
-version: 2.0.1
+version: 2.1.0
 type: knowledge-rules
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/knowledge/check/2.0.1.yaml
-sha256: b8ce9de74d9a9cb1e391026857811f51d4fa3bc2382f9e0f0f2ea4168aec9216
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/knowledge/check/2.1.0.yaml
+sha256: 9a31de1eff19f342645dcf43eb38146f641d53049c5d9381e0ace4ea698cf9c8
 description: 'kdeps knowledge-rules: check'
 tags:
   - kdeps

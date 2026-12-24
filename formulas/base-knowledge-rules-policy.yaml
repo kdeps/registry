@@ -1,9 +1,9 @@
 name: base-knowledge-rules-policy
-version: 2.0.0
+version: 2.1.0
 type: knowledge-rules
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/knowledge/policy/2.0.0.yaml
-sha256: b38b18c5d80b8d3e13f87eeec0214f7ec4f1d63e2f88b2ec0bf8382ac1e13f9f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/knowledge/policy/2.1.0.yaml
+sha256: 7c2d2908d856395cd02bde3f683db6578dd7685e745b5b31798834e37a7583a6
 description: 'kdeps knowledge-rules: policy'
 tags:
   - kdeps
