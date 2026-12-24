@@ -1,9 +1,9 @@
 name: base-template-knowledge
-version: 3.0.0
+version: 3.0.1
 type: template
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/knowledge/3.0.0.yaml
-sha256: 24d28ccfebe27040c77ec400fe350f293bb0a94bc8d6e3924b2980038f0cc41b
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/knowledge/3.0.1.yaml
+sha256: e2fc84d83fa61fa76a927d73bb09a832a672d3df2ada53e8bbbfd29a3ac4e71e
 description: 'kdeps template: knowledge'
 tags:
   - kdeps
