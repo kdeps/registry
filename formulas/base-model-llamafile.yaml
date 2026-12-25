@@ -1,9 +1,9 @@
 name: base-model-llamafile
-version: 1.0.76
+version: 1.0.77
 type: model
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/llamafile/1.0.76.yaml
-sha256: a2e9e7b946a94b6b62725f317def4beeb2375b137f7803d4f54cc4bdeea92248
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/models/llamafile/1.0.77.yaml
+sha256: 2318b4d62acfed221d2b1b48a5e4a700d28f5bed81490053e9a3ceb2014a38d3
 description: 'kdeps model: llamafile'
 tags:
   - kdeps
