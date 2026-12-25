@@ -1,9 +1,9 @@
 name: base-memory-rules-rules
-version: 1.6.0
+version: 1.7.0
 type: memory-rules
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/memory/rules/1.6.0.yaml
-sha256: 4a90936ae8ad868c63642d176cff8caae5e25d4bfc219e90a1990011823db24e
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/memory/rules/1.7.0.yaml
+sha256: 6a31e7c9c050b8e5225d3df150d9725cf6e4bbf7d2e19b7bc7bbed696425276a
 description: 'kdeps memory-rules: rules'
 tags:
   - kdeps

@@ -1,9 +1,9 @@
 name: base-knowledge-rules-recall
-version: 2.1.0
+version: 2.2.0
 type: knowledge-rules
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/knowledge/recall/2.1.0.yaml
-sha256: 397be440042be28df9fe333445d0cba07fe59cf377a0094f67379a3b5e325ff2
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/knowledge/recall/2.2.0.yaml
+sha256: a66cedfee99f3fc3f66a893d40e6eb05137888dc0a344a7d5e400d241936ff2a
 description: 'kdeps knowledge-rules: recall'
 tags:
   - kdeps
