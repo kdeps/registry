@@ -1,9 +1,9 @@
 name: base-schema-v1
-version: 2.31.0
+version: 2.32.0
 type: schema
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/schemas/v1/2.31.0.yaml
-sha256: c77f90a5191dcd43f23af35a6706c1d6ced239ec052db3c97c75565be921688e
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/schemas/v1/2.32.0.yaml
+sha256: a5c060a872722a5100d4622340fb4a1108059d44fe25a55ea7df4cafc705b86b
 description: 'kdeps schema: v1'
 tags:
   - kdeps
