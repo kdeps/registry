@@ -1,9 +1,9 @@
 name: base-tool-web_scraper
-version: 2.1.0
+version: 2.2.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/web_scraper/2.1.0.yaml
-sha256: c8406429746a290fd8e76411fc6d34451c4fbccd4be2dba554f0d9c94a2c93e8
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/web_scraper/2.2.0.yaml
+sha256: b1b211194ffa247277746645d47965835fc7bf39e23150815c13b06a18363662
 description: Fetch and extract readable text content from any web URL. Returns page title, headers, body content, and links. Use when you need to read a specific web page, article, or documentation URL.
 tags:
   - kdeps

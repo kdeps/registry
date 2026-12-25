@@ -1,9 +1,9 @@
 name: base-component-file
-version: 1.0.5
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file/1.0.5.yaml
-sha256: feb601ec8117085bac8a119f506485b9ef289ec3ce1eebe744f51df28e1aa278
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file/1.1.0.yaml
+sha256: 63712acbada15058778608d1cead697ff79270784be27a8b5544e3218c628cd5
 description: 'kdeps kdeps-component: file'
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-file_ops: any
-tokens: 403
+tokens: 430
