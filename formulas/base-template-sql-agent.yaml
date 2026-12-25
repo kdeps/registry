@@ -1,9 +1,9 @@
 name: base-template-sql-agent
-version: 3.1.2
+version: 3.2.0
 type: template
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/sql-agent/3.1.2.yaml
-sha256: 3dbeddc25fcaea4353abe5239c160063a10d984ff18a73c62b22b686e278a08b
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/sql-agent/3.2.0.yaml
+sha256: c8f0b1f9a094c8a7ce77de68bafc47a1e33d34f8c19390d4a89fb053b8c81541
 description: 'kdeps template: sql-agent'
 tags:
   - kdeps
