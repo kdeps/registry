@@ -1,9 +1,9 @@
 name: base-component-bash_job_wait
-version: 1.0.3
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_job_wait/1.0.3.yaml
-sha256: 4ffb8350c54c41742d0d748937aa78e67f3f618db676603ba0167536b2b829ad
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_job_wait/1.1.0.yaml
+sha256: 717fc73b4e66625c794a4fdb721e487f4fc04be5acbbb8e61982c36329f07961
 description: 'kdeps kdeps-component: bash_job_wait'
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-bash_job_wait: any
-tokens: 46
+tokens: 80

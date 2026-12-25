@@ -1,0 +1,12 @@
+name: base-tool-bash_job_stop
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/bash_job_stop/1.0.0.yaml
+sha256: 7b18cb49283743717a2ae003c3b2b5af84ede89f7bc81924663e88f43d1a07df
+description: Stop a background job of bash_exec, such as a server, with the processes it started, and return the end of its output.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 65
