@@ -1,0 +1,12 @@
+name: base-tool-word_write
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/word_write/1.0.0.yaml
+sha256: 8ed4b98a852f34d262abadd5c0191ef4d075a1876276cead5d07b77a78da0d1e
+description: Make a Word (.docx) file. Give content as Markdown (headings, lists, tables, links, bold), or give template, a Word file with places such as {{name}}, and values to put in them. A file that is there is replaced.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 274
