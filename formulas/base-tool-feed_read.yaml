@@ -1,0 +1,12 @@
+name: base-tool-feed_read
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/feed_read/1.0.0.yaml
+sha256: 2a23f76aa2b2eb3edf3b122504d8dc3eb22b0a44e6d7804eaf3711a0681df2ed
+description: Read a news feed (RSS, Atom or JSON Feed) of a blog, a news site, a podcast or a list of releases. Returns its title and its items, the newest first. Give the address of the feed, or of a page that links to its feed.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 229

@@ -1,0 +1,15 @@
+name: base-component-feed_read
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/feed_read/1.0.0.yaml
+sha256: 6ea645c4a2e57b0556a6da347c09ea12e058dfaa0a0e5ca569414cd52ff7a3bf
+description: 'kdeps kdeps-component: feed_read'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-feed_read: any
+tokens: 127
