@@ -1,9 +1,9 @@
 name: base-dockerfile-image
-version: 1.8.0
+version: 1.8.1
 type: dockerfile
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/docker/image/1.8.0.yaml
-sha256: e644f977e6a6a6aecd7a65fa909fb735468b1fed9e340b39af038eb4c6a74737
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/docker/image/1.8.1.yaml
+sha256: 7da0c8a3dd75ea0be9c57c1f9c18cec219ec9c4386e512f236dbcae2ae3fb983
 description: 'kdeps dockerfile: image'
 tags:
   - kdeps
