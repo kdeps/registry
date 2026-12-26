@@ -1,0 +1,15 @@
+name: base-component-sheet_write
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sheet_write/1.0.0.yaml
+sha256: 34a9c0c301985eddaf357d135664454ac07fc401eb6d870c43e0db9cb683f98b
+description: 'kdeps kdeps-component: sheet_write'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-sheet_write: any
+tokens: 259

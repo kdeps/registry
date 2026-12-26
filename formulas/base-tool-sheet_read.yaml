@@ -1,0 +1,12 @@
+name: base-tool-sheet_read
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/sheet_read/1.0.0.yaml
+sha256: d2ca7cf6da5610b54e2daaaaa3db0ff06b6c6e0362bab6aa690c16ca7e1a6848
+description: Read the rows of a sheet of an Excel (.xlsx) or OpenDocument (.ods) file. Returns the names of the columns and each row as an object. Use this for a question about the data in a spreadsheet, and set maxRows for a first look at a large one.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 290
