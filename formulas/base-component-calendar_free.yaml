@@ -1,0 +1,15 @@
+name: base-component-calendar_free
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_free/1.0.0.yaml
+sha256: 4206b404865b9209898a65435596f7bb585b0c05e06774140b98111c02e7a047
+description: 'kdeps kdeps-component: calendar_free'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-calendar_free: any
+tokens: 377

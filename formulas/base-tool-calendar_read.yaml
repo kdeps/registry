@@ -1,0 +1,12 @@
+name: base-tool-calendar_read
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/calendar_read/1.0.0.yaml
+sha256: 786fcc7d10bc03bc71d7d47d41cc364395697607c92bd59a8408a06145d49a5f
+description: 'Read the events of a calendar in a period: appointments, meetings, holidays. An event that repeats is in the list one time for each day that it takes place. Without from and to, it is the next 7 days, today included.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 401

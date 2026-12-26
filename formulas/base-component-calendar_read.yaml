@@ -1,0 +1,15 @@
+name: base-component-calendar_read
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_read/1.0.0.yaml
+sha256: 0aab5808de2e685f941beadb2328be13d46081a9b7d2a3e56cc7ab3535f5255b
+description: 'kdeps kdeps-component: calendar_read'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-calendar_read: any
+tokens: 258
