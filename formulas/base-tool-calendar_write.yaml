@@ -1,12 +1,12 @@
 name: base-tool-calendar_write
-version: 1.0.0
+version: 1.1.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/calendar_write/1.0.0.yaml
-sha256: 6acd7ef94720e54289108e795f8d7be8ee608f5e7f44c750ed592cf57094b1d5
-description: Add an event to a calendar file (.ics), change one, or cancel one. A new event needs title and start. To change or cancel, give the id and only what changes. It can also make the invitation for the people who come.
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/calendar_write/1.1.0.yaml
+sha256: cfcd679dc2c53eb778e2e33e5d46e1ebad0b40595df21eacc89b44ae08e73b16
+description: Add an event to a calendar, change one, or cancel one. The calendar is a file (.ics) or one on a server. A new event needs title and start. To change or cancel, give the id and only what changes. It can also make the invitation for the people who come.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 676
+tokens: 712

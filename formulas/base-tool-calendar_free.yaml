@@ -1,12 +1,12 @@
 name: base-tool-calendar_free
-version: 1.0.0
+version: 1.1.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/calendar_free/1.0.0.yaml
-sha256: 8b0ba104d948ccdf09812e6c3f1207124f4449398a178868d890f28baeeea1ac
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/calendar_free/1.1.0.yaml
+sha256: 89e267cf87b1edb0ff7c289957ab5e59332b6aad461902ef6ffc0c9b34e6d396
 description: 'Find the times when an appointment is possible: inside the working hours, and with no event in the calendar. With more than one calendar, a time is free when it is free in all of them. Without from and to, it is the next 7 days, from now.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 434
+tokens: 452

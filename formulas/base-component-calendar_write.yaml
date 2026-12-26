@@ -1,9 +1,9 @@
 name: base-component-calendar_write
-version: 1.0.0
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_write/1.0.0.yaml
-sha256: 096ef3156eaa77e5a9cffbaceefb5e3e9d379c52eeb7653c4688b31f328b5108
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_write/1.1.0.yaml
+sha256: 3ced411fd444caa1599f44549a91fe76a091a011ec5e0c7a25da63a5bf854b2c
 description: 'kdeps kdeps-component: calendar_write'
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-calendar_write: any
-tokens: 639
+tokens: 672
