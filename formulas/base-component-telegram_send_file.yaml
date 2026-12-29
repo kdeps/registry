@@ -1,0 +1,15 @@
+name: base-component-telegram_send_file
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_send_file/1.0.0.yaml
+sha256: b0cf666ec4fb5a56d63a29bce701e98f8d27dc4bcd4ed7d5478670e2e889f67e
+description: Send a picture or another file to a Telegram chat
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-telegram_send_file: any
+tokens: 179
