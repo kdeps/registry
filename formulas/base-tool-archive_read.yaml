@@ -1,0 +1,12 @@
+name: base-tool-archive_read
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/archive_read/1.0.0.yaml
+sha256: d9b1132ef5daaef330eba6f3837fbeb56053cb012450c48a0a6ad4da2aa0e211
+description: List the files of a zip or tar archive, or the attachments of a saved email (.eml, .msg, .mbox), and unpack them in a folder. Use it when a person sends many files as one and the next step needs the files themselves, such as a picture for ocr_image.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 279

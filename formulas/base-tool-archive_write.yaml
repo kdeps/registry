@@ -1,0 +1,12 @@
+name: base-tool-archive_write
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/archive_write/1.0.0.yaml
+sha256: 12ae5c0b705a8f634eb6b888e895a4d012c4c119dd45a57aa1458d0d3260b482
+description: Make a zip or tar.gz archive of files and folders. Use it to give a person many files as one download or one attachment.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 199
