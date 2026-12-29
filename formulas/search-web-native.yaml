@@ -1,0 +1,13 @@
+name: search-web-native
+version: 1.0.1
+type: workflow
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/search-web-native/1.0.1.tar.gz
+sha256: f0ec0be09a1db54034ac5e6096abcf7bd4dceb5418279672d220a04b801cb3ac
+description: Answers a question from a web search (DuckDuckGo by default)
+tags:
+    - search
+    - web
+license: Apache-2.0
+homepage: https://github.com/kdeps/kdeps/tree/main/examples/search-web-native
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/search-web-native/1.0.1.md
