@@ -1,0 +1,14 @@
+name: skill-agent
+version: 1.0.0
+type: workflow
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/skill-agent/1.0.0.kdeps
+sha256: 44faa112db5743c5421489695d99add4a9012441bf590f30cdf96b1f072f80ed
+description: 'A headless agent from a skill: it does what a SKILL.md says in the folder where it runs'
+tags:
+  - skills
+  - agent-loop
+  - code-review
+  - headless
+license: Apache-2.0
+readme: workflows/skill-agent/README.md
