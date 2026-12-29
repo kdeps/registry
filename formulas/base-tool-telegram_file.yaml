@@ -1,0 +1,12 @@
+name: base-tool-telegram_file
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/telegram_file/1.0.0.yaml
+sha256: 27c45cb82e3d67334792b176b76fe70eb98ef165c3b05787b16bc2af79a05690
+description: 'Download a file that a user sent to a Telegram bot (a photo, a document, a voice message) and save it. Returns the path of the saved file. First ask telegram_get for getFile?file_id=ID: its result.file_path is the path to give here. For a photo, the file_id is the one of the last item of message.photo, which is the largest size. Requires TELEGRAM_BOT_TOKEN, TELEGRAM_TOKEN or the vault secret telegram_bot_token.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 170
