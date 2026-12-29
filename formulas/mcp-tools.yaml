@@ -1,9 +1,9 @@
 name: mcp-tools
-version: 1.0.1
+version: 1.0.2
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/mcp-tools/1.0.1.tar.gz
-sha256: 3332173ba9c4132a8ecf667b8587df648abbe426356f229a746c8ae44711a9d6
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/mcp-tools/1.0.2.tar.gz
+sha256: 124654413f5d4c51b62b8bc9fc293cba1a37887a26ac728af0aca9fa93bdb2b1
 description: A chat that uses the tools of an MCP server, here to read the files in /tmp
 tags:
     - mcp
@@ -11,4 +11,4 @@ tags:
     - chat
 license: Apache-2.0
 homepage: https://github.com/kdeps/kdeps/tree/main/examples/mcp-tools
-readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/mcp-tools/1.0.1.md
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/mcp-tools/1.0.2.md
