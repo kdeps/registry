@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/exec/3.20.0.md
-sha256: 34a930128f09fd92763089cd1c35a2fca604fd4f123147aa4a93184cf403fd11
+sha256: 260147c5385ec57c0eb68f510b654d00c550cb8a102b95f390e06a9097e39b09
 description: 'The `exec` component runs a shell command and returns a structured result: `{success, exitCode, stdout, stderr, command, result, timedOut}`.'
 tags:
   - kdeps

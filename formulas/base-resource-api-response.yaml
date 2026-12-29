@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/apiResponse/3.20.0.md
-sha256: 9a9ec97bb14b0040268e6622afacb1321704d55e04ac8e91b3808f97861559b8
+sha256: 8c1787f1b1141a90fa01b8aff0533f176eae8b8d491a1d83a7c81d6408a893f5
 description: '`apiResponse:` builds the HTTP response that a workflow sends back to the caller. It is the last resource in the chain: the one that [`targetActionId`](https://kdeps.com/reference/glossary#targetactionid) in `workflow.yaml` names.'
 tags:
   - kdeps

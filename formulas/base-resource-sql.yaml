@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/sql/3.20.0.md
-sha256: 21de14c6a4014d3e66eb27d65937087d5c4e504163ab9400fcf5e47198b84f26
+sha256: 6c5ccbf8ee48432f2e523b3f19e3d12eff57e8a93a06a853497f4b5408aaa42d
 description: The `sql` component runs SQL against a named connection - PostgreSQL, MySQL/MariaDB, SQLite, SQL Server or Oracle - and returns the rows or a change summary.
 tags:
   - kdeps

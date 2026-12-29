@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/python/3.20.0.md
-sha256: 7d645e1968e160aaab948d3d67f3bd6fa33a8d791ee3679841dcac0f94790157
+sha256: 835f18119b4facaee6a6f25eb8a6e5aa47a7ba408a35fe9fef6ef4ecf68897bd
 description: The `python` component runs a Python script in a managed virtualenv and returns its stdout, parsed as JSON when possible and as raw text otherwise.
 tags:
   - kdeps
