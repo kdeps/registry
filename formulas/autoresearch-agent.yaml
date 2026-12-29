@@ -1,0 +1,14 @@
+name: autoresearch-agent
+version: 1.0.0
+type: workflow
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/autoresearch-agent/1.0.0.kdeps
+sha256: be5d10dd62702656b4b1965413206234e9e79049e0212d7ad3bd4939a555c57d
+description: 'An improvement loop for one file: change, measure, keep only what scores better'
+tags:
+  - autoresearch
+  - agent-loop
+  - optimization
+  - headless
+license: Apache-2.0
+readme: workflows/autoresearch-agent/README.md
