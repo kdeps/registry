@@ -1,0 +1,12 @@
+name: base-tool-pdf_form_read
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/pdf_form_read/1.0.0.yaml
+sha256: c96efffc253e921f1a502436f4a372dac0d59dda9b3674829b30c247c053d095
+description: List the fields of a PDF form, with the name, the label, the type, the value and the options of each field. Use it before pdf_form_fill.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 149

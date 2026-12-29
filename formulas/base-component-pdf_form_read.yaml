@@ -1,0 +1,15 @@
+name: base-component-pdf_form_read
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/pdf_form_read/1.0.0.yaml
+sha256: 599e08d5ad4597aba7c17d442cce709cca172e2bb988eb725cf25b4904afd576
+description: 'kdeps kdeps-component: pdf_form_read'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-pdf_form_read: any
+tokens: 60
