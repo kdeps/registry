@@ -1,0 +1,12 @@
+name: base-tool-image_read
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/image_read/1.0.0.yaml
+sha256: 7986646e3854c9159650f0d5fa36297b9df480a77d04d90dd5805bbbc7229ec9
+description: Read what a picture file says about itself, without looking at the picture - its format, its width and height in pixels, its size in bytes, and for a photo the date, the camera and the place where it was taken. Reads JPEG, PNG, GIF, WebP, BMP and TIFF. Use it before a picture goes to a user or a program that has a limit, or to sort photos by date or place.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 298

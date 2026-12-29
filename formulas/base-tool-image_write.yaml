@@ -1,0 +1,12 @@
+name: base-tool-image_write
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/image_write/1.0.0.yaml
+sha256: 3f4c6d5407ec2fc98c0723e97bbe34ee27d0f2b3215e9a07c4b5ab19e1c95575
+description: Make a new picture file of a picture - smaller, cut to a part, turned, mirrored, without colour, or in another format (JPEG, PNG, GIF, BMP, TIFF). Use it to make a thumbnail, to make a photo fit a limit of pixels or bytes, to turn a scan the right way, or to change a WebP, BMP or TIFF picture into a JPEG or PNG. A photo that a phone took on its side comes out upright in every program.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 674

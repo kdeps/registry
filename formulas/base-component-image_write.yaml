@@ -1,0 +1,15 @@
+name: base-component-image_write
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/image_write/1.0.0.yaml
+sha256: 2f91f89b04af0a0adc58d41a5cd50605b758256dfcaa1fd047dd4aa726e1918a
+description: Make a smaller, cut, turned or converted copy of a picture file
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-image_write: any
+tokens: 364
