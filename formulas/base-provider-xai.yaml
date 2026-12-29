@@ -4,7 +4,7 @@ type: provider
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/xai/1.1.0.yaml
 sha256: 57c07f4006786455f164e048e61258d1680001bcbafc871063aea66361d860de
-description: 'kdeps provider: xai'
+description: xAI
 tags:
   - kdeps
   - provider

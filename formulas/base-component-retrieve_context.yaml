@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/retrieve_context/1.0.3.yaml
 sha256: 9bf2c2c0e59f17f9c8645d154578abe8044ad84f88cb05ef754fa517667b40cc
-description: 'kdeps kdeps-component: retrieve_context'
+description: Retrieve relevant chunks from the RAG index through the kdeps API
 tags:
   - kdeps
   - kdeps-component

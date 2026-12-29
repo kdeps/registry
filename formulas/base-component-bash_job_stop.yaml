@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_job_stop/1.0.0.yaml
 sha256: 40ad115af06b4ce2f0e6f14f466a9f031cf60a8f5d2f191cc340c9ece5d6df0c
-description: 'kdeps kdeps-component: bash_job_stop'
+description: Stop a background shell job through the kdeps API
 tags:
   - kdeps
   - kdeps-component

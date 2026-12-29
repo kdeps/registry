@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/speak_text_offline/1.0.0.yaml
 sha256: fc4ed145578a85ac067bd795b0439132726acacae3c8869d233cc02d6065c1d3
-description: 'kdeps kdeps-component: speak_text_offline'
+description: 'Turn text into a WAV file with espeak-ng: no API key, no network'
 tags:
   - kdeps
   - kdeps-component

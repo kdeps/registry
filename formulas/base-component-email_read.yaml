@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/email_read/1.0.0.yaml
 sha256: d26647c1a5a3f67e7eca38bfb4c3955333bcad69f5ab5e7c9441e84632add286
-description: 'kdeps kdeps-component: email_read'
+description: Read emails of a mailbox over IMAP, as a list, through the kdeps API
 tags:
   - kdeps
   - kdeps-component

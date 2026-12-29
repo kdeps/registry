@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding/1.0.3.yaml
 sha256: db41854e3c75063468bea997602ad4aa29e5b5bbd0cf335127c1b60e3a5c0f36
-description: 'kdeps kdeps-component: embedding'
+description: Run one embedding operation through the kdeps API
 tags:
   - kdeps
   - kdeps-component

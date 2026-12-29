@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sheet_read/1.0.0.yaml
 sha256: 0c64d173928d48989e08f2f001bb69e0e16031c3d71462e933b012a95d605726
-description: 'kdeps kdeps-component: sheet_read'
+description: Read the rows of a sheet of an Excel or OpenDocument file
 tags:
   - kdeps
   - kdeps-component

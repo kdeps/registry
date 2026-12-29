@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/transcribe_audio/1.2.0.yaml
 sha256: 8702cd3c2324e3492b7f7b53bb7a96d100872a3e54646befed9cee760f511d95
-description: 'kdeps kdeps-component: transcribe_audio'
+description: Transcribe audio or video through a Whisper API with the kdeps API
 tags:
   - kdeps
   - kdeps-component

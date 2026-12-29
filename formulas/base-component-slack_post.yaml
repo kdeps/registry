@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_post/1.0.2.yaml
 sha256: cceec7194e08c3c3bb2e24602cec428efb8de2aee8ed84b53a0bbaae945eb17f
-description: 'kdeps kdeps-component: slack_post'
+description: Write to the Slack Web API through the kdeps API
 tags:
   - kdeps
   - kdeps-component

@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/clipboard_copy/1.0.2.yaml
 sha256: 4c58fb1705efa873153ebc52cb1b2b345758a4ddefd7762a9cabedd7466fe8e0
-description: 'kdeps kdeps-component: clipboard_copy'
+description: Copy text to the system clipboard through the kdeps API
 tags:
   - kdeps
   - kdeps-component

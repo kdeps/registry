@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/pdf_pages/1.0.0.yaml
 sha256: 1b1ac719d687a02b03ba4b8a46cbd6fea5a416e68a604c0291bda0a1657b1e63
-description: 'kdeps kdeps-component: pdf_pages'
+description: Join, split, turn and protect PDF files
 tags:
   - kdeps
   - kdeps-component

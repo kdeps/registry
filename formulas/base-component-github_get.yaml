@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_get/1.1.0.yaml
 sha256: 87a5c7326915964a10b6bacf3f4ca9a99b3b8e3b071846c2203f8f955f9771bd
-description: 'kdeps kdeps-component: github_get'
+description: Read the GitHub REST API through the kdeps API
 tags:
   - kdeps
   - kdeps-component

@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_delete/1.0.0.yaml
 sha256: e973e73f2549b7ac54ba11db4bc723918b74476315e2ac9a09342f26e706898c
-description: 'kdeps kdeps-component: github_delete'
+description: Delete a comment, a branch, a label or a file on GitHub through the kdeps API
 tags:
   - kdeps
   - kdeps-component

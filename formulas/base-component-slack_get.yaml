@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_get/1.1.0.yaml
 sha256: 7a6f4b6212b9f99c2a9dab2fe20de94a924a8c1787bf0d51c46c9778b590983d
-description: 'kdeps kdeps-component: slack_get'
+description: Read the Slack Web API through the kdeps API
 tags:
   - kdeps
   - kdeps-component

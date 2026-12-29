@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_patch/1.0.0.yaml
 sha256: 26bb47fa6a2bd0199d51c4df89094d355e7a3d48352dc69d5d36e00550dc2563
-description: 'kdeps kdeps-component: github_patch'
+description: Change an issue, a pull request or a comment on GitHub through the kdeps API
 tags:
   - kdeps
   - kdeps-component

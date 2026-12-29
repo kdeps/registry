@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/email_send/1.0.0.yaml
 sha256: db80947e2793ef22148eb77d3f6453affdf1e077b31e1dd51cafa460f2c4eaff
-description: 'kdeps kdeps-component: email_send'
+description: Send an email, with text or HTML and attachments, through the kdeps API
 tags:
   - kdeps
   - kdeps-component

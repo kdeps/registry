@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_free/1.1.0.yaml
 sha256: fa03404eb37729b9e259dd3d8d20d115a20cb249b4d9e11805ed3ff28444dd30
-description: 'kdeps kdeps-component: calendar_free'
+description: Find free times for an appointment in a calendar
 tags:
   - kdeps
   - kdeps-component

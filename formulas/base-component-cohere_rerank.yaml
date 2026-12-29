@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/cohere_rerank/1.0.3.yaml
 sha256: 4ec95f602d6cfa976716c415ef704415cdf340483758ee4f38942ce403a206d0
-description: 'kdeps kdeps-component: cohere_rerank'
+description: Rerank documents by relevance to a query through the kdeps API
 tags:
   - kdeps
   - kdeps-component

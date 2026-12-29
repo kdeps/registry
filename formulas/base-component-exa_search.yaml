@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exa_search/1.1.0.yaml
 sha256: 87b63502d04491a2a532b04a61174df19ddb48ae85d28734a90c5e35517da0bc
-description: 'kdeps kdeps-component: exa_search'
+description: Search the web with Exa neural search through the kdeps API
 tags:
   - kdeps
   - kdeps-component

@@ -4,7 +4,7 @@ type: provider
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/openai/1.1.0.yaml
 sha256: 2633b2432c175149b0c83c12fefb419e5b8bbaa4b4de7d7d3cf13502c98d8945
-description: 'kdeps provider: openai'
+description: OpenAI
 tags:
   - kdeps
   - provider

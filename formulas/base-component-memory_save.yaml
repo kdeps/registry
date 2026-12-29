@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_save/1.0.3.yaml
 sha256: 0cd4a88ce9f20ed53b737b1c7d3cbd000c0a668723fd07c7fa088ac3b646ceef
-description: 'kdeps kdeps-component: memory_save'
+description: Save a fact through the kdeps API
 tags:
   - kdeps
   - kdeps-component

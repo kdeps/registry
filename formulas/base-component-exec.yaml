@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exec/1.1.0.yaml
 sha256: 8df72698d8ea142168d05f967a31c5fdfeab530ba06bda257e61e13ada49a19e
-description: 'kdeps kdeps-component: exec'
+description: Run a shell command through the kdeps API
 tags:
   - kdeps
   - kdeps-component

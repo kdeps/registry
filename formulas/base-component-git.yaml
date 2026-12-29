@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/git/1.1.0.yaml
 sha256: d87403c8c3d04d85610fbb463fa7c630a792b3285c25a645a548c7332b2eded5
-description: 'kdeps kdeps-component: git'
+description: Structured git operations (status, diff, log, show, branch, remote, add, commit, checkout, init, clone, push, pull)
 tags:
   - kdeps
   - kdeps-component

@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/notion_post/1.1.0.yaml
 sha256: 11c08af5143da14520c7ad807dc384729e531808d7005354aa03f63186bcfb90
-description: 'kdeps kdeps-component: notion_post'
+description: Search, query and create in Notion through the kdeps API
 tags:
   - kdeps
   - kdeps-component

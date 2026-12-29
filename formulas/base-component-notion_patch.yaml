@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/notion_patch/1.0.1.yaml
 sha256: c908f7d44f582c3174d842c3ef7ddabb0c9143ac8ed4056d7947253f4b6085fb
-description: 'kdeps kdeps-component: notion_patch'
+description: Update Notion pages and blocks through the kdeps API
 tags:
   - kdeps
   - kdeps-component

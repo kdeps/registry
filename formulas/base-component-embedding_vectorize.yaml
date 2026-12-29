@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding_vectorize/1.1.3.yaml
 sha256: edc644b58cd65b312449c39029aaf0f7a51023758e80fc771a482f5bd33a68ea
-description: 'kdeps kdeps-component: embedding_vectorize'
+description: Convert text into embeddings through the kdeps API
 tags:
   - kdeps
   - kdeps-component

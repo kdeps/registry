@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_put/1.0.0.yaml
 sha256: 232e350566f99623bb002ca7fbdf25939af716d94a8f5847100183f48437f02a
-description: 'kdeps kdeps-component: github_put'
+description: Write a file or merge a pull request on GitHub through the kdeps API
 tags:
   - kdeps
   - kdeps-component

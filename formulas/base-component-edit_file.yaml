@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/edit_file/2.0.2.yaml
 sha256: 84c518ea65ea4307f4c59a0c3c9472acd500633d4a3cab89bb594b22ef0e4a96
-description: 'kdeps kdeps-component: edit_file'
+description: Edit a file through the kdeps API and return the changed snippet
 tags:
   - kdeps
   - kdeps-component

@@ -4,7 +4,7 @@ type: provider
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/groq/1.1.0.yaml
 sha256: bdc9ad9c5df33959d0f4550c68bcb6bc27cb9071ff265d514b24f47159e36bfe
-description: 'kdeps provider: groq'
+description: Groq
 tags:
   - kdeps
   - provider

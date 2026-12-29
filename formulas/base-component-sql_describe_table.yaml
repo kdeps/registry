@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_describe_table/1.0.3.yaml
 sha256: 74a3580b986e106db36be51d3a7302086c4ce9c2634d99a58803003cfd1cd615
-description: 'kdeps kdeps-component: sql_describe_table'
+description: Describe one SQLite table through the kdeps API
 tags:
   - kdeps
   - kdeps-component

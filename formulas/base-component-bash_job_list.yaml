@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_job_list/1.0.3.yaml
 sha256: 1ba1f739cd3a1e89aa307194ae98e8cbf5ee462b516e7dd65aad18a39e86c792
-description: 'kdeps kdeps-component: bash_job_list'
+description: List background shell jobs through the kdeps API
 tags:
   - kdeps
   - kdeps-component

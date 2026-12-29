@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/discord_get/1.0.1.yaml
 sha256: cc5af72691c2aaae5a15e378c6c3d76b833602132718f5409d93b74842daad26
-description: 'kdeps kdeps-component: discord_get'
+description: Read the Discord API through the kdeps API
 tags:
   - kdeps
   - kdeps-component

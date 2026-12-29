@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_list/1.0.4.yaml
 sha256: 3034758e716b2e4a144f2ae1365cf837c7872e696f79222b72c2e3bb2ee11fef
-description: 'kdeps kdeps-component: approval_list'
+description: List approval tokens through the kdeps API
 tags:
   - kdeps
   - kdeps-component

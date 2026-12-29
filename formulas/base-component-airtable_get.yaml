@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_get/1.1.0.yaml
 sha256: a8d0d4735bb179c4400a53f826d6177c420efb2599dfbea03b7b7eabbbf8ea42
-description: 'kdeps kdeps-component: airtable_get'
+description: Read the Airtable API through the kdeps API
 tags:
   - kdeps
   - kdeps-component

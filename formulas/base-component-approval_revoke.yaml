@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_revoke/1.0.3.yaml
 sha256: e925a1cd608189a22d42c9a83e44fc2289974ea52715676edac22b89fd2ded92
-description: 'kdeps kdeps-component: approval_revoke'
+description: Revoke an approval token through the kdeps API
 tags:
   - kdeps
   - kdeps-component

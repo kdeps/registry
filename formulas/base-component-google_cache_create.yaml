@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/google_cache_create/1.1.1.yaml
 sha256: 0e48da85110532e4baa7803b723c91a9fc8247c1971ed7ef7610316551684a64
-description: 'kdeps kdeps-component: google_cache_create'
+description: Create a Google AI cached content entry through the kdeps API
 tags:
   - kdeps
   - kdeps-component

@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_read/1.1.0.yaml
 sha256: 98cb370c7616e5f4704f01bf2b5799fce5c7ef9c99768982d0e4c5f804edfd11
-description: 'kdeps kdeps-component: sql_read'
+description: Run one read-only SQL statement against a named connection through the kdeps API
 tags:
   - kdeps
   - kdeps-component

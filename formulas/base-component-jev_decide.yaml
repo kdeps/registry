@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jev_decide/1.1.0.yaml
 sha256: 369ca6b9b6e5d02916c9f1ddb488c9acf83deffe2e7e2f8438136037e2094423
-description: 'kdeps kdeps-component: jev_decide'
+description: Make one typed decision with confidence from the whole context, with TypeSafe's JEV model
 tags:
   - kdeps
   - kdeps-component

@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sheet_write/1.0.1.yaml
 sha256: e5c8c24475fc10d780d3d501c1b532e44895809537799e6c23144d3383bd6f49
-description: 'kdeps kdeps-component: sheet_write'
+description: Write rows to a sheet of an Excel file, or make the file
 tags:
   - kdeps
   - kdeps-component

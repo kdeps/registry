@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_delete/1.0.0.yaml
 sha256: c409c7ceaf2ec5e39ff107c80d8813a3b1b2ead02b134183ab1fb03bff719cf6
-description: 'kdeps kdeps-component: airtable_delete'
+description: Delete an Airtable record through the kdeps API
 tags:
   - kdeps
   - kdeps-component

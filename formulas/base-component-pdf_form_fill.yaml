@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/pdf_form_fill/1.0.1.yaml
 sha256: fada934c82ab97beb5e15b99563119eaa6b3dd517b57ef72a131b944f3061f1f
-description: 'kdeps kdeps-component: pdf_form_fill'
+description: Fill in a PDF form
 tags:
   - kdeps
   - kdeps-component

@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql/1.2.0.yaml
 sha256: c2a6a456565fa66c5ec88b8fb7bbd48807329f291416337cad7b23f28ad57f43
-description: 'kdeps kdeps-component: sql'
+description: Run SQL against PostgreSQL, MySQL/MariaDB, SQLite, SQL Server or Oracle - one query, or several in a transaction
 tags:
   - kdeps
   - kdeps-component

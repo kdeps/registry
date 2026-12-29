@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_pdf/1.0.0.yaml
 sha256: 73897d42fa8ea6a5e836f7704d8e40a1e45931b3a9f2ba4d2c4b5ba4ffbd2c9f
-description: 'kdeps kdeps-component: ocr_pdf'
+description: Extract text from a scanned PDF with tesseract, on your computer
 tags:
   - kdeps
   - kdeps-component

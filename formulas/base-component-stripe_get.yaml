@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/stripe_get/1.1.0.yaml
 sha256: 7db835f2669af6bed2a55a51d6aa4d3055535006147203eaa5f90b9ebf27c157
-description: 'kdeps kdeps-component: stripe_get'
+description: Read the Stripe API through the kdeps API
 tags:
   - kdeps
   - kdeps-component

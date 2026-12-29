@@ -4,7 +4,7 @@ type: provider
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/perplexity/1.1.0.yaml
 sha256: 69ee5f5ca2c1724ef970d7ec4a4636deea8084793d4482f749005acc81ff5c38
-description: 'kdeps provider: perplexity'
+description: Perplexity
 tags:
   - kdeps
   - provider

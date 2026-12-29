@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding_search/1.1.3.yaml
 sha256: d2fcb278bad32bedd5ed49b367c10af63b8bd31abb8d76a03753ccb7f577492b
-description: 'kdeps kdeps-component: embedding_search'
+description: Search the local embedding database through the kdeps API
 tags:
   - kdeps
   - kdeps-component

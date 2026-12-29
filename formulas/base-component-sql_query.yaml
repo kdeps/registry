@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_query/1.0.3.yaml
 sha256: 58562f7c3ff479e8209de7f92ee0c514e173916b70ac27af470e04d7d55dee5d
-description: 'kdeps kdeps-component: sql_query'
+description: Run a read-only SQL query through the kdeps API
 tags:
   - kdeps
   - kdeps-component

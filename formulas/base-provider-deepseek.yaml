@@ -4,7 +4,7 @@ type: provider
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/deepseek/1.1.0.yaml
 sha256: 2d7e11f28f82672abf750da06d3cf57f470762d06b9513e254ebabe3f0bd83bb
-description: 'kdeps provider: deepseek'
+description: DeepSeek
 tags:
   - kdeps
   - provider

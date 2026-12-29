@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/pdf_write/1.0.1.yaml
 sha256: be77cc4f84d73368bac0f22e0e9ef7610e5322a904870b478bc032aab703903f
-description: 'kdeps kdeps-component: pdf_write'
+description: Make a PDF from Markdown
 tags:
   - kdeps
   - kdeps-component

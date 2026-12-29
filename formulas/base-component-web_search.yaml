@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/web_search/1.1.0.yaml
 sha256: 59d4c80738b7f167b9cd8ce3549426cb8aa27d3f3b18f5fc2c585b1a1c0ade52
-description: 'kdeps kdeps-component: web_search'
+description: Search the web through the kdeps API
 tags:
   - kdeps
   - kdeps-component

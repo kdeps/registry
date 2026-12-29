@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/wikipedia/1.0.3.yaml
 sha256: 6dfb1cd46a5e29a8589bbcbfd994a44521dea2e278aca0a80ee24e073430f829
-description: 'kdeps kdeps-component: wikipedia'
+description: Look up a Wikipedia topic through the kdeps API
 tags:
   - kdeps
   - kdeps-component

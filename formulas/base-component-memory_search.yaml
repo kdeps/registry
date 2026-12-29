@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_search/1.0.3.yaml
 sha256: 2cce6c15a4da750ade97f38ef107767a99ce805a244e22ec0ba4e207b13541c3
-description: 'kdeps kdeps-component: memory_search'
+description: Search persistent memory through the kdeps API
 tags:
   - kdeps
   - kdeps-component

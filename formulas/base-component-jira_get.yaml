@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jira_get/1.1.0.yaml
 sha256: 4553e12ca365261a8fdd2943c73f828aa452d7ada6fcc85e06cc64db881cb41e
-description: 'kdeps kdeps-component: jira_get'
+description: Read the Jira API through the kdeps API
 tags:
   - kdeps
   - kdeps-component

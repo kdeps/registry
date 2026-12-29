@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/hf_repo_files/1.0.2.yaml
 sha256: 3a106f34fe0568c3dca8847b058b3f6d954ceadcbba2471830b485a6fe5a9f99
-description: 'kdeps kdeps-component: hf_repo_files'
+description: List a HuggingFace repo's GGUF files through the kdeps API
 tags:
   - kdeps
   - kdeps-component

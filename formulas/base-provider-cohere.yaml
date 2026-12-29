@@ -4,7 +4,7 @@ type: provider
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/cohere/1.1.0.yaml
 sha256: 091c696d69247a83266db18783d1d7570a7b938ade8d50a39941d8efad118f60
-description: 'kdeps provider: cohere'
+description: Cohere
 tags:
   - kdeps
   - provider

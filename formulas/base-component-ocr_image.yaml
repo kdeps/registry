@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_image/1.1.0.yaml
 sha256: af5a42f21dc3ce6aefb0bdeb9312e5090a082ee3afa90c19c41b0303a9ccbfbb
-description: 'kdeps kdeps-component: ocr_image'
+description: Extract text from an image with tesseract through the kdeps API
 tags:
   - kdeps
   - kdeps-component

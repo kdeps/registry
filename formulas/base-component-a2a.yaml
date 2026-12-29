@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/a2a/1.1.0.yaml
 sha256: 2457d17348d0e3717361d3c9d12e5639acae22e4cd4ae3862f89c11ec6721b4b
-description: 'kdeps kdeps-component: a2a'
+description: Call one skill of an A2A agent, local or remote, through the kdeps API
 tags:
   - kdeps
   - kdeps-component

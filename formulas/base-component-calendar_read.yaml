@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_read/1.1.0.yaml
 sha256: e1224035a93c3439c663e1e0df4a327e67183bf23ac8a1f91efca0ec2415a3a1
-description: 'kdeps kdeps-component: calendar_read'
+description: Read the events of a calendar (.ics file or address) in a period
 tags:
   - kdeps
   - kdeps-component

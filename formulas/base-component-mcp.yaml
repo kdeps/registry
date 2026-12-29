@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/mcp/1.1.0.yaml
 sha256: a9c1136d6a0a733518f43c73f5a1b3622f1eac96982895f16337e0cb3eb7f412
-description: 'kdeps kdeps-component: mcp'
+description: Call one tool of an MCP server, local or remote, through the kdeps API
 tags:
   - kdeps
   - kdeps-component

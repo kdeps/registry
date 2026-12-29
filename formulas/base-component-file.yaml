@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file/1.1.0.yaml
 sha256: 63712acbada15058778608d1cead697ff79270784be27a8b5544e3218c628cd5
-description: 'kdeps kdeps-component: file'
+description: Structured filesystem operations (read, write, patch, list, delete, exists, mkdir, copy, move, append)
 tags:
   - kdeps
   - kdeps-component

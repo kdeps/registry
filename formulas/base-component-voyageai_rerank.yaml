@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/voyageai_rerank/1.0.3.yaml
 sha256: 2a8bb1b40784c085b257afb15f92279db96c6124913087640fce7f04b07106f3
-description: 'kdeps kdeps-component: voyageai_rerank'
+description: Rerank documents by relevance to a query through the kdeps API
 tags:
   - kdeps
   - kdeps-component

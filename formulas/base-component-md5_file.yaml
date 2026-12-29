@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/md5_file/1.0.3.yaml
 sha256: d0ce723c0147fb69a3eb4652e83d21b502cdf773f2a1545fd9817e4310c6d1d5
-description: 'kdeps kdeps-component: md5_file'
+description: Hash a file through the kdeps API and return the path and MD5
 tags:
   - kdeps
   - kdeps-component

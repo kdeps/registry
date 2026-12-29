@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/generate_image/1.0.0.yaml
 sha256: 5bbe973ed4d714a379c66eb6e644d5797408b0b73ab7fe2a487fab9f76f14054
-description: 'kdeps kdeps-component: generate_image'
+description: Make a picture from a text with OpenAI or a server of your own
 tags:
   - kdeps
   - kdeps-component

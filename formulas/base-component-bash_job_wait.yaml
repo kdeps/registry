@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_job_wait/1.1.0.yaml
 sha256: 717fc73b4e66625c794a4fdb721e487f4fc04be5acbbb8e61982c36329f07961
-description: 'kdeps kdeps-component: bash_job_wait'
+description: Wait for a background shell job through the kdeps API
 tags:
   - kdeps
   - kdeps-component

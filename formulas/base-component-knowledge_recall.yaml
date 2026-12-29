@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/knowledge_recall/1.0.2.yaml
 sha256: d38579c3accb0a2325b9e67b9e4fea5f1ca1e7590fbe50701dfc2e0012579e7d
-description: 'kdeps kdeps-component: knowledge_recall'
+description: Recall knowledge vault notes for a query through the kdeps API
 tags:
   - kdeps
   - kdeps-component

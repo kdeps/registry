@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_write/1.1.0.yaml
 sha256: 3ced411fd444caa1599f44549a91fe76a091a011ec5e0c7a25da63a5bf854b2c
-description: 'kdeps kdeps-component: calendar_write'
+description: Add, change or cancel an event in a calendar (.ics file or CalDAV server)
 tags:
   - kdeps
   - kdeps-component

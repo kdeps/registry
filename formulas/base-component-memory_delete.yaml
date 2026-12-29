@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_delete/1.0.3.yaml
 sha256: 1c76dbf42ab97c0a729fc972117d2e06c12a62ea1b32545b218c97c1b577703c
-description: 'kdeps kdeps-component: memory_delete'
+description: Delete a memory entry through the kdeps API
 tags:
   - kdeps
   - kdeps-component

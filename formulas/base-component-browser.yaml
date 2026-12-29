@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/browser/1.2.0.yaml
 sha256: c257644c8871556d1803652df6d3d8baac200f766aba73a213bb11c56a8200f2
-description: 'kdeps kdeps-component: browser'
+description: Drive a real browser with Playwright through the kdeps API
 tags:
   - kdeps
   - kdeps-component

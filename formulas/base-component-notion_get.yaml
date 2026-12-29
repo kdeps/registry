@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/notion_get/1.1.0.yaml
 sha256: b2cd700f93c1ce3502fb4b0d04c269cfe341ad0f562d128d75a8a5e64624f591
-description: 'kdeps kdeps-component: notion_get'
+description: Read the Notion API through the kdeps API
 tags:
   - kdeps
   - kdeps-component

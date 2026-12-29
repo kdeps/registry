@@ -4,7 +4,7 @@ type: provider
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/providers/together/1.1.0.yaml
 sha256: df7ed2b2479a93acb9eadc712eca4d0fbde05baf4e8a3c8ca7c7bcea90750c49
-description: 'kdeps provider: together'
+description: Together
 tags:
   - kdeps
   - provider

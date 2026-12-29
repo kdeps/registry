@@ -4,7 +4,7 @@ type: kdeps-component
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/python/1.2.1.yaml
 sha256: 211ef3b4f0220c04109e5e4f05041ddf9c259863d9d7f8c00e8d0fd64665fb36
-description: 'kdeps kdeps-component: python'
+description: Run a Python script through the kdeps API
 tags:
   - kdeps
   - kdeps-component
