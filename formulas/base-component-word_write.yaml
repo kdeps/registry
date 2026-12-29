@@ -1,9 +1,9 @@
 name: base-component-word_write
-version: 1.0.1
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/word_write/1.0.1.yaml
-sha256: aa07d34daa605eb3433500e98f0738a3789d97e3a81ecb5cdeca058bdd98ea73
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/word_write/1.1.0.yaml
+sha256: adaf50954c801a299432dbee050000a69e42f6a32f4711a522e23b46b1af7db5
 description: Make a Word file from Markdown, or fill in a Word template
 tags:
   - kdeps
