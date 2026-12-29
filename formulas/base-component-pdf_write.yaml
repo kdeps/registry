@@ -1,0 +1,15 @@
+name: base-component-pdf_write
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/pdf_write/1.0.0.yaml
+sha256: c905f3debca075841c4f781ff67019a32c2946f64d9bcfc95ced4331b311d6e5
+description: 'kdeps kdeps-component: pdf_write'
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-pdf_write: any
+tokens: 261
