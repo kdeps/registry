@@ -1,0 +1,12 @@
+name: base-tool-pdf_pages
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/pdf_pages/1.0.0.yaml
+sha256: f010adccaf0cb25c8476858f18c1e84f7cd09c72967e9a4aaa371c34f93e9420
+description: Make a PDF from pages of other files. Use it to join PDF files and pictures (scans, photos) to one PDF, to take pages out, to turn pages, to split a PDF, and to add a stamp, page numbers or a password.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 366

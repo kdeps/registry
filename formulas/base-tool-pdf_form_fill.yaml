@@ -1,12 +1,12 @@
 name: base-tool-pdf_form_fill
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/pdf_form_fill/1.0.0.yaml
-sha256: ab818a9c8b6fd7d2e9cb9d0a1df45fb868bf8e9348ad630e34e4fd274dd05644
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/pdf_form_fill/1.0.1.yaml
+sha256: 26404e9cf0695825582b84ab54e7b068277e28a73c01f2fa23c3cc7d28ec973c
 description: Fill in a PDF form. Give the values by the names of the fields that pdf_form_read lists. The other fields stay as they are.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 259
+tokens: 264

@@ -1,12 +1,12 @@
 name: base-tool-pdf_write
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/pdf_write/1.0.0.yaml
-sha256: 989c0e28ea9d6a17ffcd743650dd868abf7271b1ea9db33c15efe617af4ad746
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/pdf_write/1.0.1.yaml
+sha256: 5abdb6db5a3cbad9400aa4233592a6af0a8b7509384e3cc488dabae54d6c6361
 description: Make a PDF from Markdown (headings, lists, tables, links, bold, code, quotes, pictures). Use it for a report, a letter or an invoice. A file that is there is replaced.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 331
+tokens: 337

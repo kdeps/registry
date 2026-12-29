@@ -1,12 +1,12 @@
 name: base-tool-sheet_write
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/sheet_write/1.0.0.yaml
-sha256: 1d939d85616c17b137f67ab0e7ddcfa57c49ca4ff9fa0dcfb7d7c3194ce8be6b
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/sheet_write/1.0.1.yaml
+sha256: 80096fc81ca4918b6a0e481a2c508c1d542213db8355959b3b98e1264e996911
 description: Write rows to a sheet of an Excel (.xlsx) file, and make the file when it is not there. The rows replace the ones in the sheet; with append they go below them; with key, a row changes the row that has the same value in that column, or is added. The other sheets, the styles and the charts stay.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 432
+tokens: 437
