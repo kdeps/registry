@@ -1,0 +1,15 @@
+name: base-component-chart_write
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/chart_write/1.0.0.yaml
+sha256: 5b2e04d95a5d74d3d4593ede43657329f0ddb06d211ff5d60e6403a660ea6134
+description: Draw a bar, line, area, pie or scatter chart from numbers, as a PNG or SVG file
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-chart_write: any
+tokens: 582

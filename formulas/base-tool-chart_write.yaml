@@ -1,0 +1,12 @@
+name: base-tool-chart_write
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/chart_write/1.0.0.yaml
+sha256: e26075cc0d38fe81f8f351cbd831482a4812438cd296e8a4f2d87302ae7948af
+description: Draw a chart from numbers and save it as a picture file (.png or .svg) - a bar, line, area, pie or scatter chart with a title, a legend and axes. Use it when a person asks for a chart, a graph or a plot, or when numbers are easier to see than to read, such as sales for each month or a share of a total. It needs no Python. Give the numbers as labels with series, or give the rows of a query or of a file with the names of the columns in x and y.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 826
