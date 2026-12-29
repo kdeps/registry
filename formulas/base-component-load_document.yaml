@@ -1,9 +1,9 @@
 name: base-component-load_document
-version: 1.7.0
+version: 1.7.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/load_document/1.7.0.yaml
-sha256: 9d2cf3e08724e643a031a03b8ab3fbbd28c407dfb175a847cc8deb52d31761af
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/load_document/1.7.1.yaml
+sha256: f0fac707e2252d50c4d5578236a2485de676c11c6d9ec1d2d6815fd924f66210
 description: Load a document through the kdeps API
 tags:
   - kdeps

@@ -1,9 +1,9 @@
 name: base-tool-html_write
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/html_write/1.0.0.yaml
-sha256: 75a50aee2eacfb1fa1b70013542b471d3c0cd55d8b1548d673e8a9960c4d419b
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/html_write/1.0.1.yaml
+sha256: b8ca90e53a11c506b4ad713651cd0fdaad16c7d2b1174fd78ea795ef1cb97a41
 description: Make a web page (.html) from Markdown (headings, lists, tables, links, bold, code, quotes, task lists, pictures). The page is one file with a title and a style, and the picture files that the text names are inside it, so it opens in any browser and can go as an attachment. Use it for a report or a summary that people read in a browser. A file that is there is replaced.
 tags:
   - kdeps

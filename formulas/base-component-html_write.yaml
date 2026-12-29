@@ -1,9 +1,9 @@
 name: base-component-html_write
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/html_write/1.0.0.yaml
-sha256: 1b57b529e3a5431fc594ab2dd3cf5d45eeccf35f872c01898a4684add3f8ee10
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/html_write/1.0.1.yaml
+sha256: 53b96335ddbbc1bb9cf0181dc03212c1c5024d5632b7898b786cbcbee7feb383
 description: Make a web page from Markdown, as one file with its pictures inside
 tags:
   - kdeps
