@@ -1,0 +1,12 @@
+name: base-tool-data_write
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/data_write/1.0.0.yaml
+sha256: 2c6d4e88a5fa1558e50fef5f2356ad00ba99623a5b44f10a3e0253fde1c0067a
+description: Write a value as a JSON, JSON lines (.jsonl), XML, YAML or TOML file. The file is always valid in its format, with the right quotes and escapes. Use it to save data for another program, or to change the format of a data file after data_read.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 434

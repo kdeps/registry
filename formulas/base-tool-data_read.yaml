@@ -1,0 +1,12 @@
+name: base-tool-data_read
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/data_read/1.0.0.yaml
+sha256: 17edb8bfec7b2b604e646ea207b7e9a3771d33ca15989c8e7e65ea7a82b0a3b5
+description: Read a JSON, JSON lines (.jsonl), XML, YAML or TOML file as data, and give the value at a path in it. Use it for a data file that is too large to read as text, or to take one part of it, such as the customer of the third order. Without a path it gives the whole file, or an outline of a large one that shows its fields.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 418
