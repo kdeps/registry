@@ -1,0 +1,15 @@
+name: base-component-discord_send_file
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/discord_send_file/1.0.0.yaml
+sha256: 492192b0b55575da81b48ee5a9002466d559c8b039a2deaf2246a29eb8eca9d9
+description: Send a picture or another file to a Discord channel
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-discord_send_file: any
+tokens: 155
