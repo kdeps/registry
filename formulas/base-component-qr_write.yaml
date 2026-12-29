@@ -1,0 +1,15 @@
+name: base-component-qr_write
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/qr_write/1.0.0.yaml
+sha256: d4419c0b07f0fb59afcf7904401c81d5271e5947942127f140ec64edc70c65ab
+description: Make a QR code or a barcode, as a PNG or SVG file
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-qr_write: any
+tokens: 663

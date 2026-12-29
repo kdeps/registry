@@ -1,0 +1,12 @@
+name: base-tool-qr_write
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/qr_write/1.0.0.yaml
+sha256: 0d77189c171e5993be27724e7d5488dcc8812390024cde635c892ca32f9910df
+description: Make a QR code or a barcode and save it as a picture file (.png or .svg). A phone that scans the QR code opens the link, joins the Wi-Fi network, saves the contact or starts the email. Use it when a person asks for a QR code, for a ticket or a label, or to give a long link to a person who stands in front of a screen or a sheet of paper. It needs no Python. Give text, or one of url, wifi, contact, email, phone, sms and geo.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 901
