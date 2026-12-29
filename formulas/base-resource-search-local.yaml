@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/searchLocal/3.20.0.md
-sha256: 97820cc495136dbe7878f90a2bda01dd86d46a03280da278a9c1ff21d7fed7a1
+sha256: 2b42b2026d8247bfeac1efbadb4b25cdca7ea33104bd75c595aa2d87a6d988e2
 description: The `search_local` component searches a local directory by content keyword and/or filename glob and returns `{results, count}`.
 tags:
   - kdeps
