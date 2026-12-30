@@ -1,12 +1,12 @@
 name: base-tool-exec
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/exec/1.1.0.yaml
-sha256: 6eecccda63c27f489b066b56ae4c0732b0511ac99b417f93445922e308b926bf
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/exec/1.1.1.yaml
+sha256: 3246c55f85ff09c33e8ff4ca3f72ad7046a2c96028c5a39bf1f24745cdfc3e50
 description: 'Run a shell command and return its structured result: success, exitCode, stdout, stderr, command, result and timedOut. Use through the exec component for pipeline steps that shell out. The command runs with sh -c (cmd /C on Windows) unless args are given. Optional: args, env, workingDir, timeout, failOnError.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 292
+tokens: 330

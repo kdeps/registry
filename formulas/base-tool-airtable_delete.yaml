@@ -1,12 +1,12 @@
 name: base-tool-airtable_delete
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/airtable_delete/1.0.0.yaml
-sha256: 0ccc4fe7f873d80f1ce0698b9dfbc952f04e9c35da35933e66b23330a7664f5f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/airtable_delete/1.0.1.yaml
+sha256: f2693b270631d9669f47a8fcbb3902c9a8a2afd4d6495b299e09e7c197c8f4b0
 description: 'Delete an Airtable record: DELETE https://api.airtable.com/v0/PATH and return the JSON. Requires AIRTABLE_TOKEN, AIRTABLE_API_KEY or the vault secret airtable_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 83
+tokens: 109

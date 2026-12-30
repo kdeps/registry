@@ -1,12 +1,12 @@
 name: base-tool-whatsapp_post
-version: 1.2.0
+version: 1.2.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/whatsapp_post/1.2.0.yaml
-sha256: c6dc021e25b406caf24a9f08a3c710714d568fe2b7f18e614f49ec454c0b1bcf
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/whatsapp_post/1.2.1.yaml
+sha256: 72f5ec3427c00dce743df65e771c9b1dd93be3ff75801fd8abead7865766312d
 description: 'Write to the WhatsApp Cloud API: POST a JSON body to https://graph.facebook.com/PATH and return the JSON. Use it to send messages and mark them read. Requires WHATSAPP_ACCESS_TOKEN or the vault secret whatsapp_access_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 146
+tokens: 189

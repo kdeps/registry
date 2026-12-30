@@ -1,12 +1,12 @@
 name: base-tool-airtable_get
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/airtable_get/1.1.0.yaml
-sha256: d51d489243a6d7924803aa9bce1a1ce522cf2302d2b4a6cac1b6a872a8fcf499
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/airtable_get/1.1.1.yaml
+sha256: e9eb6cae19c68f1becdc2dca1d23096ed034cad3b5f6b503262685fca7e43131
 description: 'Read the Airtable API: GET https://api.airtable.com/v0/PATH and return the JSON. Use it to list and read records and bases. Requires AIRTABLE_TOKEN, AIRTABLE_API_KEY or the vault secret airtable_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 139
+tokens: 183

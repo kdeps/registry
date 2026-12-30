@@ -1,12 +1,12 @@
 name: base-tool-bash_job_list
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/bash_job_list/1.1.0.yaml
-sha256: f35b47b5cc21afab261de36770fbdde6ac5783b6730cce81bdb61edf5732de8b
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/bash_job_list/1.1.1.yaml
+sha256: 5e790ac25994e89ddc5e1f1662f60079d4b14e6c037648cb10a9a286c194c7b7
 description: List the background jobs that bash_exec started. Shows job ID, status (running/done/failed), command, and elapsed time.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 35
+tokens: 62

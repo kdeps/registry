@@ -1,12 +1,12 @@
 name: base-tool-github_post
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/github_post/1.1.0.yaml
-sha256: 22013fea0a8cda5e6bec539eeb9c73655ab236fe08b523446beb3e834d8c933f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/github_post/1.1.1.yaml
+sha256: 1e990346b0f11210bbd1f7a526527d39b43fdfbf82a2d315c5876ad7d7e53910
 description: 'Write to the GitHub REST API: POST a JSON body to https://api.github.com/PATH and return the JSON. Use it to create issues, comments, pull requests and labels. Requires GITHUB_TOKEN, GH_TOKEN or the vault secret github_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 141
+tokens: 173

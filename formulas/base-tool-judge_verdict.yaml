@@ -1,12 +1,12 @@
 name: base-tool-judge_verdict
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/judge_verdict/1.0.0.yaml
-sha256: b971c4f4635dacf13eeb1e500de4233c962a1a260f0e4f94bf3d40470f315cdf
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/judge_verdict/1.0.1.yaml
+sha256: c6b813c82285b5693d71f25865c92ba4c4d6991598aaaa8eade36da9a19f9117
 description: Settle your review of the candidate output. Must be called exactly once, when your review is complete.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 82
+tokens: 89

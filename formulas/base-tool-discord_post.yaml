@@ -1,12 +1,12 @@
 name: base-tool-discord_post
-version: 1.2.0
+version: 1.2.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/discord_post/1.2.0.yaml
-sha256: cf96081531299b627d0c780a18a33006958b7a892ced54d5982c1b1a2260bb4d
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/discord_post/1.2.1.yaml
+sha256: 3bd1c702e727b25eaedc9adc64292d31003fc6453621f1d53e6730d70c1b4c5a
 description: 'Write to the Discord API: POST a JSON body to https://discord.com/api/v10/PATH and return the JSON. Use it to send messages and add reactions. Requires DISCORD_BOT_TOKEN or the vault secret discord_bot_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 136
+tokens: 168

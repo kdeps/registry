@@ -1,12 +1,12 @@
 name: base-tool-notion_patch
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/notion_patch/1.1.0.yaml
-sha256: cf2468947fc80b298a425e3310ac64a8e788de85a1abf2bd5e9581c56a072616
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/notion_patch/1.1.1.yaml
+sha256: 80620cb68dd1c65165f006c10319100aeaf313787ae0fbceea4340337c60f1b7
 description: 'Change Notion content: PATCH a JSON body to https://api.notion.com/v1/PATH and return the JSON. Use it to update page properties, append blocks and archive pages. Requires NOTION_TOKEN, NOTION_API_KEY or the vault secret notion_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 136
+tokens: 167

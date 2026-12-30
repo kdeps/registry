@@ -1,12 +1,12 @@
 name: base-tool-google_cache_create
-version: 2.0.0
+version: 2.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/google_cache_create/2.0.0.yaml
-sha256: 4a936a803e1fa1a3ebe463334ca524ec5e3a54486af4ffefdbbb565bfccf9f32
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/google_cache_create/2.0.1.yaml
+sha256: e0cf698fc0f19e5200b1898909cd26c0571fa9d22efd207d59e4c9f08b5d1f5a
 description: 'Create a Google AI server-side cached content entry from a text system prompt. Returns the cache name (e.g. ''cachedContents/xyz123'') for use in chat: googleCachedContent. Only available when GOOGLE_API_KEY is set.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 158
+tokens: 175

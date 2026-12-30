@@ -1,12 +1,12 @@
 name: base-tool-telegram_send_file
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/telegram_send_file/1.0.0.yaml
-sha256: 109b7fcf7194e495aba8a035fb12dad3f101490a634b401464deff35bf3d631f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/telegram_send_file/1.0.1.yaml
+sha256: f1f219ef9e2044ef34c865200b01bb3987f71b7c7a87954fb5c5cd357dccfdca
 description: Send a file to a Telegram chat. A picture (.png, .jpg, .jpeg, .webp) goes as a photo that the chat shows, and another file as a document that the user can open or save. Use it to answer with a chart of chart_write, a PDF of pdf_write, a sheet or a photo. Returns the JSON of Telegram, with result.message_id. Requires TELEGRAM_BOT_TOKEN, TELEGRAM_TOKEN or the vault secret telegram_bot_token.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 327
+tokens: 360

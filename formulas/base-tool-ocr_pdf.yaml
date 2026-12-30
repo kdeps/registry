@@ -1,12 +1,12 @@
 name: base-tool-ocr_pdf
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/ocr_pdf/1.0.0.yaml
-sha256: 5413f7d0aa82a0c61a1e076a4b338a7aabf61ccae6218b4790081c5b66fd70ef
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/ocr_pdf/1.0.1.yaml
+sha256: 53cdcaaf703a2a179a69be2e3869b3f1b32d63e3d7fcb5f43c776439d2718c56
 description: 'Extract text from a scanned PDF: makes a picture of each page and reads it with tesseract. Runs on this computer, no API key. Turns sideways pages the right way up. For a PDF with a text layer use load_document, which is faster and exact.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 187
+tokens: 205

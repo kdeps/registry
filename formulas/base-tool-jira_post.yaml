@@ -1,12 +1,12 @@
 name: base-tool-jira_post
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/jira_post/1.1.0.yaml
-sha256: 4f327a5a6ec4e11229d8891a038e952ec9afe408005a2254d60897e4b4e9be26
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/jira_post/1.1.1.yaml
+sha256: 244a83663b9de6b31a62a45a21ef917421efcf120df7748fb28bcdd122ecf3fe
 description: 'Write to the Jira Cloud REST API: POST a JSON body to JIRA_URL/rest/api/3/PATH and return the JSON. Use it to create issues, add comments and move issues to a new status. Requires JIRA_URL, JIRA_EMAIL and JIRA_API_TOKEN (or the vault secrets jira_url, jira_email and jira_api_token).'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 164
+tokens: 201

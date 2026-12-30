@@ -1,12 +1,12 @@
 name: base-tool-slack_get
-version: 1.2.0
+version: 1.2.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/slack_get/1.2.0.yaml
-sha256: 7520b987fdeab6b182dbf5b43868f1153f3a734f14ff68b98f4108b484b5dedd
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/slack_get/1.2.1.yaml
+sha256: 4e5e2070b171365f29e04024531c8038d5f264623f3910d42f8519b96b464080
 description: 'Read the Slack Web API: GET https://slack.com/api/METHOD and return the JSON. Use it for channels, messages, users and threads. A call that Slack refuses is an error with the reason. Requires SLACK_BOT_TOKEN, SLACK_TOKEN or the vault secret slack_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 157
+tokens: 204

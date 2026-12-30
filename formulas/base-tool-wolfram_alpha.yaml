@@ -1,12 +1,12 @@
 name: base-tool-wolfram_alpha
-version: 1.2.0
+version: 1.2.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/wolfram_alpha/1.2.0.yaml
-sha256: 663e37e8eb8ea7807aa486bdc2ffb15fdf07b7ce2878b1e9e3ae2e7772604122
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/wolfram_alpha/1.2.1.yaml
+sha256: c52f6abcaf4c95d3453f745c154c3d3925c0402bda6525d86a650cb5ea159907
 description: Query Wolfram Alpha for factual computations, math, science, unit conversions, and data lookups. Returns a concise plain-text answer. Requires WOLFRAM_APP_ID.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 86
+tokens: 94

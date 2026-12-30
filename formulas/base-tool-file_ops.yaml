@@ -1,12 +1,12 @@
 name: base-tool-file_ops
-version: 2.2.0
+version: 2.2.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/file_ops/2.2.0.yaml
-sha256: 7ae42f7f1af1ee1f5a2ede8601f46a7f4c04416b9bdefe03b6e2ebf1397a7af9
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/file_ops/2.2.1.yaml
+sha256: 2b58d3fe9beeec80040858ece94945f3f9700e6d1aa4155c885b647c820c8121
 description: 'Run one structured filesystem operation and return its JSON result. Operations: read, write, patch, list, delete, exists, mkdir, copy, move, append. Requires: operation, and path (or source for copy and move). Optional: content, patch, encoding (text, base64 or the name of an encoding), pattern, recursive, backup, dryRun, mode, appendNewline.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 427
+tokens: 607

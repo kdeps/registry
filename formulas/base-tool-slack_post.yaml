@@ -1,12 +1,12 @@
 name: base-tool-slack_post
-version: 1.2.0
+version: 1.2.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/slack_post/1.2.0.yaml
-sha256: e5ab74c72307117fc40f62aa35e7e27455ef1005e7136915fbfb248839ee43fd
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/slack_post/1.2.1.yaml
+sha256: 998df6a1fe6d941a56d54bf3abe56b280f461bdc3510fe330f6823b1fb952173
 description: 'Write to the Slack Web API: POST a JSON body to https://slack.com/api/METHOD and return the JSON. Use it to send, update and delete messages and to add reactions. A call that Slack refuses is an error with the reason. Requires SLACK_BOT_TOKEN, SLACK_TOKEN or the vault secret slack_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 154
+tokens: 195

@@ -1,12 +1,12 @@
 name: base-tool-bash_job_wait
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/bash_job_wait/1.1.0.yaml
-sha256: 66d7ae1858b70dcb540e0e5aa234d850c19a7b7788750650f771db7fdf2aaf15
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/bash_job_wait/1.1.1.yaml
+sha256: 69cd69192d5a6fc419cc31dd61cf98e31c513458b72c9fd91c67fa42db1a3573
 description: Wait for a background job of bash_exec to end and return its output. A job that still runs after the timeout goes on, and the call returns its output so far; use a short timeout to look at the log of a server.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 117
+tokens: 152

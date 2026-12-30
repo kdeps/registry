@@ -1,12 +1,12 @@
 name: base-tool-slack_socket_open
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/slack_socket_open/1.1.0.yaml
-sha256: de2a80f93cdd4aa8f7d98afb35240c202db0868e87bfe9cf905ff40dd4488193
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/slack_socket_open/1.1.1.yaml
+sha256: 79f3984a16ad28319516b5d67f9c18a6c408f5413e5e7208a3c77e8d33fef36b
 description: 'Open a Slack Socket Mode connection: POST https://slack.com/api/apps.connections.open with the app-level token and return the JSON with the websocket url. The slack_events listener calls it before each connect. Requires SLACK_APP_TOKEN or the vault secret slack_app_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 75
+tokens: 83

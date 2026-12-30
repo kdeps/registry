@@ -1,12 +1,12 @@
 name: base-tool-slack_send_file
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/slack_send_file/1.0.0.yaml
-sha256: 63e942778aab86ae8d1ead1002ea5f9a76fdec20b8577233b237a05560de6119
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/slack_send_file/1.0.1.yaml
+sha256: 381fe4b4250c8e4b17052b3ca9bb18ae9dc35bb0a3a1da2834330af50d594f55
 description: Send a file to a Slack channel or thread. Slack shows a picture in the channel, and the users can open or save another file. Use it to answer with a chart of chart_write, a PDF of pdf_write, a sheet or a photo. Returns the JSON of Slack, with files[0].id and files[0].permalink. Requires SLACK_BOT_TOKEN, SLACK_TOKEN or the vault secret slack_token, and the scope files:write.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 299
+tokens: 317

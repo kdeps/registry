@@ -1,12 +1,12 @@
 name: base-tool-discord_send_file
-version: 1.0.0
+version: 1.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/discord_send_file/1.0.0.yaml
-sha256: 83ece8a6d58b47c72faaa76c04618820f4e7603e56ffb774f82b40a85c61f610
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/discord_send_file/1.0.1.yaml
+sha256: 2ef738857a01786ed7e6f139657aeba9ba6598caaccf826278896fc546e6137f
 description: Send a file to a Discord channel. Discord shows a picture in the channel, and the users can open or save another file. Use it to answer with a chart of chart_write, a PDF of pdf_write, a sheet or a photo. Returns the JSON of the new message, with id and attachments[0].url. Requires DISCORD_BOT_TOKEN or the vault secret discord_bot_token.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 255
+tokens: 283

@@ -1,12 +1,12 @@
 name: base-tool-approval_list
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/approval_list/1.1.0.yaml
-sha256: fbf2f2b0d26ecd59c2b10c43dc2c99cd3a7d3894544e6ab933ce09f855cb136b
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/approval_list/1.1.1.yaml
+sha256: eae6c59b976a800a733f95a00370d6d54e70d43330f73dc651f33cbd84566a75
 description: List all approval tokens, their statuses, and scopes.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 59
+tokens: 95

@@ -1,12 +1,12 @@
 name: base-tool-airtable_patch
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/airtable_patch/1.1.0.yaml
-sha256: 4b85ad27eea7639b75bb34dab674d33337b918bc69b3150e35acfd2678824998
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/airtable_patch/1.1.1.yaml
+sha256: 8aef1e617d1e75c08665567ab9e95548acc38cb3579b29154d161a62e357e4dc
 description: 'Change Airtable records: PATCH a JSON body to https://api.airtable.com/v0/PATH and return the JSON. Fields not in the body stay as they are. Requires AIRTABLE_TOKEN, AIRTABLE_API_KEY or the vault secret airtable_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 131
+tokens: 162

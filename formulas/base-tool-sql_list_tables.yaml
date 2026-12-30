@@ -1,12 +1,12 @@
 name: base-tool-sql_list_tables
-version: 2.0.0
+version: 2.0.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/sql_list_tables/2.0.0.yaml
-sha256: 14475bd2c56b035f75ef8985939b5768df25014adafd0cbd8f444ea9ecf76033
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/sql_list_tables/2.0.1.yaml
+sha256: 4398e277dd118a7e241c6026ae18c3692a2ea1d2f276b5c82767615a75c56446
 description: List all tables in a SQLite database. Use this to discover available data before querying. Returns a newline-separated list of table names.
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 72
+tokens: 81

@@ -1,12 +1,12 @@
 name: base-tool-github_get
-version: 1.1.0
+version: 1.1.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/github_get/1.1.0.yaml
-sha256: af2df3bf8840609ff2cf1a9412c5a35c3661a0d2b72d28159f3663bad3098316
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/github_get/1.1.1.yaml
+sha256: 76bce1af030992462946e3e388a108236cd7fa6d2ec31537a5e69bde5bd3a5bd
 description: 'Read the GitHub REST API: GET https://api.github.com/PATH and return the JSON. Use it for repositories, issues, pull requests, commits, files and search. Requires GITHUB_TOKEN, GH_TOKEN or the vault secret github_token.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 156
+tokens: 213
