@@ -1,0 +1,41 @@
+# A paid formula puts a price on a package and names who is paid for it.
+# This check makes sure that only the seller publishes or changes it.
+# kdeps.io checks again at its sync: it lists a paid formula only when the
+# seller uploaded the archive.
+name: Paid formulas
+
+on:
+  pull_request:
+    paths:
+      - 'formulas/**'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      # The base branch has the script and the formulas as they are now: a
+      # pull request cannot change the script that checks it.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: head
+          fetch-depth: 0
+      - name: Check the changed formulas
+        working-directory: head
+        env:
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          # The accounts that may publish for the seller kdeps.
+          KDEPS_SELLER_ACCOUNTS: ${{ vars.KDEPS_SELLER_ACCOUNTS || github.repository_owner }}
+        run: |
+          script=../base/.github/scripts/check_paid_formulas.py
+          # The first pull request brings the script itself.
+          [ -f "$script" ] || script=.github/scripts/check_paid_formulas.py
+          git diff --name-only -z "$BASE_SHA...HEAD" -- formulas | xargs -0 -r python3 "$script" "$AUTHOR" ../base/formulas
