@@ -1,9 +1,9 @@
 name: base-template-assistant
-version: 1.4.0
+version: 1.4.1
 type: template
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/assistant/1.4.0.yaml
-sha256: d78f4377816f5cb7ecee34becce3eb89590039819432938227c8376dd693f06d
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/assistant/1.4.1.yaml
+sha256: bdd16f6ccb0f9af8e3f4e7478bb31049eb882975e3fe26d94585be5b281d559f
 description: 'kdeps template: assistant'
 tags:
   - kdeps
