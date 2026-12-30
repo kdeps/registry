@@ -1,9 +1,9 @@
 name: skill-agent
-version: 1.0.2
+version: 1.1.0
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/skill-agent/1.0.2.kdeps
-sha256: b899b7edb97d3f22dcd689525e11604e61a967b7893c0b02990163c4ce3ff1bf
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/skill-agent/1.1.0.kdeps
+sha256: 6330f2ed4a98619fa3e108a9456d40d5acbbd0530a0c0982e16f3e88f6a2692e
 description: 'A headless agent from a skill: it does what a SKILL.md says in the folder where it runs'
 tags:
   - skills
