@@ -1,9 +1,9 @@
 name: prioritize
-version: 1.0.0
+version: 1.1.0
 type: component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/components/prioritize/1.0.0.komponent
-sha256: fe469ecd7a775edba2dffb7c986585792bd6007993729c76d2d212e5f74dbdd9
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/components/prioritize/1.1.0.komponent
+sha256: 6bd6e68d1a37318b65cf38a589309fa774506b675125adec6636744ee880a57a
 description: 'Rank any list by RICE score or by value versus effort: score, rank, quadrant and a scope that fits a capacity, with arithmetic only (no model)'
 tags:
   - prioritization
