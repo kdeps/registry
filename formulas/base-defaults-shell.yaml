@@ -1,9 +1,9 @@
 name: base-defaults-shell
-version: 1.2.0
+version: 1.2.1
 type: defaults
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/defaults/shell/1.2.0.yaml
-sha256: a9a370f282d95ca5a3d6f7c0b1182a2e4ba2819c4c111c4b1f244343dabf81f7
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/defaults/shell/1.2.1.yaml
+sha256: 9e58e517762ad58f90ed60ace91bb0b69a48775c400007943a282cfecb0a8623
 description: 'kdeps defaults: shell'
 tags:
   - kdeps

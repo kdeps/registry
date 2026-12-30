@@ -1,0 +1,12 @@
+name: base-tool-compare_files
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/compare_files/1.0.0.yaml
+sha256: ffb00b6d8d240268693d23677b5476e29118355dd3b3e2b55cbab288f0ca1221
+description: Say what changed between two versions of a file - two drafts of a contract, two exports of a price list, two versions of a settings file. It reads both files and gives the lines that were added, removed or changed, with their line numbers. It compares the text of PDF, Word, PowerPoint, OpenDocument, web page, Markdown, email and text files. For .csv, .tsv and .xlsx tables and for .json, .jsonl, .yaml, .toml and .xml files it gives the rows and fields that changed. Use it in place of reading both files and looking for the changes yourself. It needs no Python and no other program.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 838
