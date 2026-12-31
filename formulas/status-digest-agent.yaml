@@ -1,9 +1,9 @@
 name: status-digest-agent
-version: 1.1.0
+version: 1.1.1
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/status-digest-agent/1.1.0.kdeps
-sha256: 66333707e34d7bec55e86b3b341b5c6d13e0de3766fa1732f3296b7ea9ecccea
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/status-digest-agent/1.1.1.kdeps
+sha256: 7b86259d24cf8805c3470a34cc13296e176ad38da5c0c61f5bf1cc0ff514ba68
 description: "Reads a team's Slack channels and Jira issues and reports the blockers, the decisions, the work at risk and what was done, as JSON and as a message for Slack"
 tags:
   - status-report
