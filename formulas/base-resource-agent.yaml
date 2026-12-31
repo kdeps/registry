@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/agent/3.20.0.md
-sha256: 458b3143fbdf833a0cb046dd2063807f1a91a2bcd32ca704adbfd837bc25f430
+sha256: 152779c0d14efefec2f55ae526517e8817efe74a5194c6ed27c13af97eeb2de1
 description: The `agent:` resource calls a sibling agent's entire workflow within the same [agency](https://kdeps.com/agencies/) and returns the `response` of that agent's `apiResponse`. It is how one agent delegates a subtask to another specialized agent.
 tags:
   - kdeps
