@@ -1,0 +1,15 @@
+name: codeguard-agency
+version: 1.1.0
+type: agency
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/codeguard-agency/1.1.0.tar.gz
+sha256: b23e201e7b9e19642daaf8de4bbee40ffc074461c5d698b8f7d3085caa63c151
+description: 'Paste code and get a review: one agent looks for security problems, one for quality, and a third sums up what to fix'
+tags:
+    - code-review
+    - security
+    - multi-agent
+    - agency
+license: Apache-2.0
+homepage: https://github.com/kdeps/kdeps/tree/main/examples/codeguard-agency
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/codeguard-agency/1.1.0.md
