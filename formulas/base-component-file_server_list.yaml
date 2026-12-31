@@ -1,10 +1,10 @@
 name: base-component-file_server_list
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_list/1.0.0.yaml
-sha256: cedbbd9b4d5ccf8f5ad7b43b6e352b26fac17942163ce739fd63b65d5beebd2a
-description: 'List the files on a server: SFTP, FTP, WebDAV (Nextcloud) or an S3 bucket'
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_list/1.0.1.yaml
+sha256: aafc07a240920ce3dccf984d239d17f82e61c797eef22cd49e48ea8e1903e649
+description: 'List the files on a server: SFTP, FTP, WebDAV (Nextcloud) or an S3 bucket. Needs the address and sign-in of your server in FILE_SERVER_URL'
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-file_server_list: any
-tokens: 220
+tokens: 236

@@ -1,10 +1,10 @@
 name: base-component-jina_rerank
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jina_rerank/1.0.3.yaml
-sha256: 976e6de0bbcf9d3bf4726624d44f0d3d32ce9e0e890294b290194cc58a2d3215
-description: Rerank documents by relevance to a query through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jina_rerank/1.0.4.yaml
+sha256: f2d20585110f0780601ab03525977748af0be0467373708122deac4a1d00b453
+description: Rerank documents by relevance to a query. Needs a Jina key in JINA_API_KEY
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-jina_rerank: any
-tokens: 129
+tokens: 132

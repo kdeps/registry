@@ -1,10 +1,10 @@
 name: base-component-embedding_vectorize
-version: 1.1.4
+version: 1.1.5
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding_vectorize/1.1.4.yaml
-sha256: 5659628d7ab45e1c68f9d75f45a3b85e334ba269932f1dedbe8f07673bfdc3db
-description: Convert text into embeddings through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/embedding_vectorize/1.1.5.yaml
+sha256: 4937b009169b9353fd61da013965d4407e3cbfc4eae5b42eba478c6cc67d37d6
+description: 'Convert text into embeddings. Needs an embedding model: a key of OpenAI or Google, or Ollama'
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-embedding_vectorize: any
-tokens: 106
+tokens: 117

@@ -1,10 +1,10 @@
 name: base-component-github_delete
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_delete/1.0.0.yaml
-sha256: e973e73f2549b7ac54ba11db4bc723918b74476315e2ac9a09342f26e706898c
-description: Delete a comment, a branch, a label or a file on GitHub through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_delete/1.0.1.yaml
+sha256: a232dc89b3610d85a3afd074b3446314b807a6cc8151979bf1436a50779f2b23
+description: Delete a comment, a branch, a label or a file on GitHub. Needs a GitHub token in GITHUB_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-github_delete: any
-tokens: 96
+tokens: 100

@@ -1,10 +1,10 @@
 name: base-component-file_server_get
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_get/1.0.0.yaml
-sha256: eb24ba386b526f27f4cfd33289c3d2830dcc34da04084a596a390b325cf923df
-description: 'Fetch files from a server into a folder: SFTP, FTP, WebDAV (Nextcloud) or an S3 bucket'
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_get/1.0.1.yaml
+sha256: 51fb328b2b5a62e57d6c349c5c1c61344e46587cc2c9a623ccd7212ed0a964b7
+description: 'Fetch files from a server into a folder: SFTP, FTP, WebDAV (Nextcloud) or an S3 bucket. Needs the address and sign-in of your server in FILE_SERVER_URL'
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-file_server_get: any
-tokens: 218
+tokens: 234

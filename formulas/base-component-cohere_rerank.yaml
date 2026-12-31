@@ -1,10 +1,10 @@
 name: base-component-cohere_rerank
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/cohere_rerank/1.0.3.yaml
-sha256: 4ec95f602d6cfa976716c415ef704415cdf340483758ee4f38942ce403a206d0
-description: Rerank documents by relevance to a query through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/cohere_rerank/1.0.4.yaml
+sha256: 0fea199e21ac64451a1a79ef0b8be2cc92523e37c642fef991595adef0d22320
+description: Rerank documents by relevance to a query. Needs a Cohere key in COHERE_API_KEY
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-cohere_rerank: any
-tokens: 130
+tokens: 134

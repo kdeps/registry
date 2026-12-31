@@ -1,10 +1,10 @@
 name: base-component-slack_send_file
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_send_file/1.0.0.yaml
-sha256: 4c932b397aa44b0ba9e9e50af3252e62c63aa6df96ce8cb37290ef9060b6c1c4
-description: Send a picture or another file to a Slack channel or thread
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_send_file/1.0.1.yaml
+sha256: 7f68ba6e5a4ae10a92100fb6455864b5ae67bfbded8013b975e4603a0daef9e1
+description: Send a picture or another file to a Slack channel or thread. Needs the token of a Slack app in SLACK_BOT_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-slack_send_file: any
-tokens: 187
+tokens: 199

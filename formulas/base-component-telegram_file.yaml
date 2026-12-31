@@ -1,10 +1,10 @@
 name: base-component-telegram_file
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_file/1.0.0.yaml
-sha256: 740801911b31ee61fd94dbba038b916a9d18251b24faa30cfa1139d7d90cc4f4
-description: Save a photo or another file that a user sent to a Telegram bot
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_file/1.0.1.yaml
+sha256: 6697461aef1004e36d6196e43f39eed34dbe1eacedbd5c25a28948db5cd4f19f
+description: Save a photo or another file that a user sent to a Telegram bot. Needs the token of a Telegram bot in TELEGRAM_BOT_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -13,4 +13,4 @@ dependencies:
   base-schema-v1: any
   base-tool-telegram_file: any
   base-tool-telegram_get: any
-tokens: 98
+tokens: 112

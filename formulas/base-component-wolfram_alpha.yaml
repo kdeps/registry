@@ -1,10 +1,10 @@
 name: base-component-wolfram_alpha
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/wolfram_alpha/1.0.3.yaml
-sha256: 32e22c9dc721a5c56aea1605438697f5434de1989b16072a211c04825c14f55e
-description: Query Wolfram Alpha for a computed answer through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/wolfram_alpha/1.0.4.yaml
+sha256: 85c5a029d3b0179e8fe065b9c837a855a404e3092414faf1b38776f4ef550f8e
+description: Query Wolfram Alpha for a computed answer. Needs a Wolfram Alpha app id in WOLFRAM_APP_ID
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-wolfram_alpha: any
-tokens: 56
+tokens: 62
