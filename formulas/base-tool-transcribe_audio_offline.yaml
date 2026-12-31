@@ -1,12 +1,12 @@
 name: base-tool-transcribe_audio_offline
-version: 1.0.2
+version: 1.1.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/transcribe_audio_offline/1.0.2.yaml
-sha256: 04214139f09ab4029dde875b48dce6632cb4d66442a148107f9a7cb95f2c6747
-description: 'Transcribe an audio file to text offline with whisper.cpp (whisper-cli): no API key, no network. Supports flac, mp3, ogg, wav. Uses the GGML model at modelPath, or ggml-base.en.bin in the kdeps models dir. The model is not downloaded: place the GGML file there first. Returns the transcribed text.'
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/transcribe_audio_offline/1.1.0.yaml
+sha256: 65afdc93cdd0885cc0a739bb2fb19d73626bb58e4ea43a5a751306c01937b8e1
+description: 'Transcribe a recording to text offline with whisper.cpp (whisper-cli): no API key, no network. Reads flac, mp3, ogg and wav, and with ffmpeg on this computer any other sound or video file. Uses the GGML model at modelPath, or the one that model and language name in the kdeps models dir. The model is not downloaded: place the GGML file there first. Returns the transcribed text, or the text with times as segments, srt or vtt.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 171
+tokens: 399
