@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/embedding/3.20.0.md
-sha256: d5da3cbc242dbbac1cdf64503acb5a27c09c900c28ce31b6caa4d1ca9c9a1358
+sha256: a800a1782e47fe6fb639dc4b243929701405c8d5d1f415ec5e1057151eab912a
 description: The `embedding` component indexes and searches text in a local SQLite store. It needs no external service.
 tags:
   - kdeps
