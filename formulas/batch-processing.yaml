@@ -1,9 +1,9 @@
 name: batch-processing
-version: 1.0.4
+version: 1.0.5
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/batch-processing/1.0.4.tar.gz
-sha256: 7396a68bb0e51ad845676ab96ba6cf0130cca4ccc1430fbfa9b9f365b03f4b21
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/batch-processing/1.0.5.tar.gz
+sha256: 0576bd1d585bbef5fa1281f48e2ac6e9bda523acceaed9dbefbf9893dff2fc68
 description: 'Works through a list in parallel: here, the star count of each GitHub repository'
 tags:
     - batch
@@ -11,4 +11,4 @@ tags:
     - github
 license: Apache-2.0
 homepage: https://github.com/kdeps/kdeps/tree/main/examples/batch-processing
-readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/batch-processing/1.0.4.md
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/batch-processing/1.0.5.md

@@ -1,9 +1,9 @@
 name: design-review
-version: 1.0.2
+version: 1.0.3
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/design-review/1.0.2.tar.gz
-sha256: fa21e5484523d60c1220d8250ae62c843e760566e915f2eed0b7e0dd9135978e
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/design-review/1.0.3.tar.gz
+sha256: ccfa225be40a4b176e820705f859db8bf723cfedf72fcdbb4d2118b18a97f8cd
 description: Four parallel reviewers check a design document; a rejection asks what to do next
 tags:
     - review
@@ -11,4 +11,4 @@ tags:
     - session
 license: Apache-2.0
 homepage: https://github.com/kdeps/kdeps/tree/main/examples/design-review
-readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/design-review/1.0.2.md
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/design-review/1.0.3.md
