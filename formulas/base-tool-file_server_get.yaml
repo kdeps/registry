@@ -1,0 +1,12 @@
+name: base-tool-file_server_get
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/file_server_get/1.0.0.yaml
+sha256: d8ebc2b8181783c6d9be10ce1159deb7eda960f8fb2ab075b8cfc0c1994d24a1
+description: Fetch files from the file server of the user (SFTP, FTP, WebDAV or an S3 bucket) into a folder on this computer. Then read them with read_file, sheet_read, load_document or table_query.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 337

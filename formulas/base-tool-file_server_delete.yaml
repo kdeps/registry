@@ -1,0 +1,12 @@
+name: base-tool-file_server_delete
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/file_server_delete/1.0.0.yaml
+sha256: deb9d15503b5310ee0ba09eea5227f289969dadcb25748b15f7b88e8e65f2d8e
+description: 'Delete files on the file server of the user. A file that is deleted does not come back: to keep it, move it with file_server_move.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 175

@@ -1,0 +1,12 @@
+name: base-tool-file_server_put
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/file_server_put/1.0.0.yaml
+sha256: 59d9fad2edd68ce938f0e99888dee082c6e17d1323b3608a547a03b7fa0092f1
+description: Send files of this computer to the file server of the user (SFTP, FTP, WebDAV or an S3 bucket).
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 274

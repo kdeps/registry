@@ -1,0 +1,12 @@
+name: base-tool-file_server_list
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/file_server_list/1.0.0.yaml
+sha256: 52cf8ad9a997036b8cca580a578cbb717944d4672716f59fe50c1a040bef7f40
+description: 'List the files and folders on the file server of the user: an SFTP, FTP or WebDAV server or an S3 bucket.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 304

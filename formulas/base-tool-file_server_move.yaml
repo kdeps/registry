@@ -1,0 +1,12 @@
+name: base-tool-file_server_move
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/file_server_move/1.0.0.yaml
+sha256: 38148092f606bf70eb762ba340852e8fdc8452de8c1d55e566343765ea83d965
+description: Move files on the file server of the user to another folder there, or give one file a new name. Use it to put a file in a folder such as done/ after you worked with it.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 245
