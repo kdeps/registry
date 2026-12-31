@@ -1,0 +1,20 @@
+name: noshow-agent
+version: 1.0.0
+type: workflow
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/noshow-agent/1.0.0.kdeps
+sha256: 8ac05f6e272f747d74b87978e56813949c537c97bf6c832bb3400b90fb9c3497
+description: 'Appointment reminders for a clinic, salon or home service business: reminds clients, understands their replies (confirm, cancel, another time), fills each freed place from the waitlist and shows the no-show risk of each appointment; with a web interface'
+tags:
+  - appointments
+  - no-show
+  - reminders
+  - waitlist
+  - scheduling
+  - healthcare
+  - home-services
+  - vertical-agent
+  - web-interface
+  - agent-loop
+license: Apache-2.0
+readme: workflows/noshow-agent/README.md
