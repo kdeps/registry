@@ -1,15 +1,15 @@
 name: base-component-calendar_free
-version: 1.1.0
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_free/1.1.0.yaml
-sha256: fa03404eb37729b9e259dd3d8d20d115a20cb249b4d9e11805ed3ff28444dd30
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_free/1.2.0.yaml
+sha256: 4e3e7158ed5a970d74f15dd043c972acbb27ef8dce37ea4aae2e6966c6de4c4a
 description: Find free times for an appointment in a calendar
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-calendar_free: any
 tokens: 394

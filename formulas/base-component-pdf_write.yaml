@@ -1,15 +1,15 @@
 name: base-component-pdf_write
-version: 1.0.1
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/pdf_write/1.0.1.yaml
-sha256: be77cc4f84d73368bac0f22e0e9ef7610e5322a904870b478bc032aab703903f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/pdf_write/1.1.0.yaml
+sha256: 7b19e868d41fc61cae5262b353c7f5c59c9ab72151518ea0d12c2b54dfdd3e2a
 description: Make a PDF from Markdown
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-pdf_write: any
 tokens: 267
