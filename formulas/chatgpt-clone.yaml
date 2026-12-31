@@ -1,9 +1,9 @@
 name: chatgpt-clone
-version: 1.0.4
+version: 1.0.5
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/chatgpt-clone/1.0.4.tar.gz
-sha256: 36332e1f87744eb148c478c569080a06855f4f96507261c7f40fdaa426ab9367
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/chatgpt-clone/1.0.5.tar.gz
+sha256: 7e74c4d3fc7a4bbc981c794b71da252e41f06fd6fa5bd2d2e91a061fed06e334
 description: A private chat page in your browser, like ChatGPT, with models on your computer
 tags:
     - llm
@@ -11,4 +11,4 @@ tags:
     - chatbot
 license: Apache-2.0
 homepage: https://github.com/kdeps/kdeps/tree/main/examples/chatgpt-clone
-readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/chatgpt-clone/1.0.4.md
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/chatgpt-clone/1.0.5.md
