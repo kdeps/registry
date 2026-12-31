@@ -1,12 +1,12 @@
 name: base-harness-nudge-edit-unchanged
-version: 1.0.0
+version: 1.0.1
 type: harness
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/nudge-edit-unchanged/1.0.0.yaml
-sha256: f3d70aa66386986b3e5a778135f0a3ff1727e37a071589fe05b888690bca29be
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/nudge-edit-unchanged/1.0.1.yaml
+sha256: 24b3f9a1ffb0a389ff66aeb39d196eb1dacf788b63876739b50901417777dfcf
 description: 'kdeps harness: nudge-edit-unchanged'
 tags:
   - kdeps
   - harness
 license: Apache-2.0
-tokens: 65
+tokens: 67
