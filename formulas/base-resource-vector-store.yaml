@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/vectorStore/3.20.0.md
-sha256: d76c6e905f364185151726af4acbb9b481bc867b78b8138b12e86cc4ef5e178d
+sha256: 1af820ca7a93076d3d665441584e09e6e781b1abade6b08780b85c0964016f3e
 description: The `vector_store` component adds documents to, and runs similarity search against, an external vector database - Qdrant, Chroma, Pinecone, pgvector, and more - for production-scale RAG. The kdeps API tool does the embedding and store work. The component only passes the inputs through.
 tags:
   - kdeps
