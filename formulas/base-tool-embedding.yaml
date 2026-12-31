@@ -1,12 +1,12 @@
 name: base-tool-embedding
-version: 1.2.0
+version: 1.3.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/embedding/1.2.0.yaml
-sha256: a5b0ce78fa2e3ba59282a5fe823f59bc27fedb1deaf032c504429d77b42f6138
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/embedding/1.3.0.yaml
+sha256: e1f727cb151a91b08f89d00708131be1b7545cd876d907be157d240c3381d99d
 description: 'Run one embedding operation: index, upsert, replace, search or delete texts in the local SQLite embedding database, vectorize or embed_query through an embedding backend, or rerank documents with Cohere. Call it through the embedding component. Requires: operation. Optional: text, documents, keep, source, collection, dbPath, limit, inputs, model, backend, baseURL, rerankQuery, rerankDocuments, rerankTopN.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 691
+tokens: 704

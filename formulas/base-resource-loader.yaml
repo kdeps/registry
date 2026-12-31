@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/loader/3.20.0.md
-sha256: d272b9a19f81d59198eee122d300dbf51309d96d8a9bdd5fbe3ac04aaa8141ed
+sha256: e43762b21e564616a78035ce38a44fb9b8c3e4a21e7e0d5f92497181da6a0a25
 description: The `load_document` component reads a file, a directory or a web page into structured `Document` objects (plain text and metadata). It is the first step of a RAG pipeline.
 tags:
   - kdeps
