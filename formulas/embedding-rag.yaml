@@ -1,9 +1,9 @@
 name: embedding-rag
-version: 1.0.3
+version: 1.1.0
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/embedding-rag/1.0.3.tar.gz
-sha256: ff5d98aa4ae88152c00db5334a9438679f105638e429c2f6c91ba518d4f7e879
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/embedding-rag/1.1.0.tar.gz
+sha256: bf46e96e5ef58a44e6958477d5aa3baf899eda2fd39c106efa1c384bd94b9020
 description: 'Document search: add your texts to a small database, then search them by keyword'
 tags:
     - rag
@@ -11,4 +11,4 @@ tags:
     - search
 license: Apache-2.0
 homepage: https://github.com/kdeps/kdeps/tree/main/examples/embedding-rag
-readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/embedding-rag/1.0.3.md
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/embedding-rag/1.1.0.md
