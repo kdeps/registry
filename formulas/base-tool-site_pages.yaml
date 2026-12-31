@@ -1,0 +1,12 @@
+name: base-tool-site_pages
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/site_pages/1.0.0.yaml
+sha256: 50faa702175e27ad2e7e11a433c04473aceefc987a2c2067ba98fc31997c4d07
+description: List the addresses of the pages of a website, from its sitemap, or from its links when it has none.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 319

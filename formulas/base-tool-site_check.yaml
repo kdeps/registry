@@ -1,0 +1,12 @@
+name: base-tool-site_check
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/site_check/1.0.0.yaml
+sha256: 795d1badb022e6af5d0393a17d1f929f87e6b863778d65773d69f9832329a8fb
+description: Find the broken links and pictures of a website, with the pages that they are on.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 307

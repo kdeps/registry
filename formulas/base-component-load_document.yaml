@@ -1,15 +1,15 @@
 name: base-component-load_document
-version: 1.7.1
+version: 1.8.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/load_document/1.7.1.yaml
-sha256: f0fac707e2252d50c4d5578236a2485de676c11c6d9ec1d2d6815fd924f66210
-description: Load a document through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/load_document/1.8.0.yaml
+sha256: 6ff44fa8572322ccfcf0c0a1e3e5cf2035cc0a0d7bbc8ab4d31df1df01c233f7
+description: Load a document or a web page through the kdeps API
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
   base-schema-v1: any
-  base-tool-load_document: '>=1.6.0'
-tokens: 351
+  base-tool-load_document: '>=1.7.0'
+tokens: 363

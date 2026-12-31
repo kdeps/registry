@@ -1,0 +1,12 @@
+name: base-tool-site_read
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/site_read/1.0.0.yaml
+sha256: 85ecb5300f04d6c159fa598a374618bc1354079550e38b255182cb664803d59e
+description: 'Read the pages of a whole website: the ones in its sitemap and the ones that its pages link to. Each page comes back as Markdown without the menu and the footer.'
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 416

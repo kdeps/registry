@@ -1,0 +1,15 @@
+name: base-component-site_pages
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/site_pages/1.0.0.yaml
+sha256: ea9688521841fc7802ae5a2303dab2401cf14c2dbf443e19e8934b4cdf581489
+description: List the addresses of the pages of a website, from its sitemap, or from its links when it has none
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-site_pages: any
+tokens: 252

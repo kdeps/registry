@@ -1,9 +1,9 @@
 name: telegram-bot
-version: 2.0.3
+version: 2.0.4
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/telegram-bot/2.0.3.tar.gz
-sha256: d38144d346e80ffbbb6980cf25c7c4033a725d7eedf0eab80db34a4b5c43ddf9
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/telegram-bot/2.0.4.tar.gz
+sha256: 05be61a7259b6c818bca5a1e4f9b38ce16d97783d5b33e87c2fa25075e963ad8
 description: Telegram bot that answers messages with a local LLM
 tags:
     - telegram
@@ -11,4 +11,4 @@ tags:
     - llm
 license: Apache-2.0
 homepage: https://github.com/kdeps/kdeps/tree/main/examples/telegram-bot
-readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/telegram-bot/2.0.3.md
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/telegram-bot/2.0.4.md

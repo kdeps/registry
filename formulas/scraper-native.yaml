@@ -1,9 +1,9 @@
 name: scraper-native
-version: 1.1.1
+version: 1.1.2
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/scraper-native/1.1.1.tar.gz
-sha256: 728be3c0dc297a7cb9a3206f85f095747e7c5a278c7672fe6ba63c356f5cbd67
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/scraper-native/1.1.2.tar.gz
+sha256: 890777530d0388cde98ca925176bbb8af110c03c3817b7f63721c5b91846cfd8
 description: 'Summarizes a web page: send its address, get back three to five sentences'
 tags:
     - scraper
@@ -11,4 +11,4 @@ tags:
     - summarization
 license: Apache-2.0
 homepage: https://github.com/kdeps/kdeps/tree/main/examples/scraper-native
-readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/scraper-native/1.1.1.md
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/scraper-native/1.1.2.md

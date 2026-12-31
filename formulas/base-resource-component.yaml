@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/component/3.20.0.md
-sha256: 17eed1666b1a272222e4d2f6ca833ea27c2d7e61e943beb9a3221464ef434b72
+sha256: 2851edfbba0e2ce4c7dcf0a1dedfde596284180329ce69815e331e653a2ddc32
 description: The `component:` resource calls a reusable resource bundle - a component that kdeps ships (no install), a registry component installed with `kdeps install`, or a custom component in your project's `components/` directory. You pass typed inputs in `with:`, the component's resources run, and its result comes back.
 tags:
   - kdeps
