@@ -1,9 +1,9 @@
 name: autoresearch-agent
-version: 1.1.1
+version: 1.1.2
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/autoresearch-agent/1.1.1.kdeps
-sha256: fcf32d8b75627f110a919faba0de880e604c0c7259de6fa10585ca0f4ddb0620
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/autoresearch-agent/1.1.2.kdeps
+sha256: 0a666cded431f286700f0d360af7b50cef8d3a938f926c6889d15a5316d01365
 description: 'An improvement loop for one file: change, measure, keep only what scores better'
 tags:
   - autoresearch
