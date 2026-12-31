@@ -1,0 +1,12 @@
+name: base-tool-office_texts
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/office_texts/1.0.0.yaml
+sha256: 8c3785b42cd0a21882ec8d775d414baf59b424eb0e192c4508ab1b4861fcecef
+description: Read the texts of a Word (.docx), PowerPoint (.pptx) or Excel (.xlsx) file as a list, or write a copy of the file with other texts in the same places, such as a translation. The look, the pictures and the layout stay.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 239
