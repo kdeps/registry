@@ -1,9 +1,9 @@
 name: competitor-agency
-version: 1.1.2
+version: 1.1.3
 type: agency
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/agencies/competitor-agency/1.1.2.kagency
-sha256: f58fbdfa74a3ba65f45e713a3ac14dcfd51e62bb9ef31a9b99471b7ebaf04e11
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/agencies/competitor-agency/1.1.3.kagency
+sha256: ab7dfa9771056db39adc157d5f2c5e10748f9f507fd9b5af64656c9c2602aecf
 description: 'AI competitive landscape desk: web search and page reading into a competitor map of pricing, segments, strengths and weaknesses, with a positioning brief and an agent loop for questions'
 tags:
   - competitive-analysis

@@ -1,9 +1,9 @@
 name: persona-agent
-version: 1.1.1
+version: 1.1.2
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/persona-agent/1.1.1.kdeps
-sha256: bece64cc4575e9151fc8ab58b5b6cad846ea9793cba4cae30ceb7f24feae51f9
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/persona-agent/1.1.2.kdeps
+sha256: 8ff9dfc782503639ddb8d3d83d190abca42a420052d5d7763e348825ce510112
 description: 'Survey or CRM rows into buyer personas: segments counted in SQL, goals, pains with the buyers'' own words, objection, pitch and first-call questions'
 tags:
   - buyer-persona

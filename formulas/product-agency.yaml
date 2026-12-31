@@ -1,9 +1,9 @@
 name: product-agency
-version: 1.1.1
+version: 1.1.2
 type: agency
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/agencies/product-agency/1.1.1.kagency
-sha256: 82aa9a9b7a6c770870611bfc6d2c9075c70cc72f5e27faf313b8cdfaa3405181
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/agencies/product-agency/1.1.2.kagency
+sha256: 275190be36f08fb7fe74ba2d20c2dffbdbd3c2bb0a99f10b8f6ab155d4aba48a
 description: 'AI product desk: user feedback into themes, a RICE-ranked backlog, a release scope plan, and an agent loop that answers questions about them'
 tags:
   - product-management
