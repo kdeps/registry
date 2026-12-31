@@ -1,0 +1,12 @@
+name: base-tool-table_query
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/table_query/1.0.0.yaml
+sha256: 6404a3b53816feb2803a56eaba07cb53e6f2ab4f8660ad51c4c85003e6ae5f35
+description: Answer a question over tables in files with one SQL query - the total per customer, the ten largest orders, the rows of one file that are not in another one. Each .csv, .tsv, .xlsx, .ods file, and each .json, .jsonl, .yaml, .toml or .xml file with a list of records, becomes a table, so a query can JOIN two files. Use it in place of reading all rows and counting or adding them up yourself. It needs no database, no Python and no other program.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 486
