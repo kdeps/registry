@@ -1,15 +1,15 @@
 name: base-component-exec
-version: 1.1.1
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exec/1.1.1.yaml
-sha256: fcf64e795a9e2b7d9db2911cd055f163e30ee0d0c5f538e6503b60a52dd03577
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exec/1.2.0.yaml
+sha256: cad837211ca81521b2725c3d6ff8a9aabde494594b878e05eecb25517f8ca241
 description: Run a shell command through the kdeps API and return its stdout, stderr and exit code
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-exec: any
 tokens: 250
