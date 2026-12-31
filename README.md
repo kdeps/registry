@@ -53,7 +53,7 @@ The files that the formulas point to are in [kdeps/packages](https://github.com/
 
 ## Related
 
-- [kdeps](https://github.com/kdeps/kdeps) - the framework and the `kdeps` command
+- [kdeps](https://github.com/kdeps/kdeps) - the open-source runtime for AI workflows in YAML, and the `kdeps` command
 - [kdeps.com](https://kdeps.com) - the documentation
 - [kdeps.io](https://kdeps.io) - browse this registry
 
