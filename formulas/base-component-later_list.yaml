@@ -1,0 +1,15 @@
+name: base-component-later_list
+version: 1.0.0
+type: kdeps-component
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/later_list/1.0.0.yaml
+sha256: e1e71f7a782c05f196262307b3f8a157ae09284332e1466f128ec01d5f174802
+description: Show the reminders and jobs that wait
+tags:
+  - kdeps
+  - kdeps-component
+license: Apache-2.0
+dependencies:
+  base-schema-v1: any
+  base-tool-later_list: any
+tokens: 83

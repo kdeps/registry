@@ -1,0 +1,12 @@
+name: base-tool-later_list
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/later_list/1.0.0.yaml
+sha256: 7ba7711d35c2c0aa44fe9f1645cd700929c8d9a0ff8e3078aa9f195dd0851da0
+description: Show the reminders and other jobs that wait for their time, the next one first.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 146

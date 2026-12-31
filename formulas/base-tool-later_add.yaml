@@ -1,0 +1,12 @@
+name: base-tool-later_add
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/later_add/1.0.0.yaml
+sha256: 183845d0ce0fec308a536be9ba185c45171a20eca9d32740443ea0760525a5d8
+description: Start this workflow again at a later time, one time or again and again - a reminder, a follow-up, a check tomorrow. Use it when the user says "remind me", "in two hours", "next Monday" or "every day". The later run gets the text and does the work or tells the user.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 488

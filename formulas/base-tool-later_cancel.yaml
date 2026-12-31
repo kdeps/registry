@@ -1,0 +1,12 @@
+name: base-tool-later_cancel
+version: 1.0.0
+type: tool
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/later_cancel/1.0.0.yaml
+sha256: b1103c6781f82fed224a21bda2c1a472d39203c3e1775ec675b64880be595abc
+description: Cancel a reminder or another job that waits for its time.
+tags:
+  - kdeps
+  - tool
+license: Apache-2.0
+tokens: 106
