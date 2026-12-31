@@ -1,9 +1,9 @@
 name: voice-assistant
-version: 2.1.1
+version: 2.1.2
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/voice-assistant/2.1.1.tar.gz
-sha256: aaf2d979a8e31c45492c0abd60a97d6452e0246ba3002b5706dbf6e47a8928e8
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/examples/voice-assistant/2.1.2.tar.gz
+sha256: 1ea92ec0bf0578584800e40f805b102dcd106b27efdc2d68ec760589f554a800
 description: Answers a question with a sound file
 tags:
     - voice
@@ -11,4 +11,4 @@ tags:
     - llm
 license: Apache-2.0
 homepage: https://github.com/kdeps/kdeps/tree/main/examples/voice-assistant
-readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/voice-assistant/2.1.1.md
+readme: https://raw.githubusercontent.com/kdeps/packages/main/examples/voice-assistant/2.1.2.md
