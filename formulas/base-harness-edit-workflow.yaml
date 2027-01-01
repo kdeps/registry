@@ -1,12 +1,12 @@
 name: base-harness-edit-workflow
-version: 1.2.1
+version: 1.2.2
 type: harness
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/edit-workflow/1.2.1.yaml
-sha256: 6f182da0be884c2010c315a581c6edfbfc92c0f580b1e0a26bf7ce054efdb08b
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/edit-workflow/1.2.2.yaml
+sha256: e40dcebcf5496290fa956febc99288fb8dd5f3e33da2da53db4795e8ad5142f9
 description: 'kdeps harness: edit-workflow'
 tags:
   - kdeps
   - harness
 license: Apache-2.0
-tokens: 280
+tokens: 286
