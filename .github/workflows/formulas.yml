@@ -1,0 +1,40 @@
+# Tells the person who publishes a free package what is wrong with the
+# formula, before a reviewer looks at it. It downloads the release to compute
+# its checksum, and runs nothing of it.
+name: Formulas
+
+on:
+  pull_request:
+    paths:
+      - 'formulas/**'
+      - '.github/scripts/**'
+      - '.github/workflows/formulas.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      # The script is the one of the base branch: a pull request cannot
+      # change the script that checks it.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: head
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check the changed formulas
+        working-directory: head
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          script=../base/.github/scripts/check_formulas.py
+          # The first pull request brings the script itself.
+          [ -f "$script" ] || script=.github/scripts/check_formulas.py
+          git diff --name-only -z "$BASE_SHA...HEAD" -- formulas | xargs -0 -r python3 "$script" ../base/formulas

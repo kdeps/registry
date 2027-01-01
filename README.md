@@ -33,13 +33,17 @@ The [formula specification](https://kdeps.com/reference/registry/formula-spec) e
 
 ## Publish your package
 
-1. Tag a release in your repository: `git tag v1.0.0 && git push --tags`.
-2. Run `kdeps create <owner>/<repo>@v1.0.0`. It downloads the release, calculates the SHA256 and prints the formula.
-3. Save that output as `formulas/<name>.yaml` and open a pull request here. Use one file for each package. A new version replaces the contents of the same file.
+The whole way, from a new project to this list, is on [kdeps.io/publish](https://kdeps.io/publish). In short:
+
+1. Put the project in a public GitHub repository and tag a release: `git tag v1.0.0`, then `git push origin HEAD v1.0.0`.
+2. Run `kdeps publish <owner>/<repo>@v1.0.0`. It downloads the release, calculates the SHA256, and prints the formula and the address of a GitHub page to add it.
+3. Propose the formula there as `formulas/<name>.yaml`, in a pull request. Use one file for each package. A new version replaces the contents of the same file.
 
 After the merge, `kdeps install <name>` works for everyone, and the package shows on kdeps.io.
 
 Before you publish, `kdeps verify` checks the project for secrets and for a missing name or version.
+
+The check "Formulas" runs on each pull request. It fails, and says what to do, when a field is missing, the file does not have the name of the package, the release cannot be downloaded, the checksum is not the one of the release, or the name belongs to the package of another repository.
 
 ## What is in `formulas/`
 
