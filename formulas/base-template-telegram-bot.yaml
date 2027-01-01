@@ -1,9 +1,9 @@
 name: base-template-telegram-bot
-version: 1.0.4
+version: 1.0.5
 type: template
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/telegram-bot/1.0.4.yaml
-sha256: f98596b25dc3e8043da3909f14f46adb86492194c26cbf8afef6756040e31553
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/templates/telegram-bot/1.0.5.yaml
+sha256: c7df4ee9e12a7b28525869e3762ad3f9dfa26981aa5d1166f1fdd86f171edae8
 description: 'kdeps template: telegram-bot'
 tags:
   - kdeps
