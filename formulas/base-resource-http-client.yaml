@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/httpClient/3.20.0.md
-sha256: af603467630e5966a2d27e8b42c513a3ea7b5d20ed9414d856df2381ebbf3fb7
+sha256: 37edf012b9dc9499249208580f0e58428e53cce190901c0e2e851475befbb99b
 description: '---'
 tags:
   - kdeps

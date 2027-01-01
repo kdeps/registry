@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/vectorStore/3.20.0.md
-sha256: 4e360a64237bfd74808c7f61c1fb7e5dfce1e8d31abb70085eb8ad8657f974cd
+sha256: b2fdcf442762961549e7efdeb92e9097d1d06a2b364437d0b0be4938f0af0314
 description: '---'
 tags:
   - kdeps
