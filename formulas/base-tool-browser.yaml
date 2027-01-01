@@ -1,9 +1,9 @@
 name: base-tool-browser
-version: 1.4.0
+version: 1.4.1
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/browser/1.4.0.yaml
-sha256: 94437eedcc6ce63e62d11fcb4608bef932833740566a14e1f5bb74017dd3e680
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/browser/1.4.1.yaml
+sha256: 2333378ce65ec9ebe0a67dbf7f3dd6e8f2bdf836fa8ab91c778c1ac950974042
 description: 'Drive a real browser with Playwright: open a page, run ordered steps (navigate, click, fill, type, upload, download, select, check, uncheck, hover, scroll, press, clear, evaluate, screenshot, wait, tab), then return the page URL, HTTP status, title, text and each step''s result. Use for pages that need JavaScript, a login or a form. Use web_scraper for a plain page.'
 tags:
   - kdeps
