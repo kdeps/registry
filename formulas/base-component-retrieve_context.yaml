@@ -1,10 +1,10 @@
 name: base-component-retrieve_context
-version: 1.0.4
+version: 1.0.5
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/retrieve_context/1.0.4.yaml
-sha256: ce24a87263f1e984ad65013baac7bcc73915a08b414a2b16b8b2bb175bd027c4
-description: Retrieve relevant chunks from the RAG index. Needs a RAG service of your own in KDEPS_RAG_BASE_URL
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/retrieve_context/1.0.5.yaml
+sha256: 093d5bc523dd8250f38683ce536c30d4992317edfbc154eb5bafd148b2768a9c
+description: Get the parts of your documents that fit a question from a search service that agents share. Needs its address in KDEPS_RAG_BASE_URL, and its key in KDEPS_RAG_API_KEY if it checks one
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-retrieve_context: any
-tokens: 84
+tokens: 105

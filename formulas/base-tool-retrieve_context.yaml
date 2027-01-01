@@ -1,9 +1,9 @@
 name: base-tool-retrieve_context
-version: 1.1.1
+version: 1.2.0
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/retrieve_context/1.1.1.yaml
-sha256: ce57be4d98cddb86c2b256313f610bcdb648599df31a9acee5e92ed92fabdfec
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/retrieve_context/1.2.0.yaml
+sha256: 8743a06248a30076dab261cb296e453db89a3d575069096ea5ca639f563de273
 description: Retrieve semantically relevant text chunks from the configured RAG index. Use for finding code, documentation, or notes related to a query before implementing or answering. Requires KDEPS_RAG_BASE_URL pointing to a compatible RAG service.
 tags:
   - kdeps
