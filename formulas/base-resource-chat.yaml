@@ -3,7 +3,7 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/chat/3.20.0.md
-sha256: 6b0451a26d4b4a1b8f43cb05281c7dc3487725ad3df4d5c9e8c00bc42c9b54b2
+sha256: a0e40b1e08a1e5b4c0bbac2f28441ee05f545a47356a744b75c26daf71123dd0
 description: The `chat:` resource sends a prompt to a language model and stores the reply as the resource's output.
 tags:
   - kdeps
