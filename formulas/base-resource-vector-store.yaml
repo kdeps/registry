@@ -3,8 +3,8 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/vectorStore/3.20.0.md
-sha256: b2fdcf442762961549e7efdeb92e9097d1d06a2b364437d0b0be4938f0af0314
-description: '---'
+sha256: 2997cd42d1bc0aad1dfee08062f1c7388fd29e47fa14a181a3850ea777dcdeec
+description: The `vector_store` component adds documents to a vector database, such as Qdrant, Chroma or pgvector, and finds the ones with a similar meaning. For a search with no database and no embedding model, use the [embedding component](https://kdeps.com/workflow/resources/embedding).
 tags:
   - kdeps
   - resource
