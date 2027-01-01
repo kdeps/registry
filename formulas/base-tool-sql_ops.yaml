@@ -1,12 +1,12 @@
 name: base-tool-sql_ops
-version: 1.2.1
+version: 1.2.2
 type: tool
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/sql_ops/1.2.1.yaml
-sha256: 4fb20002082eb1b1903aae28468f0a4e0367b26070099e8d0af2258004c9900c
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/tools/sql_ops/1.2.2.yaml
+sha256: b6070615a8bc6a39eea89ea6437058c336d3dc10aecbf509479a95a9027d9a55
 description: 'Run SQL against a named connection in config.yaml sql_connections and return the rows or a change summary. Databases: PostgreSQL, MySQL/MariaDB, SQLite, SQL Server, Oracle. One statement (query + params), or several in one transaction (transaction + queries). Requires: connectionName.'
 tags:
   - kdeps
   - tool
 license: Apache-2.0
-tokens: 444
+tokens: 454

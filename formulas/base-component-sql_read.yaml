@@ -1,9 +1,9 @@
 name: base-component-sql_read
-version: 1.1.0
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_read/1.1.0.yaml
-sha256: 98cb370c7616e5f4704f01bf2b5799fce5c7ef9c99768982d0e4c5f804edfd11
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_read/1.2.0.yaml
+sha256: 1ca5d76de91f2d07d7433b9df060593e06cf14cbd81943d8926ce4b220b565c7
 description: Run one read-only SQL statement against a named connection through the kdeps API
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-sql_read: '>=1.1.0'
-tokens: 200
+tokens: 211

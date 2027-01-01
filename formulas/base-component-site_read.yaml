@@ -1,15 +1,15 @@
 name: base-component-site_read
-version: 1.1.0
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/site_read/1.1.0.yaml
-sha256: cb30538ca9ec31c1cadeb986670ff1566c45a74388d7d47c5fa800c7e6c7320d
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/site_read/1.2.0.yaml
+sha256: 2e9382b3c63bef3189b3eeba2c9a8096df7ca7888a5762c16ed053e6468bf000
 description: Read the pages of a whole website
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: '>=2.59.0'
+  base-schema-v1: '>=2.62.0'
   base-tool-site_read: any
 tokens: 247

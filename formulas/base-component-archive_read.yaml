@@ -1,15 +1,15 @@
 name: base-component-archive_read
-version: 1.1.0
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/archive_read/1.1.0.yaml
-sha256: f300e9f6eece9f9c7066c8fae9ca739b41d892ffee1820da8a698da1faf8657b
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/archive_read/1.2.0.yaml
+sha256: b98f55d84985df34d6cd37503253fb0545dcc7f0d412f58038034cd57deb1c79
 description: List and unpack the files of an archive or the attachments of a saved email
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: '>=2.59.0'
+  base-schema-v1: '>=2.62.0'
   base-tool-archive_read: any
 tokens: 143
