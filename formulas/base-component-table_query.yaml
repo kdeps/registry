@@ -1,9 +1,9 @@
 name: base-component-table_query
-version: 1.1.0
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/table_query/1.1.0.yaml
-sha256: e6af1a04c7b67a6d6b6c64b255a4f98c10bc8ca3777c862c6c24090d4aba72c4
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/table_query/1.2.0.yaml
+sha256: 9a94ea5074384f97c54ae98a847d6bac6a85f013a555dbba600ecd53223082d9
 description: Ask a question over CSV, Excel and data files with SQL
 tags:
   - kdeps

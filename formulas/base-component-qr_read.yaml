@@ -1,9 +1,9 @@
 name: base-component-qr_read
-version: 1.1.0
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/qr_read/1.1.0.yaml
-sha256: a3310ca968b3a70ae3c43f592409bd473c485f3aedc893a2f9043434a8bda1fc
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/qr_read/1.2.0.yaml
+sha256: 7c83fd01f6af8b271ac28d0b51df0b3d82688c71fc6798437ba0b2294d3a7ca7
 description: Read the QR codes and the barcode in a picture file
 tags:
   - kdeps

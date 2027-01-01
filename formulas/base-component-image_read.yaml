@@ -1,15 +1,15 @@
 name: base-component-image_read
-version: 1.0.0
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/image_read/1.0.0.yaml
-sha256: 2b9aa4da0ae303b016161166c0c3251879a13cdc920c78d00277e1cd838386d8
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/image_read/1.1.0.yaml
+sha256: ddb1032b0f710d9e5f79260240f4b695373582db778b60203237644f365f27d2
 description: Read the format, the size, and the date, camera and place of a picture file
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-image_read: any
 tokens: 56

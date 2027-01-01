@@ -1,9 +1,9 @@
 name: base-component-feed_read
-version: 1.1.0
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/feed_read/1.1.0.yaml
-sha256: 96fee0133c33f4a2aef9bfefdef2ec0c26132f8318051b9ea944909d6ee7c692
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/feed_read/1.2.0.yaml
+sha256: 1b595ed61c962e646373239c40c1c8d8cad8b906f9336220c5b71fcad415031d
 description: Read a news feed (RSS, Atom or JSON Feed) through the kdeps API
 tags:
   - kdeps

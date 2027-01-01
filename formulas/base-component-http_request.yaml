@@ -1,9 +1,9 @@
 name: base-component-http_request
-version: 1.5.0
+version: 1.6.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/http_request/1.5.0.yaml
-sha256: 84580594a52ffd9a76540bd600206bca23789cc1774854a1811982ba0fa30e9f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/http_request/1.6.0.yaml
+sha256: d4f1d6d17742c6eb58c78675857347a2b056b3f1cd80a8d3faadf3ba1dd4e063
 description: Make an HTTP request through the kdeps API
 tags:
   - kdeps

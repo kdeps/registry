@@ -1,15 +1,15 @@
 name: base-component-data_read
-version: 1.0.0
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/data_read/1.0.0.yaml
-sha256: 54357ada3368c4a437b03b246c18557e36104be7cb0aa4d81a1ab178fcad0efc
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/data_read/1.1.0.yaml
+sha256: 4126a82d9f05977d8b5d0ee5290eaa687cc008772d6ddcf23498bb0f5c375b25
 description: Read a JSON, JSON lines, XML, YAML or TOML file and give the value at a path in it
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-data_read: any
 tokens: 186

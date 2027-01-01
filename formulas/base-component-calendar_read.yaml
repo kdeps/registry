@@ -1,9 +1,9 @@
 name: base-component-calendar_read
-version: 1.2.0
+version: 1.3.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_read/1.2.0.yaml
-sha256: a4343132dacab85acf1eb701136793a4bbca666876c017d2a9bb8e03a1b0da9d
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/calendar_read/1.3.0.yaml
+sha256: fcd8deb295737e233825651d0893716047485b1b8b67952efb743a89ee529fa6
 description: Read the events of a calendar (.ics file or address) in a period
 tags:
   - kdeps

@@ -1,9 +1,9 @@
 name: base-component-sheet_read
-version: 1.2.0
+version: 1.3.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sheet_read/1.2.0.yaml
-sha256: 1711af266ecde3d46b2877b1ee34707286504e5c0e56956d079569be22661860
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sheet_read/1.3.0.yaml
+sha256: 7316fc367e7485900789803bdf289c2934c62fc6bd5927d5955c15fb4c7fc509
 description: Read the rows of a sheet of an Excel, OpenDocument or CSV file
 tags:
   - kdeps

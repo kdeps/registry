@@ -1,9 +1,9 @@
 name: base-component-exec
-version: 1.2.0
+version: 1.3.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exec/1.2.0.yaml
-sha256: cad837211ca81521b2725c3d6ff8a9aabde494594b878e05eecb25517f8ca241
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/exec/1.3.0.yaml
+sha256: ccd426d51c4ced9d80f028b027d8473bd0a88b1fadf07997b1413b261e341af6
 description: Run a shell command through the kdeps API and return its stdout, stderr and exit code
 tags:
   - kdeps
