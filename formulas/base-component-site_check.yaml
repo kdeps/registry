@@ -1,15 +1,15 @@
 name: base-component-site_check
-version: 1.1.0
+version: 1.2.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/site_check/1.1.0.yaml
-sha256: 7e550e31cea422d89a0f2e9f1ed60c2b5974e21ccb4a5545a32fd0d57d679698
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/site_check/1.2.0.yaml
+sha256: 001b7c823af477d0d8e9e28af9b5f34fced74a2b783d833410fd11e21f5e02b5
 description: Find the broken links and pictures of a website, with the pages that they are on
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: '>=2.59.0'
+  base-schema-v1: '>=2.62.0'
   base-tool-site_check: any
 tokens: 210
