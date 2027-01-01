@@ -1,0 +1,12 @@
+name: base-harness-nudge-subagent-unchanged
+version: 1.0.0
+type: harness
+github: kdeps/packages
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/harness/nudge-subagent-unchanged/1.0.0.yaml
+sha256: f2ff4f2911d074a0c66d178f442d587c4b2e9c611cef93816a79f51ee60355de
+description: 'kdeps harness: nudge-subagent-unchanged'
+tags:
+  - kdeps
+  - harness
+license: Apache-2.0
+tokens: 82
