@@ -9,10 +9,10 @@ You do not need to clone this repository to use it. [kdeps](https://github.com/k
 ```bash
 kdeps search chat                 # find a package by a word
 kdeps install chatgpt-clone       # install it by name
-kdeps exec chatgpt-clone --dev    # run it, then open http://localhost:16395
+kdeps run chatgpt-clone --dev     # run it, then open http://localhost:16395
 ```
 
-If kdeps finds no package with that name, run `kdeps update` to get the newest list, then install again. The [registry guide](https://kdeps.com/registry/) has the other commands.
+If kdeps finds no package with that name, run `kdeps upgrade --check` to get the newest list, then install again. The [registry guide](https://kdeps.com/registry/) has the other commands.
 
 ## What a formula looks like
 
@@ -36,7 +36,7 @@ The [formula specification](https://kdeps.com/reference/registry/formula-spec) e
 The whole way, from a new project to this list, is on [kdeps.io/publish](https://kdeps.io/publish). In short:
 
 1. Put the project in a public GitHub repository and tag a release: `git tag v1.0.0`, then `git push origin HEAD v1.0.0`.
-2. Run `kdeps publish <owner>/<repo>@v1.0.0`. It downloads the release, calculates the SHA256, and prints the formula and the address of a GitHub page to add it.
+2. Run `kdeps publish <owner>/<repo>@v1.0.0` (in a release after 3.48.0, `kdeps publish` in the project folder is enough). It downloads the release, calculates the SHA256, and prints the formula and the address of a GitHub page to add it.
 3. Propose the formula there as `formulas/<name>.yaml`, in a pull request. Use one file for each package. A new version replaces the contents of the same file.
 
 After the merge, `kdeps install <name>` works for everyone, and the package shows on kdeps.io.
