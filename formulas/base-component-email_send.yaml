@@ -1,15 +1,15 @@
 name: base-component-email_send
-version: 1.0.1
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/email_send/1.0.1.yaml
-sha256: c7f2e5e79bdbfa78f18036302a8715ab489514615eeb6246947588fe1a6bf702
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/email_send/1.1.0.yaml
+sha256: 83a0a5b8b38eb8b06df243fb33bce3cb0e650f371cc1a8c83c01ceca0ed86462
 description: 'Send an email, with text or HTML and attachments. Needs a mailbox: EMAIL_ADDRESS and EMAIL_PASSWORD'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-email_send: any
 tokens: 305

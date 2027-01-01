@@ -1,15 +1,15 @@
 name: base-component-file_server_move
-version: 1.0.1
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_move/1.0.1.yaml
-sha256: becd2ba53a6287a75fd44cdc0675e7f8d2988c55aa9f41efc08639794244f3d0
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_move/1.1.0.yaml
+sha256: d2b6991e6a72ddeff2e53bfedcdaa04ff6b32230155bda33b63e049ec2c111ab
 description: 'Move or rename files on a server: SFTP, FTP, WebDAV (Nextcloud) or an S3 bucket. Needs the address and sign-in of your server in FILE_SERVER_URL'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-file_server_move: any
 tokens: 202

@@ -1,15 +1,15 @@
 name: base-component-later_add
-version: 1.0.0
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/later_add/1.0.0.yaml
-sha256: bca03ac7d24176f6e456dd21730654e5e1cfbcbe8e4952f0d6dcb51aacc91a75
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/later_add/1.1.0.yaml
+sha256: 187db5a39d65258bfd54afcc91ff74567faf93a432819c5840781e7a94022f27
 description: 'Run the workflow again at a later time: a reminder, a follow-up'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-later_add: any
 tokens: 367

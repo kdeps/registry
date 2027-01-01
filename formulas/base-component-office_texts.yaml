@@ -1,15 +1,15 @@
 name: base-component-office_texts
-version: 1.0.0
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/office_texts/1.0.0.yaml
-sha256: 27c1472e9eef7ef99b9f1bfcaa0989d6dc75d55bb225f20594c5fcf859e3e47c
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/office_texts/1.1.0.yaml
+sha256: 29df955b4a2d21ce4593a1fc480dda70a8085db1858218d29743f1091904602b
 description: Read the texts of a Word, PowerPoint or Excel file, or put other texts in their places
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-office_texts: any
 tokens: 127

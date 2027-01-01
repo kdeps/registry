@@ -1,15 +1,15 @@
 name: base-component-file_server_put
-version: 1.0.1
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_put/1.0.1.yaml
-sha256: b3d51be556dfb5f1c6de4e6e06bd043eacdc03723759dfb0b677845f439e20a4
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_put/1.1.0.yaml
+sha256: 2ea01c93d967b86c8670d976ab63a6179faaa4d2d5b84c7dbf2100f076a8619c
 description: 'Send files to a server (upload): SFTP, FTP, WebDAV (Nextcloud) or an S3 bucket. Needs the address and sign-in of your server in FILE_SERVER_URL'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-file_server_put: any
 tokens: 232

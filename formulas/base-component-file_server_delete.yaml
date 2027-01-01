@@ -1,15 +1,15 @@
 name: base-component-file_server_delete
-version: 1.0.1
+version: 1.1.0
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_delete/1.0.1.yaml
-sha256: 366d5d23a844173b6591194b5bdac80faa544ea4ddf405f45f2917a9886c0cac
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/file_server_delete/1.1.0.yaml
+sha256: 7cb59e39bf7c4ef59d5abe6ad0c5c76c21dab93cbd02fc6c0d6fd2577289c10f
 description: 'Delete files on a server: SFTP, FTP, WebDAV (Nextcloud) or an S3 bucket. Needs the address and sign-in of your server in FILE_SERVER_URL'
 tags:
   - kdeps
   - kdeps-component
 license: Apache-2.0
 dependencies:
-  base-schema-v1: any
+  base-schema-v1: '>=2.59.0'
   base-tool-file_server_delete: any
 tokens: 154
