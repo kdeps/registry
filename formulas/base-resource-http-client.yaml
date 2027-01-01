@@ -3,8 +3,8 @@ version: 3.20.0
 type: resource
 github: kdeps/packages
 tarball: https://raw.githubusercontent.com/kdeps/packages/main/resources/httpClient/3.20.0.md
-sha256: ce883bbb0bc27911c907bc8794e167cf112677b6841b953132e2709ea5d53424
-description: The `http_request` component makes one outbound HTTP request and returns the status code, headers, raw body, and the parsed JSON body under `data`.
+sha256: 85dff45af162f51c1db9d5004f34bffc30d8646551057fd6489218b8e4d7cc99
+description: '---'
 tags:
   - kdeps
   - resource
