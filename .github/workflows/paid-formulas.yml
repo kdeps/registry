@@ -32,8 +32,10 @@ jobs:
         env:
           AUTHOR: ${{ github.event.pull_request.user.login }}
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          # The accounts that may publish for the seller kdeps.
-          KDEPS_SELLER_ACCOUNTS: ${{ vars.KDEPS_SELLER_ACCOUNTS || github.repository_owner }}
+          # The accounts that may publish for the seller kdeps. kdeps is an
+          # organization and opens no pull request, so a person is named.
+          # kdeps.io has the same setting for who uploads as kdeps.
+          KDEPS_SELLER_ACCOUNTS: ${{ vars.KDEPS_SELLER_ACCOUNTS || 'jjuliano' }}
         run: |
           script=../base/.github/scripts/check_paid_formulas.py
           # The first pull request brings the script itself.

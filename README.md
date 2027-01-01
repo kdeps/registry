@@ -71,6 +71,6 @@ The check "Paid formulas" runs on each pull request that changes a formula. It f
 - an account that is not the seller changes or removes a formula that is for sale;
 - the `tarball:` is not `https://kdeps.io/api/v1/download/<name>/<version>`, or `name:` is not the name of the file.
 
-For the seller `kdeps`, the repository variable `KDEPS_SELLER_ACCOUNTS` lists the accounts that may publish, separated by commas.
+For the seller `kdeps`, the repository variable `KDEPS_SELLER_ACCOUNTS` lists the accounts that may publish, separated by commas. When it is not set, that is `jjuliano`. kdeps.io has a variable of the same name for the accounts whose uploads are stored as `kdeps`: keep the two the same.
 
 kdeps.io checks again when it reads the registry: it lists a paid formula only when its seller uploaded the archive of that version.
