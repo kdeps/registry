@@ -36,7 +36,7 @@ The [formula specification](https://kdeps.com/reference/registry/formula-spec) e
 The whole way, from a new project to this list, is on [kdeps.io/publish](https://kdeps.io/publish). In short:
 
 1. Put the project in a public GitHub repository and tag a release: `git tag v1.0.0`, then `git push origin HEAD v1.0.0`.
-2. Run `kdeps publish <owner>/<repo>@v1.0.0` (in a release after 3.48.0, `kdeps publish` in the project folder is enough). It downloads the release, calculates the SHA256, and prints the formula and the address of a GitHub page to add it.
+2. Run `kdeps publish` in the project folder (with kdeps 3.48.0 or older: `kdeps publish <owner>/<repo>@v1.0.0`). It downloads the release, calculates the SHA256, and prints the formula and the address of a GitHub page to add it.
 3. Propose the formula there as `formulas/<name>.yaml`, in a pull request. Use one file for each package. A new version replaces the contents of the same file.
 
 After the merge, `kdeps install <name>` works for everyone, and the package shows on kdeps.io.
