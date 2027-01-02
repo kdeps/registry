@@ -16,14 +16,16 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       # The script is the one of the base branch: a pull request cannot
       # change the script that checks it.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           path: base
-      - uses: actions/checkout@v4
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           path: head
@@ -32,9 +34,12 @@ jobs:
       - name: Check the changed formulas
         working-directory: head
         env:
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          # The accounts of kdeps, as in paid-formulas.yml.
+          KDEPS_SELLER_ACCOUNTS: ${{ vars.KDEPS_SELLER_ACCOUNTS || 'jjuliano' }}
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           script=../base/.github/scripts/check_formulas.py
-          # The first pull request brings the script itself.
-          [ -f "$script" ] || script=.github/scripts/check_formulas.py
-          git diff --name-only -z "$BASE_SHA...HEAD" -- formulas | xargs -0 -r python3 "$script" ../base/formulas
+          set -o pipefail
+          # --no-renames: a formula that moves is removed under its old name.
+          git diff --no-renames --name-only -z "$BASE_SHA...HEAD" -- formulas | xargs -0 -r python3 "$script" ../base/formulas

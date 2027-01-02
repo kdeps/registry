@@ -15,20 +15,20 @@ never takes the place of another package. It writes a formula when:
 
 Usage: copy_paid_listings.py FORMULAS_DIR [JSON_FILE]
 With no JSON_FILE the list is read from kdeps.io. It prints each file it wrote.
+When kdeps.io does not answer, the script warns and the next run tries again.
+An answer that is not a list of formulas is an error.
 The script needs no package.
 """
 import json
 import os
-import re
 import sys
 import urllib.error
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from check_paid_formulas import MARKET, top_level  # noqa: E402
+from formula import MARKET, NAME, top_level, unreadable  # noqa: E402
 
 SOURCE = "https://kdeps.io/api/v1/market/formulas"
-NAME = re.compile(r"[a-z0-9][a-z0-9._-]{0,127}")
 MAX_FORMULAS = 2000
 MAX_BYTES = 64 * 1024
 
@@ -39,8 +39,9 @@ def problem(name, text, old_text):
         return "the name is not a package name"
     if not isinstance(text, str) or len(text.encode("utf-8")) > MAX_BYTES:
         return "the formula is not text, or is too large"
-    if any(ord(c) < 32 and c != "\n" for c in text):
-        return "the formula has control characters"
+    why = unreadable(text)
+    if why:
+        return f"the formula cannot be read: {why}"
     new, keys = top_level(text)
     if "pricing" not in keys or not new.get("seller"):
         return "the formula has no price or no seller"
@@ -103,9 +104,12 @@ def main(argv):
             data = json.load(f)
     else:
         data = fetch()
+        if data is None:
+            return 0
     entries = data.get("formulas") if isinstance(data, dict) else None
     if not isinstance(entries, list):
-        return 0
+        print("::error::the answer of kdeps.io is not a list of formulas", file=sys.stderr)
+        return 1
     print(f"kdeps.io has {len(entries)} paid listing(s) of its own", file=sys.stderr)
     written, problems = copy(argv[1], entries)
     for p in problems:
