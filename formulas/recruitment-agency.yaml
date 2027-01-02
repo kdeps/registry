@@ -1,0 +1,18 @@
+name: recruitment-agency
+version: 1.0.0
+type: workflow
+tarball: https://kdeps.io/api/v1/download/recruitment-agency/1.0.0
+sha256: 4d06570a943d189a6454f21d153dc786f19f630a085ae51ce70300f2522e70b5
+description: 'A recruitment agency that runs itself: AI finds openings and candidates, reads CVs, matches them to every role, writes outreach by email and WhatsApp, follows up, prepares interviews, researches salaries, reports each morning and invoices placements'
+tags:
+  - recruitment
+  - hiring
+  - staffing
+  - crm
+  - outreach
+  - invoicing
+license: Proprietary
+pricing:
+  one-time: 299
+  currency: USD
+seller: kdeps
