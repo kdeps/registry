@@ -6,7 +6,8 @@ sure that:
   - the seller is the GitHub account that opened the pull request;
   - the file is named after the package;
   - the tarball is the download address of kdeps.io for that name and version;
-  - a formula that is already for sale keeps its seller.
+  - a formula that is already for sale keeps its seller;
+  - a free package is not taken over by a paid one of another account.
 
 Usage: check_paid_formulas.py AUTHOR BASE_DIR FILE...
 BASE_DIR holds the formulas of the base branch (it can be missing).
@@ -16,36 +17,24 @@ import os
 import re
 import sys
 
-MARKET = "https://kdeps.io/api/v1/download"
-# Accounts that may publish for the kdeps seller.
-KDEPS_SELLER = "kdeps"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from formula import KDEPS_SELLER, MARKET, NAME, SHA256, accounts, top_level, unreadable, version_key  # noqa: E402
 
-
-def top_level(text):
-    """Return the top-level scalar keys of a YAML text, and the set of all top-level keys."""
-    values, keys = {}, set()
-    for line in text.splitlines():
-        m = re.match(r"^([A-Za-z0-9_-]+):\s*(.*)$", line)
-        if not m:
-            continue
-        key, value = m.group(1), m.group(2).split(" #")[0].strip()
-        keys.add(key)
-        if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
-            value = value[1:-1]
-        values[key] = value
-    return values, keys
+REQUIRED = ("name", "version", "type", "tarball", "sha256", "description")
 
 
 def check(path, author, base_dir, kdeps_members):
     """Return the problems of one formula file."""
     name = re.sub(r"\.ya?ml$", "", os.path.basename(path))
-    old_seller = ""
+    old_seller, free_owner = "", ""
     old_path = os.path.join(base_dir, os.path.basename(path))
     if base_dir and os.path.exists(old_path):
         with open(old_path, encoding="utf-8") as f:
             old, old_keys = top_level(f.read())
         if "pricing" in old_keys:
             old_seller = old.get("seller", "").lower()
+        else:
+            free_owner = old.get("github", "").split("/")[0].lower()
 
     if not os.path.exists(path):
         # The formula is deleted: only its seller may take it off sale.
@@ -53,13 +42,29 @@ def check(path, author, base_dir, kdeps_members):
             return [f"{path}: only {old_seller} can remove this paid formula"]
         return []
 
-    with open(path, encoding="utf-8") as f:
-        new, keys = top_level(f.read())
+    with open(path, encoding="utf-8", errors="replace", newline="") as f:
+        text = f.read()
+    new, keys = top_level(text)
     problems = []
     if old_seller and not may_sell(author, old_seller, kdeps_members):
         problems.append(f"{path}: this package is sold by {old_seller}; only that account can change it")
     if "pricing" not in keys:
-        return problems
+        return problems  # check_formulas.py checks a free formula
+
+    why = unreadable(text)
+    if why:
+        return problems + [f"{path}: {why}"]
+    if free_owner and author.lower() != free_owner and author.lower() not in kdeps_members:
+        problems.append(f"{path}: {name} is a free package of {free_owner}. Choose another metadata.name for your package")
+    missing = [k for k in REQUIRED if new.get(k, "") in ("", "null")]
+    if missing:
+        problems.append(f"{path}: these fields are missing or empty: {', '.join(missing)}. kdeps publish prints the whole formula")
+    if not NAME.fullmatch(name):
+        problems.append(f"{path}: {name} cannot name a package: use small letters, digits, '.', '_' and '-'")
+    if new.get("version") and not version_key(new["version"]):
+        problems.append(f"{path}: version is {new['version']}. Use three numbers, such as 1.2.0")
+    if new.get("sha256") and not SHA256.fullmatch(new["sha256"]):
+        problems.append(f"{path}: sha256 must be the 64 digits that kdeps publish prints")
 
     seller = new.get("seller", "").lower()
     if not seller:
@@ -86,7 +91,7 @@ def main(argv):
         print(__doc__)
         return 2
     author, base_dir, files = argv[1], argv[2], argv[3:]
-    members = {m.strip().lower() for m in os.environ.get("KDEPS_SELLER_ACCOUNTS", "").split(",") if m.strip()}
+    members = accounts(os.environ.get("KDEPS_SELLER_ACCOUNTS", ""))
     problems = []
     for path in files:
         if re.fullmatch(r"formulas/[^/]+\.ya?ml", path):

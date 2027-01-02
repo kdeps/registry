@@ -43,7 +43,14 @@ After the merge, `kdeps install <name>` works for everyone, and the package show
 
 Before you publish, `kdeps verify` checks the project for secrets and for a missing name or version.
 
-The check "Formulas" runs on each pull request. It fails, and says what to do, when a field is missing, the file does not have the name of the package, the release cannot be downloaded, the checksum is not the one of the release, or the name belongs to the package of another repository.
+The check "Formulas" runs on each pull request. It fails, and says what to do, when:
+
+- a field is missing, or the file does not have the name of the package;
+- the `tarball:` is not a tag or a release file of the repository in `github:`, or it cannot be downloaded;
+- the checksum is not the one of the release, or the version is older than the one in the registry;
+- the name belongs to the package of another repository, or someone else than its owner removes it;
+- the file is a `base-` formula, and the pull request is not from kdeps;
+- the file uses YAML that the check cannot read for sure: write each field as `key: value` on one line, with no quotes around the key.
 
 ## Sell your package
 
@@ -60,6 +67,17 @@ A package with a price needs no pull request. Sign in one time with `kdeps store
 
 The files that the formulas point to are in [kdeps/packages](https://github.com/kdeps/packages).
 
+## Checks of the whole registry
+
+The workflow "Registry" checks each formula on each change, and that the packages it depends on are here. One time a day it also downloads each free release and compares its checksum. To run the same on your computer, with Python 3.9 or newer and no package:
+
+```bash
+python3 -m unittest discover -s .github/scripts/tests       # test the scripts
+python3 .github/scripts/check_registry.py --download        # check each formula and release
+```
+
+Did you find a package that is harmful, or a way around these checks? Report it in private, as the [security policy of kdeps](https://github.com/kdeps/kdeps/security/policy) says.
+
 ## Related
 
 - [kdeps](https://github.com/kdeps/kdeps) - the open-source runtime for AI workflows in YAML, and the `kdeps` command
@@ -74,7 +92,8 @@ The check "Paid formulas" runs on each pull request that changes a formula. It f
 
 - the `seller:` of a paid formula is not the account that opened the pull request;
 - an account that is not the seller changes or removes a formula that is for sale;
-- the `tarball:` is not `https://kdeps.io/api/v1/download/<name>/<version>`, or `name:` is not the name of the file.
+- the `tarball:` is not `https://kdeps.io/api/v1/download/<name>/<version>`, or `name:` is not the name of the file;
+- a field is missing, or the name is the one of a free package of another account.
 
 For the seller `kdeps`, the repository variable `KDEPS_SELLER_ACCOUNTS` lists the accounts that may publish, separated by commas. When it is not set, that is `jjuliano`. kdeps.io has a variable of the same name for the accounts whose uploads are stored as `kdeps`: keep the two the same.
 

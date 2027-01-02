@@ -18,13 +18,16 @@ concurrency:
 jobs:
   copy:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     if: github.repository == 'kdeps/registry'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
       - name: Copy the paid listings of kdeps.io
         run: |
+          # An error of the script fails the run: it must not look like "nothing new".
+          set -o pipefail
           names=$(python3 .github/scripts/copy_paid_listings.py formulas | tr '\n' ' ')
           git add formulas
           if git diff --cached --quiet; then
