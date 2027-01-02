@@ -3,7 +3,7 @@ version: 1.0.0
 type: workflow
 tarball: https://kdeps.io/api/v1/download/story-video/1.0.0
 sha256: c9591a996f01a0dc5de20a60206e67ea999c706e884d869eaf31610d091f420f
-description: 'From one sentence to a finished video: AI writes the story, Hugging Face draws each scene in your style and animates it, and a timeline editor lets you trim, reorder, add music and a voice, and export an MP4'
+description: "From one sentence to a finished video: AI writes the story, Hugging Face draws each scene in your style and animates it, and a timeline editor lets you trim, reorder, add music and a voice, and export an MP4"
 tags:
   - video
   - story
