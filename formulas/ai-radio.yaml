@@ -1,0 +1,23 @@
+name: ai-radio
+version: 1.0.0
+type: workflow
+tarball: https://kdeps.io/api/v1/download/ai-radio/1.0.0
+sha256: a3a3099dedb5e081ca8a43363f2000314a959e21660a556079ab53e7b3e1c603
+description: 'A radio station that runs itself: it reads news feeds and X, and up to 10 AI hosts with their own characters and voices talk about the stories like a podcast, with jingles, loops and sound effects of the 80s, 90s, 2000s or today. Listen live or export an MP3'
+tags:
+  - radio
+  - podcast
+  - news
+  - rss
+  - x
+  - twitter
+  - tts
+  - audio
+  - mp3
+  - voices
+  - broadcast
+license: Proprietary
+pricing:
+  one-time: 59
+  currency: USD
+seller: kdeps

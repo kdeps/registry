@@ -1,0 +1,15 @@
+name: house-finder
+version: 1.0.0
+type: agency
+tarball: https://kdeps.io/api/v1/download/house-finder/1.0.0
+sha256: 048e6fd3b8b0d59ae9c0115bcb3aab0ebb2955188b0903d8ac78532936ac799a
+description: 'Data-driven Netherlands house finder: scores listings against comparable homes and surfaces the most affordable and best-value buys via a web UI'
+tags:
+  - real-estate
+  - data-science
+  - netherlands
+license: Apache-2.0
+pricing:
+  one-time: 49
+  currency: USD
+seller: kdeps

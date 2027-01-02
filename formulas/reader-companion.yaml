@@ -1,0 +1,22 @@
+name: reader-companion
+version: 1.0.0
+type: workflow
+tarball: https://kdeps.io/api/v1/download/reader-companion/1.0.0
+sha256: 3de3d5da776fe4715cebe624f7b86fc1f2cf56ef764e1a0204d29e74916044c3
+description: 'Drop a PDF book and it is read to you: a voice narrates, the words light up as they are spoken, AI draws a background for each passage, the mood changes the colours, the music and the sounds, and the reading exports as an MP4'
+tags:
+  - books
+  - pdf
+  - narration
+  - audiobook
+  - reading
+  - video
+  - karaoke
+  - huggingface
+  - tts
+  - creative
+license: Proprietary
+pricing:
+  one-time: 39
+  currency: USD
+seller: kdeps

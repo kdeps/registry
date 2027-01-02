@@ -1,0 +1,21 @@
+name: videoke
+version: 1.0.0
+type: workflow
+tarball: https://kdeps.io/api/v1/download/videoke/1.0.0
+sha256: 075497ae644ffd567a73213ebd7ec2d8b9c63a5dc4cf99818c9b553d28b9b706
+description: 'Karaoke videos from a MIDI file and the lyrics: AI lays each word on the melody, you check it line by line, AI draws the backgrounds from the lyrics, and a timeline editor exports the MP4'
+tags:
+  - karaoke
+  - videoke
+  - video
+  - midi
+  - lyrics
+  - music
+  - huggingface
+  - editor
+  - creative
+license: Proprietary
+pricing:
+  one-time: 49
+  currency: USD
+seller: kdeps

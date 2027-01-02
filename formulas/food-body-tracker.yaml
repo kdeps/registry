@@ -1,0 +1,17 @@
+name: food-body-tracker
+version: 1.0.0
+type: workflow
+tarball: https://kdeps.io/api/v1/download/food-body-tracker/1.0.0
+sha256: a463a265bbdfba587b1cdd62146691f40f2b909ad050f7cad9aab096443df8c5
+description: 'A private food and body diary: AI reads meal photos for calories and nutrients, measures your body from two photos, reads blood test results in any format, and advises on food, exercise and your target weight with your conditions in mind'
+tags:
+  - health
+  - nutrition
+  - calories
+  - fitness
+  - weight
+license: Proprietary
+pricing:
+  one-time: 39
+  currency: USD
+seller: kdeps
