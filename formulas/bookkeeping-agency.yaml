@@ -1,9 +1,9 @@
 name: bookkeeping-agency
-version: 1.0.5
+version: 1.0.6
 type: agency
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/agencies/bookkeeping-agency/1.0.5.kagency
-sha256: 9d74afa167302d361aca2cf3903530c649f35593dac7b1d73730904c2356efb4
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/agencies/bookkeeping-agency/1.0.6.kagency
+sha256: ce63c15f79b26379f3c4c410fbaf660787cc3a77f97d0154768f02b5108cef4c
 description: 'Monthly books for small businesses: agents book the bank lines that rules know, a person reviews only the exceptions, decisions become rules, review time is kept for each client, and only a person closes a month; with a web interface'
 tags:
   - bookkeeping

@@ -1,9 +1,9 @@
 name: leadscore-agency
-version: 1.1.4
+version: 1.1.5
 type: agency
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/agencies/leadscore-agency/1.1.4.kagency
-sha256: 51fc3aa8bde3c13167d5e8ee2aec3d7f8ce7534d8995fc7ddbae77fedc8b3fd8
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/agencies/leadscore-agency/1.1.5.kagency
+sha256: 909b054d3eef4186184f7d8385baf228167152c6e731c62f49ae45259884ab5a
 description: 'Explainable lead scoring: a score from rules that you can read, the factors behind it, a check against won deals, a fairness check between groups, and an agent loop that answers questions'
 tags:
   - sales
