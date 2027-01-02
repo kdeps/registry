@@ -45,11 +45,16 @@ Before you publish, `kdeps verify` checks the project for secrets and for a miss
 
 The check "Formulas" runs on each pull request. It fails, and says what to do, when a field is missing, the file does not have the name of the package, the release cannot be downloaded, the checksum is not the one of the release, or the name belongs to the package of another repository.
 
+## Sell your package
+
+A package with a price needs no pull request. Sign in one time with `kdeps store seller login`, then run `kdeps publish <file> --monthly 15` (or `--one-time 49`). kdeps.io checks the upload and puts the package on sale. Some minutes later the workflow "Paid listings" copies its formula into `formulas/`, so that `kdeps store buy <name>` and `kdeps install <name>` find it. Do not change such a file by hand: the next copy from kdeps.io replaces it. With kdeps 3.49.0 or older, add the formula that `kdeps publish` prints in a pull request.
+
 ## What is in `formulas/`
 
 | Files | What they are | Who writes them |
 |---|---|---|
 | `<name>.yaml` with `type: workflow`, `component` or `agency` | Packages that you install by name. The ready-made [examples](https://kdeps.io/examples) are here too | You, with a pull request. CI of kdeps/kdeps writes the examples |
+| `<name>.yaml` with `pricing:` | Packages that are sold on kdeps.io | The workflow "Paid listings", from kdeps.io |
 | `base-<type>-<name>.yaml` | The assets of kdeps itself: tools, events, components, templates and more. `kdeps upgrade` installs them | CI of kdeps/kdeps. Do not change them by hand |
 | `base-resource-<name>.yaml` | The built-in step types (`chat:`, `httpClient:`, ...). They are part of the kdeps binary and are listed here only so that you can browse them | CI of kdeps/kdeps. Do not change them by hand |
 
