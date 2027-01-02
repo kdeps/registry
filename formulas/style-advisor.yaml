@@ -1,0 +1,17 @@
+name: style-advisor
+version: 1.0.0
+type: workflow
+tarball: https://kdeps.io/api/v1/download/style-advisor/1.0.0
+sha256: aaa2c3e69dc6f5f5bfdcf3423ea46b46cbea0fe9c6613ffe6318d89eb88a9d92
+description: 'A mirror that advises on your looks: live sunglasses try-on fitted to your measured face, haircuts, colours and clothes chosen for you, and a stylist model that says how each look makes you come across, with the evidence shown for every piece of advice'
+tags:
+  - style
+  - fashion
+  - sunglasses
+  - haircut
+  - camera
+license: Proprietary
+pricing:
+  one-time: 29
+  currency: USD
+seller: kdeps
