@@ -1,9 +1,9 @@
 name: base-component-sql
-version: 1.3.0
+version: 1.3.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql/1.3.0.yaml
-sha256: 74f267c34b7b720bdb20808e00485cd997c3873f4aad4422a6866e94f7f63a94
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql/1.3.1.yaml
+sha256: 51eb073492cfd9bb4a8b82203a5f4b31986f46eb5f6b7e4611dd6e0f142c6a0a
 description: Run SQL against PostgreSQL, MySQL/MariaDB, SQLite, SQL Server or Oracle - one query, or several in a transaction
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: '>=1.0.4'
   base-tool-sql_ops: '>=1.2.0'
-tokens: 377
+tokens: 388

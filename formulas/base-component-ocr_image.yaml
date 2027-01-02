@@ -1,9 +1,9 @@
 name: base-component-ocr_image
-version: 1.1.1
+version: 1.1.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_image/1.1.1.yaml
-sha256: 3ee6ce5fc5703a7292b4d1fb6d77a5a7410551ee3459a04e0e8d2ad15f4837b5
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_image/1.1.2.yaml
+sha256: b806cdd4783030fb3e2f0d03269bffaa13b954d4de19e6a8bedea7d463a06cd6
 description: Get the text out of a picture, such as a photo of a receipt (OCR), on your computer
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-ocr_image: any
-tokens: 171
+tokens: 185

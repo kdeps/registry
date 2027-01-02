@@ -1,9 +1,9 @@
 name: base-component-ocr_pdf
-version: 1.0.1
+version: 1.0.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_pdf/1.0.1.yaml
-sha256: a886d0400a2d88daeeb9382c181180ce448376641d02d047c7f33117a06753e8
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_pdf/1.0.2.yaml
+sha256: c708c87f09b05c645777a70ec230fb28bf018fafe2c965007a773024c21c7a25
 description: Get the text out of a scanned PDF (OCR), on your computer
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-ocr_pdf: any
-tokens: 149
+tokens: 158

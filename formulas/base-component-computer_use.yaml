@@ -1,9 +1,9 @@
 name: base-component-computer_use
-version: 1.0.1
+version: 1.0.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/computer_use/1.0.1.yaml
-sha256: d9d8e68365376a56bd78dce93b766c896f76d1c440c23cbc75302ce4cb763184
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/computer_use/1.0.2.yaml
+sha256: 99ff52972415d62f0681b3e0e3ef5833abd734bd33a2d2957a0b203c4efb0078
 description: Do a task on this computer's screen with Agent S. Needs a screen and the key of a vision model, such as OPENROUTER_API_KEY
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-computer_use: any
-tokens: 509
+tokens: 546

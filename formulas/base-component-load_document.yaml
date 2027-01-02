@@ -1,9 +1,9 @@
 name: base-component-load_document
-version: 1.9.1
+version: 1.9.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/load_document/1.9.1.yaml
-sha256: 969932d4f2f318b500ec4a6f44ea8732b4d2ebbfee18e283cc43d7058e915cec
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/load_document/1.9.2.yaml
+sha256: 1d1681564fbf87f7d3568e842ef942137c733a4b7dc2461c8fbe9073c9ffb54b
 description: 'Get the text of a document: PDF, Word, Excel, PowerPoint, or a web page'
 tags:
   - kdeps

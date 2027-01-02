@@ -1,9 +1,9 @@
 name: base-component-http_request
-version: 1.6.1
+version: 1.6.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/http_request/1.6.1.yaml
-sha256: 5285bb76c7893f72a2b729705054bd50eb3d3023a8a8691ecb83ed9047967f80
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/http_request/1.6.2.yaml
+sha256: 432beab9fb4fdecfcfbdc7a37d57651d26c3ce8e05885e6cd1238e5806b92ac5
 description: 'Get data from a web address (URL) or send data to it: call any HTTP API'
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: '>=2.59.0'
   base-tool-http_request: any
-tokens: 584
+tokens: 718

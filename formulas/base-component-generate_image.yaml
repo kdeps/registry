@@ -1,9 +1,9 @@
 name: base-component-generate_image
-version: 1.0.1
+version: 1.0.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/generate_image/1.0.1.yaml
-sha256: 1cd9b9fd708ce202b48dc0c97bf116481192e9241a0070a6d9968ae5900d2959
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/generate_image/1.0.2.yaml
+sha256: 8020b3c5ed02f5423b55e1f28c62c3634aa1875059b3aa4025f7113fe85e8431
 description: Make a picture from a text. Needs an OpenAI key in OPENAI_API_KEY, or a server of your own
 tags:
   - kdeps

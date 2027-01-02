@@ -1,9 +1,9 @@
 name: base-component-vector_store
-version: 1.1.4
+version: 1.1.5
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/vector_store/1.1.4.yaml
-sha256: 0fbeb6406a9a10fa1a10c1a9002933c2bda3989ea5d58f5f88725d6604b9116f
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/vector_store/1.1.5.yaml
+sha256: ee31fd77b680daabe2fb1788da7d8f223937dc819b2605a37bfe8b769526cdc5
 description: Save documents in your vector database and find those that fit a question. Needs a vector database of your own, such as Qdrant, and an embedding model
 tags:
   - kdeps
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-vector_store: any
-tokens: 433
+tokens: 455

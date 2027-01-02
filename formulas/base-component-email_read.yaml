@@ -1,9 +1,9 @@
 name: base-component-email_read
-version: 1.1.0
+version: 1.1.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/email_read/1.1.0.yaml
-sha256: efefa2477c336a6172ce9ed20c366f7712196bc3714307c47192dce308418de2
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/email_read/1.1.1.yaml
+sha256: e76696e8883d7c802ccf79abae71f9e94d8cbc4282ae35a3d0f29a05a2f9151d
 description: 'Read emails of a mailbox over IMAP, as a list. Needs a mailbox: EMAIL_ADDRESS and EMAIL_PASSWORD'
 tags:
   - kdeps
