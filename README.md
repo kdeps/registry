@@ -68,7 +68,7 @@ The files that the formulas point to are in [kdeps/packages](https://github.com/
 
 ## Paid formulas
 
-A formula with a `pricing:` key is a paid package. Do not write it by hand: `kdeps publish FILE --monthly N` (or `--one-time N`) uploads the archive to kdeps.io and prints the formula. Add that formula in a pull request from the GitHub account that is the `seller:`.
+A formula with a `pricing:` key is a paid package. Do not write it by hand: `kdeps publish FILE --monthly N` (or `--one-time N`) uploads the archive to kdeps.io, and the formula comes here by itself (see "Sell your package"). With kdeps 3.49.0 or older the command only prints the formula: add it in a pull request from the GitHub account that is the `seller:`. The checks below are for such a pull request.
 
 The check "Paid formulas" runs on each pull request that changes a formula. It fails when:
 
