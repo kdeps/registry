@@ -1,9 +1,9 @@
 name: purchasing-agent
-version: 1.0.5
+version: 1.0.6
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/purchasing-agent/1.0.5.kdeps
-sha256: 989f0abd46f997af2c363f47a05016ce7e0623215e3628a75f6810baea0ffffa
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/purchasing-agent/1.0.6.kdeps
+sha256: 4eeda4e88914a3fea7844e3b846434d0c33a18b6f75c991f17886678c39dda51
 description: 'Purchasing for an independent restaurant: checks stock, compares supplier offers, writes draft orders and asks a person for approval before an order is placed; with a policy, an audit log and a web interface'
 tags:
   - purchasing
