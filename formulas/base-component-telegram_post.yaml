@@ -1,10 +1,10 @@
 name: base-component-telegram_post
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_post/1.0.2.yaml
-sha256: 2345b5551a1013a396da2fe854c6d05cc12845ea15a6919417c0b953b7424e18
-description: Write to the Telegram Bot API. Needs the token of a Telegram bot in TELEGRAM_BOT_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_post/1.0.3.yaml
+sha256: 6f83d02719cf1ea7bf1d4ec8342f8eec906c304d2156348125008f2cebbcf70c
+description: Send a message to a Telegram chat. Needs the token of a Telegram bot in TELEGRAM_BOT_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-telegram_post: any
-tokens: 81
+tokens: 82

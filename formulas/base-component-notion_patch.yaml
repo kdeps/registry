@@ -1,10 +1,10 @@
 name: base-component-notion_patch
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/notion_patch/1.0.2.yaml
-sha256: 114fedd9f4ce3e921af565f75346efbd6cc8296e15fffd4cbc44a9c44a1a91a5
-description: Update Notion pages and blocks. Needs a Notion token in NOTION_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/notion_patch/1.0.3.yaml
+sha256: 690c70874554f590c5ff8c9955d1b25901e7ceeb787bf8d9e0f5dfd51aa72532
+description: Change a page or its text in Notion. Needs a Notion token in NOTION_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-notion_patch: any
-tokens: 91
+tokens: 93

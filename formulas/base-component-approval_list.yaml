@@ -1,10 +1,10 @@
 name: base-component-approval_list
-version: 1.0.4
+version: 1.0.5
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_list/1.0.4.yaml
-sha256: 3034758e716b2e4a144f2ae1365cf837c7872e696f79222b72c2e3bb2ee11fef
-description: List approval tokens through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_list/1.0.5.yaml
+sha256: 595dc677978b23785f2c6863dcf7473687d189fee15d9fe2866667632d1aba5a
+description: List the actions that wait for approval, and those that have it
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-approval_list: any
-tokens: 58
+tokens: 63

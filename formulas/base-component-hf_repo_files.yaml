@@ -1,10 +1,10 @@
 name: base-component-hf_repo_files
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/hf_repo_files/1.0.2.yaml
-sha256: 3a106f34fe0568c3dca8847b058b3f6d954ceadcbba2471830b485a6fe5a9f99
-description: List a HuggingFace repo's GGUF files through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/hf_repo_files/1.0.3.yaml
+sha256: 80d192c2c5c6235f9eb9dd2172dc4aba7673c8f00cc7391afee128ff2b5b5358
+description: List the model files (GGUF) of a HuggingFace repository, to choose one to download
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-hf_repo_files: any
-tokens: 43
+tokens: 49

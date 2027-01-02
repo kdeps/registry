@@ -1,10 +1,10 @@
 name: base-component-telegram_get
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_get/1.0.2.yaml
-sha256: 5afd335170e35f33a241d853d429a6e0ac336afb4587f9f540df1eca876cda01
-description: Read the Telegram Bot API. Needs the token of a Telegram bot in TELEGRAM_BOT_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/telegram_get/1.0.3.yaml
+sha256: 1d7e7babf6d8ccb77df3c72e2db74e189c7d1ba9b74cf80e71db19e51ce9818f
+description: Get messages and chat details from Telegram. Needs the token of a Telegram bot in TELEGRAM_BOT_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-telegram_get: any
-tokens: 57
+tokens: 62

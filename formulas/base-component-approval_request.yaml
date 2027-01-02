@@ -1,10 +1,10 @@
 name: base-component-approval_request
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_request/1.0.3.yaml
-sha256: 9c577114b13417dabb7ecfc387404320deb1fb2a1241a624858164dc218f549e
-description: Request an approval token through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_request/1.0.4.yaml
+sha256: ca48d687c2b6da5c2bc3f973e7671b551d2fe233ec2a1828e08113c61ed6c710
+description: Ask a person to approve an action before it runs
 tags:
   - kdeps
   - kdeps-component

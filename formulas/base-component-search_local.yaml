@@ -1,10 +1,10 @@
 name: base-component-search_local
-version: 1.4.0
+version: 1.4.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/search_local/1.4.0.yaml
-sha256: 9fdefc0a4fad6427fd400ac75b739e72d82573db5102befcdbd6235ddef6d76f
-description: Search local files through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/search_local/1.4.1.yaml
+sha256: dfc7e2c4860252b3eecd5734b1ce5fa4ce7d714711d6d6a7655d49c813ae6d31
+description: Find files on this computer by name or by the text in them
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: '>=2.59.0'
   base-tool-search_local: any
-tokens: 277
+tokens: 282

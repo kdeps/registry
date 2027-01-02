@@ -1,10 +1,10 @@
 name: base-component-airtable_patch
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_patch/1.0.2.yaml
-sha256: b689108201a10685a4b99d4bbf9085c3f639bf0091ede433ac3cba3f59fa836b
-description: Update Airtable records. Needs an Airtable token in AIRTABLE_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_patch/1.0.3.yaml
+sha256: 48719397ba4128746d7165d51485f9127b3f4c00aec99535adb020b51b6e5067
+description: Change records in an Airtable table. Needs an Airtable token in AIRTABLE_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-airtable_patch: any
-tokens: 93
+tokens: 96

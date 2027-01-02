@@ -1,10 +1,10 @@
 name: base-component-stripe_post
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/stripe_post/1.0.2.yaml
-sha256: bc480cb6f31836b9ad5dcc2e60014b66326ba89f97b1ffd0dd0a7784910bf0e8
-description: Write to the Stripe API. Needs a Stripe key in STRIPE_SECRET_KEY
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/stripe_post/1.0.3.yaml
+sha256: f1c86186d44f4c026e6684dd5dabfa596f7cda64c385122b87be14eb02df3e8c
+description: Create a payment link, a customer or an invoice in Stripe. Needs a Stripe key in STRIPE_SECRET_KEY
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-stripe_post: any
-tokens: 108
+tokens: 117

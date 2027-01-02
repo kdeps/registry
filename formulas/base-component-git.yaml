@@ -1,10 +1,10 @@
 name: base-component-git
-version: 1.1.0
+version: 1.1.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/git/1.1.0.yaml
-sha256: d87403c8c3d04d85610fbb463fa7c630a792b3285c25a645a548c7332b2eded5
-description: Structured git operations (status, diff, log, show, branch, remote, add, commit, checkout, init, clone, push, pull)
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/git/1.1.1.yaml
+sha256: 12a0bbb48620a7c669d463d3b7ed0430e8c389f924ce49ac60ee23cef6395509
+description: 'Work with a git repository: status, diff, log, commit, branch, clone, pull, push'
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-git_ops: '>=2.2.0'
-tokens: 397
+tokens: 388

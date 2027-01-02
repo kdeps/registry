@@ -1,10 +1,10 @@
 name: base-component-sql_describe_table
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_describe_table/1.0.3.yaml
-sha256: 74a3580b986e106db36be51d3a7302086c4ce9c2634d99a58803003cfd1cd615
-description: Describe one SQLite table through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_describe_table/1.0.4.yaml
+sha256: 0d18304f61aef411d8fc7376dd4645eec45b5ee51542d2abb1be563de3b3bcea
+description: List the columns of a table in a SQLite database file
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-sql_describe_table: any
-tokens: 62
+tokens: 63

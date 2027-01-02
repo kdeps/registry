@@ -1,10 +1,10 @@
 name: base-component-bash_job_stop
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_job_stop/1.0.0.yaml
-sha256: 40ad115af06b4ce2f0e6f14f466a9f031cf60a8f5d2f191cc340c9ece5d6df0c
-description: Stop a background shell job through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_job_stop/1.0.1.yaml
+sha256: 64b3252cac8996e88159a855dd9b45ec368779b4b273006ca3de76a62e61778a
+description: Stop a shell command that runs in the background
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-bash_job_stop: any
-tokens: 40
+tokens: 39

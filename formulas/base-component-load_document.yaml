@@ -1,10 +1,10 @@
 name: base-component-load_document
-version: 1.9.0
+version: 1.9.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/load_document/1.9.0.yaml
-sha256: d5d5273744ea2cd92a77fe70d20c0557abb68bbb013e87e253d48e37a8ae2967
-description: Load a document or a web page through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/load_document/1.9.1.yaml
+sha256: 969932d4f2f318b500ec4a6f44ea8732b4d2ebbfee18e283cc43d7058e915cec
+description: 'Get the text of a document: PDF, Word, Excel, PowerPoint, or a web page'
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-load_document: '>=1.8.0'
-tokens: 377
+tokens: 382

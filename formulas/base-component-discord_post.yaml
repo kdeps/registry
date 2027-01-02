@@ -1,10 +1,10 @@
 name: base-component-discord_post
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/discord_post/1.0.2.yaml
-sha256: 4b34771ab7eb587e30b800c3bb1b5fe8baef21846857a4d185b569165795364b
-description: Write to the Discord API. Needs the token of a Discord bot in DISCORD_BOT_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/discord_post/1.0.3.yaml
+sha256: 33966ac73653f90f3de903d130fe7d20dda28dd594d3ea5bb9dc15d2c9c068b7
+description: Send a message to a Discord channel. Needs the token of a Discord bot in DISCORD_BOT_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-discord_post: any
-tokens: 87
+tokens: 90

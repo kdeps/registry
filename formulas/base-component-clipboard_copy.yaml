@@ -1,10 +1,10 @@
 name: base-component-clipboard_copy
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/clipboard_copy/1.0.2.yaml
-sha256: 4c58fb1705efa873153ebc52cb1b2b345758a4ddefd7762a9cabedd7466fe8e0
-description: Copy text to the system clipboard through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/clipboard_copy/1.0.3.yaml
+sha256: 988e0d84d2db81efd4a27bc7a795a18b4dd6c59454a173e80993da407c5339bf
+description: Copy text to the clipboard of this computer
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-clipboard_copy: any
-tokens: 37
+tokens: 34

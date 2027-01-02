@@ -1,10 +1,10 @@
 name: base-component-sql_query
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_query/1.0.3.yaml
-sha256: 58562f7c3ff479e8209de7f92ee0c514e173916b70ac27af470e04d7d55dee5d
-description: Run a read-only SQL query through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_query/1.0.4.yaml
+sha256: b3ac0defa1a3c5c1fde0dc2befa0fb55b3d4219fbcde700daba6fd35868542c3
+description: Read rows from a SQLite database file with SQL. It cannot change data
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-sql_query: any
-tokens: 63
+tokens: 68

@@ -1,10 +1,10 @@
 name: base-component-a2a
-version: 1.1.0
+version: 1.1.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/a2a/1.1.0.yaml
-sha256: 2457d17348d0e3717361d3c9d12e5639acae22e4cd4ae3862f89c11ec6721b4b
-description: Call one skill of an A2A agent, local or remote, through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/a2a/1.1.1.yaml
+sha256: cc6402bd01c3bc6954413bc60fac0f9bc8779dcea2ce4c6436d891610c6e84f3
+description: Ask an agent of another system that speaks A2A to do a task
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: '>=2.10.0'
   base-tool-a2a_call: any
-tokens: 317
+tokens: 314

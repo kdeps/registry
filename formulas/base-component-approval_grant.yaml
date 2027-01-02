@@ -1,10 +1,10 @@
 name: base-component-approval_grant
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_grant/1.0.3.yaml
-sha256: d8ab1984a1d7003c7c8bd2e7827eef4a30d8ddc6dd3bf1e536e4bb9b6328a9ff
-description: Grant a pending approval token through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/approval_grant/1.0.4.yaml
+sha256: d23e384ee46349ec081064fc11c813d343332a82c1cf3beda36247efeeb13534
+description: Say yes to an action that waits for approval
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-approval_grant: any
-tokens: 45
+tokens: 43

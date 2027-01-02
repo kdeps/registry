@@ -1,10 +1,10 @@
 name: base-component-sql_read
-version: 1.2.0
+version: 1.2.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_read/1.2.0.yaml
-sha256: 1ca5d76de91f2d07d7433b9df060593e06cf14cbd81943d8926ce4b220b565c7
-description: Run one read-only SQL statement against a named connection through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/sql_read/1.2.1.yaml
+sha256: 6705f1ba2a7f7cb903ce56866b831a6a767c7315ab2d8494c708fcf5f499093a
+description: Read rows from a database in your kdeps config with SQL. It cannot change data
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-sql_read: '>=1.1.0'
-tokens: 211
+tokens: 210

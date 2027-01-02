@@ -1,10 +1,10 @@
 name: base-component-mcp
-version: 1.1.0
+version: 1.1.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/mcp/1.1.0.yaml
-sha256: a9c1136d6a0a733518f43c73f5a1b3622f1eac96982895f16337e0cb3eb7f412
-description: Call one tool of an MCP server, local or remote, through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/mcp/1.1.1.yaml
+sha256: e701a211331930f039cdfe7aeff9118784263a87bb1c5c5d6d5e7a67c3af30ed
+description: Use a tool of an MCP server, on this computer or on the web
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: '>=2.10.0'
   base-tool-mcp_call: any
-tokens: 283
+tokens: 280

@@ -1,10 +1,10 @@
 name: base-component-hf_search
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/hf_search/1.0.2.yaml
-sha256: c79cf8ea33f8effb3f9ed593cfc40cd0de853ca794eff4f381f7b90a2718993b
-description: Search HuggingFace for GGUF repos through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/hf_search/1.0.3.yaml
+sha256: 0d5ca22baa24551d65843df68648cfabbafab033617789c09cbeb329dccbcae6
+description: Find AI models to run on your computer (GGUF) on HuggingFace
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-hf_search: any
-tokens: 65
+tokens: 66

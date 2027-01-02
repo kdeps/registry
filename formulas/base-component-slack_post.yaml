@@ -1,10 +1,10 @@
 name: base-component-slack_post
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_post/1.0.3.yaml
-sha256: aec41071fbd909bdb7d4f81b673ebfb65ee165a31b191f37636378bf1bc51b04
-description: Write to the Slack Web API. Needs the token of a Slack app in SLACK_BOT_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/slack_post/1.0.4.yaml
+sha256: 7ecb072d3c59accc9234c70c8224bd27aaae9e4470930df5e0d0273ce51e8666
+description: Send a message to a Slack channel or person. Needs the token of a Slack app in SLACK_BOT_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-slack_post: any
-tokens: 91
+tokens: 95

@@ -1,10 +1,10 @@
 name: base-component-notion_post
-version: 1.1.1
+version: 1.1.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/notion_post/1.1.1.yaml
-sha256: 1a491010a57005174933617582c4ea6ea55483b49768c8b59c098d948aea5894
-description: Search, query and create in Notion. Needs a Notion token in NOTION_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/notion_post/1.1.2.yaml
+sha256: 5695ca566208b6303a947e73ca8842e80a059f768a4cafb8241654cc51f9695c
+description: Find pages, read a database or add a page in Notion. Needs a Notion token in NOTION_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-notion_post: any
-tokens: 130
+tokens: 134

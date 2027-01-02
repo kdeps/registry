@@ -1,10 +1,10 @@
 name: base-component-jira_post
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jira_post/1.0.2.yaml
-sha256: 318319a01f30dd52a69c2de706e55c5fc98e2b617213ebf7dd016aafaad3067b
-description: 'Write to the Jira API. Needs a Jira account: JIRA_URL, JIRA_EMAIL and JIRA_API_TOKEN'
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jira_post/1.0.3.yaml
+sha256: dc5b9ada89aab6d6da3b16060499d0c94b3d773b92412f9c147c11c51719b11e
+description: 'Create a Jira issue, or add a comment to one. Needs a Jira account: JIRA_URL, JIRA_EMAIL and JIRA_API_TOKEN'
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-jira_post: any
-tokens: 114
+tokens: 119

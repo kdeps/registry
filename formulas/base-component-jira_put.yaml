@@ -1,10 +1,10 @@
 name: base-component-jira_put
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jira_put/1.0.2.yaml
-sha256: 565ad932b4d54541b18ac95bd960f00ec8747bb1d8612b2d62277933c2eb3dd9
-description: 'Update Jira issues. Needs a Jira account: JIRA_URL, JIRA_EMAIL and JIRA_API_TOKEN'
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/jira_put/1.0.3.yaml
+sha256: 71f0478af9afc3b2645ce8ea40a761f62cd895f74f92ace655270a44e837c675
+description: 'Change a Jira issue. Needs a Jira account: JIRA_URL, JIRA_EMAIL and JIRA_API_TOKEN'
 tags:
   - kdeps
   - kdeps-component

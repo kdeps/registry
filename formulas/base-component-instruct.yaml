@@ -1,10 +1,10 @@
 name: base-component-instruct
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/instruct/1.0.3.yaml
-sha256: 08b21c4c8ee9b8c45e85841d5618f936db9c4758d056d031a016569890c8b28e
-description: Read one harness section or briefing through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/instruct/1.0.4.yaml
+sha256: d955dd02958769f12a34bc8c729ac924d84dc21b64245575c9eb5f2a6609cbe1
+description: Read the instructions that kdeps gives to its agent loop, one part at a time
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-instruct: any
-tokens: 63
+tokens: 68

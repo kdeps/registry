@@ -1,10 +1,10 @@
 name: base-component-web_scraper
-version: 1.0.4
+version: 1.0.5
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/web_scraper/1.0.4.yaml
-sha256: 8bc8ffe31b87f727a15b727380eef00c568c412d4479db171881261150230441
-description: Fetch a web page through the kdeps API and return its title, headings, text and links
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/web_scraper/1.0.5.yaml
+sha256: 8f578f4deb6c20826706fc0838a1e76e6b74faca17263291bc0ac68a316e71e9
+description: Get the title, text and links of one web page
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-web_scraper: any
-tokens: 42
+tokens: 32

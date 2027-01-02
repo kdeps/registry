@@ -1,10 +1,10 @@
 name: base-component-ocr_pdf
-version: 1.0.0
+version: 1.0.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_pdf/1.0.0.yaml
-sha256: 73897d42fa8ea6a5e836f7704d8e40a1e45931b3a9f2ba4d2c4b5ba4ffbd2c9f
-description: Extract text from a scanned PDF with tesseract, on your computer
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_pdf/1.0.1.yaml
+sha256: a886d0400a2d88daeeb9382c181180ce448376641d02d047c7f33117a06753e8
+description: Get the text out of a scanned PDF (OCR), on your computer
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-ocr_pdf: any
-tokens: 151
+tokens: 149

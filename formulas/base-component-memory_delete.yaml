@@ -1,10 +1,10 @@
 name: base-component-memory_delete
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_delete/1.0.3.yaml
-sha256: 1c76dbf42ab97c0a729fc972117d2e06c12a62ea1b32545b218c97c1b577703c
-description: Delete a memory entry through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_delete/1.0.4.yaml
+sha256: 9cf1558d16d508a6089bec0b61c0a3f541bdd7ac86d5c386ef643276caa69691
+description: Delete a fact that your agent remembers
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-memory_delete: any
-tokens: 36
+tokens: 35

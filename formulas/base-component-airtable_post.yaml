@@ -1,10 +1,10 @@
 name: base-component-airtable_post
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_post/1.0.2.yaml
-sha256: 1b3cdccb4640ea06ff628eef53e8e15a802507c1761a0cc303cc6bf34a91a664
-description: Write to the Airtable API. Needs an Airtable token in AIRTABLE_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_post/1.0.3.yaml
+sha256: 81ae4b554553311487df19226a0e99a04d8d94cd382612fa89eb21d5b2d39b74
+description: Add records to an Airtable table. Needs an Airtable token in AIRTABLE_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-airtable_post: any
-tokens: 89
+tokens: 91

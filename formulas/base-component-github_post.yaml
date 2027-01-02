@@ -1,10 +1,10 @@
 name: base-component-github_post
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_post/1.0.2.yaml
-sha256: 0b3411ae9f54af57af6047602e157f9e5e2122222d5c4741dce0c51af7750dca
-description: Write to the GitHub REST API. Needs a GitHub token in GITHUB_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_post/1.0.3.yaml
+sha256: cf2032865d59195f48e6aeadfad665be4021b6aba87e37e3bf801d6d447ef80f
+description: Open an issue or a pull request, or add a comment, on GitHub. Needs a GitHub token in GITHUB_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-github_post: any
-tokens: 89
+tokens: 97

@@ -1,10 +1,10 @@
 name: base-component-bash_exec
-version: 1.1.0
+version: 1.1.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_exec/1.1.0.yaml
-sha256: 18cbffbc1dd4657a2c0b389aac77a32e78b0ca2ae024bb2c319252064b948a49
-description: Run a shell command through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/bash_exec/1.1.1.yaml
+sha256: 9341aa68b2b151543f701e0b505508040ed62063c4abe5f3a3797a8d1d6fc609
+description: Run a shell command and get its output as text, also in the background. To use the exit code, take exec
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-bash_exec: any
-tokens: 108
+tokens: 123

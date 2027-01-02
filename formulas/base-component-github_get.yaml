@@ -1,10 +1,10 @@
 name: base-component-github_get
-version: 1.1.1
+version: 1.1.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_get/1.1.1.yaml
-sha256: af10b70d31774dc1a9a0168853b8f746d0ef8d13408e9d7ee537d750350ac3ec
-description: Read the GitHub REST API. Needs a GitHub token in GITHUB_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/github_get/1.1.2.yaml
+sha256: 29b569d7a281760de0fc38420af97ab59de794af1702118d7b21cfc49da2851e
+description: Get issues, pull requests, files and more from GitHub. Needs a GitHub token in GITHUB_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-github_get: any
-tokens: 107
+tokens: 115

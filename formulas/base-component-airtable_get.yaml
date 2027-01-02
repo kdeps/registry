@@ -1,10 +1,10 @@
 name: base-component-airtable_get
-version: 1.1.1
+version: 1.1.2
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_get/1.1.1.yaml
-sha256: 1b253842d733ee40ee35b38eb862d30e3bbe530e570ba32c053a142c19db578b
-description: Read the Airtable API. Needs an Airtable token in AIRTABLE_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/airtable_get/1.1.2.yaml
+sha256: f9cf923bc6ebf4b73aeb45597ecc769e73d00a08f9e42e369c7b306efaf71b4f
+description: Get records from an Airtable table. Needs an Airtable token in AIRTABLE_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-airtable_get: any
-tokens: 110
+tokens: 113

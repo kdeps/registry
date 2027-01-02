@@ -1,10 +1,10 @@
 name: base-component-knowledge_recall
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/knowledge_recall/1.0.2.yaml
-sha256: d38579c3accb0a2325b9e67b9e4fea5f1ca1e7590fbe50701dfc2e0012579e7d
-description: Recall knowledge vault notes for a query through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/knowledge_recall/1.0.3.yaml
+sha256: be47e57c92aa4b5eda8e2096b18bf23846ee71ffcc1b18da4404edb2badc6d1e
+description: Find the notes about a subject in the knowledge vault of your agent
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-knowledge_recall: any
-tokens: 55
+tokens: 56

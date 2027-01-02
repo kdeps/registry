@@ -1,10 +1,10 @@
 name: base-component-ocr_image
-version: 1.1.0
+version: 1.1.1
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_image/1.1.0.yaml
-sha256: af5a42f21dc3ce6aefb0bdeb9312e5090a082ee3afa90c19c41b0303a9ccbfbb
-description: Extract text from an image with tesseract through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/ocr_image/1.1.1.yaml
+sha256: 3ee6ce5fc5703a7292b4d1fb6d77a5a7410551ee3459a04e0e8d2ad15f4837b5
+description: Get the text out of a picture, such as a photo of a receipt (OCR), on your computer
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-ocr_image: any
-tokens: 166
+tokens: 171

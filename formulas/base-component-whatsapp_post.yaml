@@ -1,10 +1,10 @@
 name: base-component-whatsapp_post
-version: 1.0.2
+version: 1.0.3
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/whatsapp_post/1.0.2.yaml
-sha256: fe7fd516696b0d801ae5cc5c36e35f82ab3aeb6f07771a816988f02226e76a13
-description: Write to the WhatsApp Cloud API. Needs a WhatsApp Cloud API token in WHATSAPP_ACCESS_TOKEN
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/whatsapp_post/1.0.3.yaml
+sha256: a3d42a7c9428cfc929b581b686edc8d0941049d1a9fc4827864f3e1db9d99432
+description: Send a WhatsApp message. Needs a WhatsApp Cloud API token in WHATSAPP_ACCESS_TOKEN
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-whatsapp_post: any
-tokens: 105
+tokens: 103

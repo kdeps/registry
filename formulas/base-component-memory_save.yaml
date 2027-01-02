@@ -1,10 +1,10 @@
 name: base-component-memory_save
-version: 1.0.3
+version: 1.0.4
 type: kdeps-component
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_save/1.0.3.yaml
-sha256: 0cd4a88ce9f20ed53b737b1c7d3cbd000c0a668723fd07c7fa088ac3b646ceef
-description: Save a fact through the kdeps API
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/assets/components/memory_save/1.0.4.yaml
+sha256: e9ade3a82015de3a8112b99b5a810143142343484cbfbdc8d623048e9bdc3245
+description: Remember a fact, so that your agent knows it in later runs
 tags:
   - kdeps
   - kdeps-component
@@ -12,4 +12,4 @@ license: Apache-2.0
 dependencies:
   base-schema-v1: any
   base-tool-memory_save: any
-tokens: 51
+tokens: 57
