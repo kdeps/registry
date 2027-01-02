@@ -54,7 +54,7 @@ The check "Formulas" runs on each pull request. It fails, and says what to do, w
 
 ## Sell your package
 
-A package with a price needs no pull request. Sign in one time with `kdeps store seller login`, then run `kdeps publish <file> --monthly 15` (or `--one-time 49`). kdeps.io checks the upload and puts the package on sale. Some minutes later the workflow "Paid listings" copies its formula into `formulas/`, so that `kdeps store buy <name>` and `kdeps install <name>` find it. Do not change such a file by hand: the next copy from kdeps.io replaces it. With kdeps 3.49.0 or older, add the formula that `kdeps publish` prints in a pull request.
+A package with a price needs no pull request. Sign in one time with `kdeps store seller login`, then run `kdeps publish <file> --monthly 15` (or `--one-time 49`). kdeps.io checks the upload and puts the package on sale. Then the workflow "Paid listings" copies its formula into `formulas/`: at the next change of this repository, or at its next timed run, which GitHub can start some hours late. After that, `kdeps store buy <name>` and `kdeps install <name>` find it. Do not change such a file by hand: the next copy from kdeps.io replaces it. With kdeps 3.49.0 or older, add the formula that `kdeps publish` prints in a pull request.
 
 ## What is in `formulas/`
 
