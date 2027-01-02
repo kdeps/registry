@@ -1,0 +1,18 @@
+name: meal-planner
+version: 1.0.0
+type: workflow
+tarball: https://kdeps.io/api/v1/download/meal-planner/1.0.0
+sha256: 65aa4a2a663812dc744867f38c43d80c8a4ade338ce8a5b7b3efa2583bd6fffe
+description: 'A family meal planner: AI plans a week or four weeks of meals for your diets, allergies, cooking and budget, with a recipe and a picture for each dish, a priced shopping list, and a kitchen list read from a photo of your fridge'
+tags:
+  - food
+  - meal-planning
+  - recipes
+  - groceries
+  - budget
+  - family
+license: Proprietary
+pricing:
+  one-time: 29
+  currency: USD
+seller: kdeps
