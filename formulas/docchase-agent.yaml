@@ -1,9 +1,9 @@
 name: docchase-agent
-version: 1.0.1
+version: 1.1.0
 type: workflow
 github: kdeps/packages
-tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/docchase-agent/1.0.1.kdeps
-sha256: a9a37969606928488145bb6f6643d20f3b20285dc8a56aaed786140bd5396b77
+tarball: https://raw.githubusercontent.com/kdeps/packages/main/workflows/docchase-agent/1.1.0.kdeps
+sha256: ee29125cad51a27a6d1d4480113809487357b05c8f3818c8e6a41beda01a21e0
 description: 'Document chaser for an accounting or bookkeeping firm: asks each client for the documents that are missing, reminds them, reads what they write back (sent, later, we have none), ticks off what arrived and tells the team whom to call; with a web interface'
 tags:
   - accounting
