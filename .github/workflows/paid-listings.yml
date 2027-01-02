@@ -1,0 +1,42 @@
+# A seller puts a package on sale with `kdeps publish` alone. kdeps.io keeps
+# the formula; this workflow copies it here, where the kdeps command looks
+# packages up. Nobody opens or merges a pull request for it.
+name: Paid listings
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paid-listings
+  cancel-in-progress: false
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    if: github.repository == 'kdeps/registry'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Copy the paid listings of kdeps.io
+        run: |
+          names=$(python3 .github/scripts/copy_paid_listings.py formulas | grep -v '^::' | tr '\n' ' ' || true)
+          git add formulas
+          if git diff --cached --quiet; then
+            echo "nothing new"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "paid: ${names% } from kdeps.io"
+          # Another push can come first: take it and try again.
+          for try in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull -q --rebase origin main
+          done
+          exit 1
