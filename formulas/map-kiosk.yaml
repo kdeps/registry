@@ -1,0 +1,21 @@
+name: map-kiosk
+version: 1.0.0
+type: workflow
+tarball: https://kdeps.io/api/v1/download/map-kiosk/1.0.0
+sha256: adc2f3f1c7f56c33272a0a8d3aa903e485f89f6643f54063630d3a3d6779050d
+description: 'A talking map kiosk that works offline: visitors ask by voice or touch, a local model answers out loud, and the map draws the way to the place, also floor by floor inside a building, with opening hours and photos'
+tags:
+  - kiosk
+  - map
+  - offline
+  - voice
+  - wayfinding
+  - openstreetmap
+  - indoor
+  - navigation
+  - visitors
+license: Proprietary
+pricing:
+  one-time: 249
+  currency: USD
+seller: kdeps

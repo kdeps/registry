@@ -1,0 +1,17 @@
+name: property-maintenance
+version: 1.0.0
+type: workflow
+tarball: https://kdeps.io/api/v1/download/property-maintenance/1.0.0
+sha256: 7df68b6aa7547ab8ec326a333f305be630a6d0d1b399e410f92fa8a7a372e071
+description: 'Defect tickets for a hotel or any property: staff report in their own words or with a photo, AI files and sorts each ticket, supervisors assign, workers close, and each morning the open work is on one page'
+tags:
+  - property
+  - maintenance
+  - hotel
+  - tickets
+  - operations
+license: Proprietary
+pricing:
+  one-time: 199
+  currency: USD
+seller: kdeps
