@@ -90,7 +90,7 @@ def fetch():
         with urllib.request.urlopen(req, timeout=30) as res:
             return json.loads(res.read(8 * 1024 * 1024).decode("utf-8"))
     except (urllib.error.URLError, TimeoutError, ValueError) as err:
-        print(f"::warning::kdeps.io gave no list of paid listings: {err}")
+        print(f"::warning::kdeps.io gave no list of paid listings: {err}", file=sys.stderr)
         return None
 
 
@@ -106,9 +106,10 @@ def main(argv):
     entries = data.get("formulas") if isinstance(data, dict) else None
     if not isinstance(entries, list):
         return 0
+    print(f"kdeps.io has {len(entries)} paid listing(s) of its own", file=sys.stderr)
     written, problems = copy(argv[1], entries)
     for p in problems:
-        print(f"::warning::not copied, {p}")
+        print(f"::warning::not copied, {p}", file=sys.stderr)
     for name in written:
         print(name)
     return 0
